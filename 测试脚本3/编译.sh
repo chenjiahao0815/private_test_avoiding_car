@@ -8,7 +8,8 @@ CTR="${AVOID_TEST_CONTAINER:-capella-ros-core-1}"
 WORKSPACE=/root/avoid_scene3_ws
 mkdir -p "$ROOT/logs"
 docker exec "$CTR" mkdir -p "$WORKSPACE/src"
-for item in capella_msgs/capella_ros_msg capella_msgs/garage_utils_msgs \
+for item in capella_msgs/capella_ros_msg capella_msgs/capella_ros_service_interfaces \
+  capella_msgs/garage_utils_msgs garage_avoidance_pkg/garage_road_model \
   garage_avoidance_pkg/garage_behavior_tree garage_avoidance_pkg/garage_navigator \
   garage_avoidance_pkg/garage_utils find_free_space robot_avoidance welt_model; do
   package="${item##*/}"

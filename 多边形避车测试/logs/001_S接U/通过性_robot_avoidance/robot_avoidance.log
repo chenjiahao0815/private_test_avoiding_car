@@ -1,0 +1,598 @@
+[INFO] [1795760317.799548283] [robot_avoidance_node]: robot_avoidance_node started...
+[INFO] [1795760317.926354308] [robot_avoidance_node]: car_avoidance_demonstration: false
+[INFO] [1795760317.926472820] [robot_avoidance_node]: nearest_side_search_radius: 10.000000
+[ERROR] [1795760318.060114682] [robot_avoidance_node]: Failed to get robot footprint
+[ERROR] [1795760318.060156111] [robot_avoidance_node]: Failed to get robot footprint, Using default robot width: 1.200000
+[INFO] [1795760329.329734479] [robot_avoidance_node]: 收到/garage_polygons，通道数量: 1
+[INFO] [1795760329.331214366] [robot_avoidance_node]: 收到/garage_road_models，revision 1，数量 1，frame map
+[INFO] [1795760329.373338780] [robot_avoidance_node]: 收到/garage_road_models，revision 1，数量 1，frame map
+[INFO] [1795760368.572854045] [robot_avoidance_node]: Received request for service /check_car_passable
+[INFO] [1795760368.573006681] [robot_avoidance_node]: 寻找的避让点位置：29.661983,9.799147
+[INFO] [1795760368.573018119] [robot_avoidance_node]: 车子长宽：4.500000, 1.800000, 设置长宽：4.500000, 1.800000
+[INFO] [1795760368.573024429] [robot_avoidance_node]: 开始检测避让点是否可以通行...
+[INFO] [1795760368.573030863] [robot_avoidance_node]: 当前处于正常避车模式
+[INFO] [1795760368.573036199] [robot_avoidance_node]: Begin check passableness. Data source: service
+[INFO] [1795760368.573058432] [robot_avoidance_node]: 前摄像头看见车
+[INFO] [1795760368.573063207] [robot_avoidance_node]: robot_x: 29.661983, robot_y: 9.799147, robot_theta: 0.195378
+[INFO] [1795760368.573069301] [robot_avoidance_node]: car_x: 33.267329, car_y: 14.253402
+[INFO] [1795760368.573074329] [robot_avoidance_node]: car_length: 4.500000, car_width: 2.300000
+[INFO] [1795760368.573092280] [robot_avoidance_node]: get current polygon, index 0, vertices 388
+[INFO] [1795760368.573108171] [robot_avoidance_node]: get current polygon, index 0, vertices 388
+[INFO] [1795760368.573112363] [robot_avoidance_node]: publish topic /car_pose
+[INFO] [1795760368.573326945] [robot_avoidance_node]: get robot footprint success.
+[INFO] [1795760368.573338200] [robot_avoidance_node]: 当前机器人footprint: [ (1.160001, 0.660000), (1.160000, -0.660000), (-0.690000, -0.660000), (-0.689999, 0.660000), ]
+[INFO] [1795760368.573346885] [robot_avoidance_node]: 当前机器人footprint_map: [ (30.671940, 10.671608), (30.927967, 9.376676), (29.113100, 9.017848), (28.857073, 10.312780), ]
+[INFO] [1795760368.573357966] [robot_avoidance_node]: get current polygon, index 0, vertices 388
+[INFO] [1795760368.573373633] [robot_avoidance_node]: 机器人的footprint和当前通道相临, 继续判断避让点是否在岔路口
+[INFO] [1795760368.573379934] [robot_avoidance_node]: 该避让点不在岔路口.
+[INFO] [1795760368.593488113] [robot_avoidance_node]: 横向候选 0 不可通过：与机器人轮廓相交，实际检查 0 个位姿，覆盖 [inf, -inf]，要求 [3.475, 7.475]
+[INFO] [1795760368.595486548] [robot_avoidance_node]: 横向候选 1 不可通过：与机器人轮廓相交，实际检查 0 个位姿，覆盖 [inf, -inf]，要求 [3.387, 7.387]
+[INFO] [1795760368.598019840] [robot_avoidance_node]: 横向候选 2 不可通过：与机器人轮廓相交，实际检查 0 个位姿，覆盖 [inf, -inf]，要求 [3.300, 7.300]
+[INFO] [1795760368.603551180] [robot_avoidance_node]: 横向候选 3 不可通过：与机器人轮廓相交，实际检查 0 个位姿，覆盖 [inf, -inf]，要求 [3.212, 7.212]
+[INFO] [1795760368.607473031] [robot_avoidance_node]: 横向候选 4 不可通过：与机器人轮廓相交，实际检查 0 个位姿，覆盖 [inf, -inf]，要求 [3.186, 7.186]
+[INFO] [1795760368.610719839] [robot_avoidance_node]: 横向候选 5 不可通过：与机器人轮廓相交，实际检查 0 个位姿，覆盖 [inf, -inf]，要求 [3.124, 7.124]
+[INFO] [1795760368.612336230] [robot_avoidance_node]: 横向候选 6 不可通过：与机器人轮廓相交，实际检查 0 个位姿，覆盖 [inf, -inf]，要求 [3.037, 7.037]
+[INFO] [1795760368.615208575] [robot_avoidance_node]: 横向候选 7 不可通过：与机器人轮廓相交，实际检查 0 个位姿，覆盖 [inf, -inf]，要求 [2.949, 6.949]
+[INFO] [1795760368.618365855] [robot_avoidance_node]: 横向候选 8 不可通过：与机器人轮廓相交，实际检查 0 个位姿，覆盖 [inf, -inf]，要求 [2.897, 6.897]
+[INFO] [1795760368.618589911] [robot_avoidance_node]: 未找到可通过路径
+[INFO] [1795760368.618602635] [robot_avoidance_node]: *********检测避让点是否可以通行所耗时间: 0.100000 seconds
+[INFO] [1795760372.201607293] [robot_avoidance_node]: Received request for service /check_car_passable
+[INFO] [1795760372.201650605] [robot_avoidance_node]: 寻找的避让点位置：27.259380,10.193782
+[INFO] [1795760372.201659915] [robot_avoidance_node]: 车子长宽：4.500000, 1.800000, 设置长宽：4.500000, 1.800000
+[INFO] [1795760372.201667435] [robot_avoidance_node]: 开始检测避让点是否可以通行...
+[INFO] [1795760372.201671863] [robot_avoidance_node]: 当前处于正常避车模式
+[INFO] [1795760372.201676301] [robot_avoidance_node]: Begin check passableness. Data source: service
+[INFO] [1795760372.201682519] [robot_avoidance_node]: 前摄像头看见车
+[INFO] [1795760372.201686239] [robot_avoidance_node]: robot_x: 27.259380, robot_y: 10.193782, robot_theta: 2.951905
+[INFO] [1795760372.201691349] [robot_avoidance_node]: car_x: 33.267329, car_y: 14.253402
+[INFO] [1795760372.201695817] [robot_avoidance_node]: car_length: 4.500000, car_width: 2.300000
+[INFO] [1795760372.201708741] [robot_avoidance_node]: get current polygon, index 0, vertices 388
+[INFO] [1795760372.201715667] [robot_avoidance_node]: get current polygon, index 0, vertices 388
+[INFO] [1795760372.201719256] [robot_avoidance_node]: publish topic /car_pose
+[INFO] [1795760372.205045300] [robot_avoidance_node]: get robot footprint success.
+[INFO] [1795760372.205102586] [robot_avoidance_node]: 当前机器人footprint: [ (1.160000, 0.660000), (1.160000, -0.660000), (-0.690001, -0.660000), (-0.690001, 0.660000), ]
+[INFO] [1795760372.205113566] [robot_avoidance_node]: 当前机器人footprint_map: [ (30.651834, 10.694396), (30.937296, 9.405632), (29.131073, 9.005553), (28.845612, 10.294317), ]
+[INFO] [1795760372.205127726] [robot_avoidance_node]: get current polygon, index 0, vertices 388
+[INFO] [1795760372.205138100] [robot_avoidance_node]: 机器人的footprint和当前通道相临, 继续判断避让点是否在岔路口
+[INFO] [1795760372.205144703] [robot_avoidance_node]: 该避让点不在岔路口.
+[INFO] [1795760372.218671779] [robot_avoidance_node]: 横向候选 0 不可通过：与机器人轮廓相交，实际检查 0 个位姿，覆盖 [inf, -inf]，要求 [4.999, 8.999]
+[INFO] [1795760372.227578870] [robot_avoidance_node]: 横向候选 1 不可通过：与机器人轮廓相交，实际检查 0 个位姿，覆盖 [inf, -inf]，要求 [5.041, 9.041]
+[INFO] [1795760372.232220873] [robot_avoidance_node]: 横向候选 2 不可通过：与机器人轮廓相交，实际检查 0 个位姿，覆盖 [inf, -inf]，要求 [5.082, 9.082]
+[INFO] [1795760372.233756496] [robot_avoidance_node]: 横向候选 3 不可通过：与机器人轮廓相交，实际检查 0 个位姿，覆盖 [inf, -inf]，要求 [5.123, 9.123]
+[INFO] [1795760372.237723901] [robot_avoidance_node]: 横向候选 4 不可通过：与机器人轮廓相交，实际检查 0 个位姿，覆盖 [inf, -inf]，要求 [5.136, 9.136]
+[INFO] [1795760372.239044787] [robot_avoidance_node]: 横向候选 5 不可通过：与机器人轮廓相交，实际检查 0 个位姿，覆盖 [inf, -inf]，要求 [5.165, 9.165]
+[INFO] [1795760372.241105683] [robot_avoidance_node]: 横向候选 6 不可通过：与机器人轮廓相交，实际检查 0 个位姿，覆盖 [inf, -inf]，要求 [5.206, 9.206]
+[INFO] [1795760372.248026393] [robot_avoidance_node]: 横向候选 7 不可通过：与机器人轮廓相交，实际检查 0 个位姿，覆盖 [inf, -inf]，要求 [5.247, 9.247]
+[INFO] [1795760372.251293637] [robot_avoidance_node]: 横向候选 8 不可通过：与机器人轮廓相交，实际检查 0 个位姿，覆盖 [inf, -inf]，要求 [5.272, 9.272]
+[INFO] [1795760372.251353863] [robot_avoidance_node]: 未找到可通过路径
+[INFO] [1795760372.251364470] [robot_avoidance_node]: *********检测避让点是否可以通行所耗时间: 0.000000 seconds
+[INFO] [1795760372.258513006] [robot_avoidance_node]: Received request for service /check_car_passable
+[INFO] [1795760372.258594214] [robot_avoidance_node]: 寻找的避让点位置：27.334801,10.586608
+[INFO] [1795760372.258603593] [robot_avoidance_node]: 车子长宽：4.500000, 1.800000, 设置长宽：4.500000, 1.800000
+[INFO] [1795760372.258610166] [robot_avoidance_node]: 开始检测避让点是否可以通行...
+[INFO] [1795760372.258615055] [robot_avoidance_node]: 当前处于正常避车模式
+[INFO] [1795760372.258624573] [robot_avoidance_node]: Begin check passableness. Data source: service
+[INFO] [1795760372.258633079] [robot_avoidance_node]: 前摄像头看见车
+[INFO] [1795760372.258637186] [robot_avoidance_node]: robot_x: 27.334801, robot_y: 10.586608, robot_theta: 2.951905
+[INFO] [1795760372.258642483] [robot_avoidance_node]: car_x: 33.267329, car_y: 14.253402
+[INFO] [1795760372.258647338] [robot_avoidance_node]: car_length: 4.500000, car_width: 2.300000
+[INFO] [1795760372.258666196] [robot_avoidance_node]: get current polygon, index 0, vertices 388
+[INFO] [1795760372.258673357] [robot_avoidance_node]: get current polygon, index 0, vertices 388
+[INFO] [1795760372.258677460] [robot_avoidance_node]: publish topic /car_pose
+[INFO] [1795760372.258746842] [robot_avoidance_node]: get robot footprint success.
+[INFO] [1795760372.258752204] [robot_avoidance_node]: 当前机器人footprint: [ (1.160000, 0.660000), (1.160000, -0.660000), (-0.690001, -0.660000), (-0.690001, 0.660000), ]
+[INFO] [1795760372.258759232] [robot_avoidance_node]: 当前机器人footprint_map: [ (30.651834, 10.694396), (30.937296, 9.405632), (29.131073, 9.005553), (28.845612, 10.294317), ]
+[INFO] [1795760372.258769133] [robot_avoidance_node]: get current polygon, index 0, vertices 388
+[INFO] [1795760372.258781486] [robot_avoidance_node]: 机器人的footprint和当前通道相临, 继续判断避让点是否在岔路口
+[INFO] [1795760372.258787554] [robot_avoidance_node]: 该避让点不在岔路口.
+[INFO] [1795760372.266035609] [robot_avoidance_node]: 横向候选 0 不可通过：与机器人轮廓相交，实际检查 0 个位姿，覆盖 [inf, -inf]，要求 [4.999, 8.999]
+[INFO] [1795760372.272228582] [robot_avoidance_node]: 横向候选 1 不可通过：与机器人轮廓相交，实际检查 0 个位姿，覆盖 [inf, -inf]，要求 [5.041, 9.041]
+[INFO] [1795760372.274671083] [robot_avoidance_node]: 横向候选 2 不可通过：与机器人轮廓相交，实际检查 0 个位姿，覆盖 [inf, -inf]，要求 [5.082, 9.082]
+[INFO] [1795760372.285623279] [robot_avoidance_node]: 横向候选 3 不可通过：与机器人轮廓相交，实际检查 0 个位姿，覆盖 [inf, -inf]，要求 [5.123, 9.123]
+[INFO] [1795760372.290378016] [robot_avoidance_node]: 横向候选 4 不可通过：与机器人轮廓相交，实际检查 0 个位姿，覆盖 [inf, -inf]，要求 [5.136, 9.136]
+[INFO] [1795760372.308195625] [robot_avoidance_node]: 横向候选 5 不可通过：与机器人轮廓相交，实际检查 0 个位姿，覆盖 [inf, -inf]，要求 [5.165, 9.165]
+[INFO] [1795760372.310412460] [robot_avoidance_node]: 横向候选 6 不可通过：与机器人轮廓相交，实际检查 0 个位姿，覆盖 [inf, -inf]，要求 [5.206, 9.206]
+[INFO] [1795760372.311662513] [robot_avoidance_node]: 横向候选 7 不可通过：与机器人轮廓相交，实际检查 0 个位姿，覆盖 [inf, -inf]，要求 [5.247, 9.247]
+[INFO] [1795760372.314398043] [robot_avoidance_node]: 横向候选 8 不可通过：与机器人轮廓相交，实际检查 0 个位姿，覆盖 [inf, -inf]，要求 [5.272, 9.272]
+[INFO] [1795760372.314442638] [robot_avoidance_node]: 未找到可通过路径
+[INFO] [1795760372.314454376] [robot_avoidance_node]: *********检测避让点是否可以通行所耗时间: 0.000000 seconds
+[INFO] [1795760372.315327082] [robot_avoidance_node]: Received request for service /check_car_passable
+[INFO] [1795760372.315349373] [robot_avoidance_node]: 寻找的避让点位置：27.183959,9.800957
+[INFO] [1795760372.315356833] [robot_avoidance_node]: 车子长宽：4.500000, 1.800000, 设置长宽：4.500000, 1.800000
+[INFO] [1795760372.315362147] [robot_avoidance_node]: 开始检测避让点是否可以通行...
+[INFO] [1795760372.315366200] [robot_avoidance_node]: 当前处于正常避车模式
+[INFO] [1795760372.315370655] [robot_avoidance_node]: Begin check passableness. Data source: service
+[INFO] [1795760372.315376144] [robot_avoidance_node]: 前摄像头看见车
+[INFO] [1795760372.315379767] [robot_avoidance_node]: robot_x: 27.183959, robot_y: 9.800957, robot_theta: 2.951905
+[INFO] [1795760372.315385202] [robot_avoidance_node]: car_x: 33.267329, car_y: 14.253402
+[INFO] [1795760372.315389796] [robot_avoidance_node]: car_length: 4.500000, car_width: 2.300000
+[INFO] [1795760372.315404411] [robot_avoidance_node]: get current polygon, index 0, vertices 388
+[INFO] [1795760372.315410909] [robot_avoidance_node]: get current polygon, index 0, vertices 388
+[INFO] [1795760372.315414900] [robot_avoidance_node]: publish topic /car_pose
+[INFO] [1795760372.315463291] [robot_avoidance_node]: get robot footprint success.
+[INFO] [1795760372.315467676] [robot_avoidance_node]: 当前机器人footprint: [ (1.160001, 0.660000), (1.160000, -0.660000), (-0.689999, -0.660000), (-0.690001, 0.660000), ]
+[INFO] [1795760372.315474968] [robot_avoidance_node]: 当前机器人footprint_map: [ (30.651043, 10.695272), (30.937645, 9.406762), (29.131779, 9.005084), (28.845175, 10.293594), ]
+[INFO] [1795760372.315484276] [robot_avoidance_node]: get current polygon, index 0, vertices 388
+[INFO] [1795760372.315491868] [robot_avoidance_node]: 机器人的footprint和当前通道相临, 继续判断避让点是否在岔路口
+[INFO] [1795760372.315497579] [robot_avoidance_node]: 该避让点不在岔路口.
+[INFO] [1795760372.317752222] [robot_avoidance_node]: 横向候选 0 不可通过：与机器人轮廓相交，实际检查 0 个位姿，覆盖 [inf, -inf]，要求 [3.936, 7.936]
+[INFO] [1795760372.319297670] [robot_avoidance_node]: 横向候选 1 不可通过：与机器人轮廓相交，实际检查 0 个位姿，覆盖 [inf, -inf]，要求 [3.887, 7.887]
+[INFO] [1795760372.337217747] [robot_avoidance_node]: 横向候选 2 不可通过：与机器人轮廓相交，实际检查 0 个位姿，覆盖 [inf, -inf]，要求 [3.838, 7.838]
+[INFO] [1795760372.339674408] [robot_avoidance_node]: 横向候选 3 不可通过：与机器人轮廓相交，实际检查 0 个位姿，覆盖 [inf, -inf]，要求 [3.789, 7.789]
+[INFO] [1795760372.341999181] [robot_avoidance_node]: 横向候选 4 不可通过：与机器人轮廓相交，实际检查 0 个位姿，覆盖 [inf, -inf]，要求 [3.774, 7.774]
+[INFO] [1795760372.346522472] [robot_avoidance_node]: 横向候选 5 不可通过：与机器人轮廓相交，实际检查 0 个位姿，覆盖 [inf, -inf]，要求 [3.740, 7.740]
+[INFO] [1795760372.350627126] [robot_avoidance_node]: 横向候选 6 不可通过：与机器人轮廓相交，实际检查 0 个位姿，覆盖 [inf, -inf]，要求 [3.691, 7.691]
+[INFO] [1795760372.353004818] [robot_avoidance_node]: 横向候选 7 不可通过：与机器人轮廓相交，实际检查 0 个位姿，覆盖 [inf, -inf]，要求 [3.642, 7.642]
+[INFO] [1795760372.359230863] [robot_avoidance_node]: 横向候选 8 不可通过：与机器人轮廓相交，实际检查 0 个位姿，覆盖 [inf, -inf]，要求 [3.613, 7.613]
+[INFO] [1795760372.359371709] [robot_avoidance_node]: 未找到可通过路径
+[INFO] [1795760372.359387937] [robot_avoidance_node]: *********检测避让点是否可以通行所耗时间: 0.100000 seconds
+[INFO] [1795760372.362406907] [robot_avoidance_node]: Received request for service /check_car_passable
+[INFO] [1795760372.362440671] [robot_avoidance_node]: 寻找的避让点位置：27.108538,9.408132
+[INFO] [1795760372.362497525] [robot_avoidance_node]: 车子长宽：4.500000, 1.800000, 设置长宽：4.500000, 1.800000
+[INFO] [1795760372.362507904] [robot_avoidance_node]: 开始检测避让点是否可以通行...
+[INFO] [1795760372.362519004] [robot_avoidance_node]: 当前处于正常避车模式
+[INFO] [1795760372.362526297] [robot_avoidance_node]: Begin check passableness. Data source: service
+[INFO] [1795760372.362536478] [robot_avoidance_node]: 前摄像头看见车
+[INFO] [1795760372.362542368] [robot_avoidance_node]: robot_x: 27.108538, robot_y: 9.408132, robot_theta: 2.951905
+[INFO] [1795760372.362552015] [robot_avoidance_node]: car_x: 33.267329, car_y: 14.253402
+[INFO] [1795760372.362570467] [robot_avoidance_node]: car_length: 4.500000, car_width: 2.300000
+[INFO] [1795760372.362597774] [robot_avoidance_node]: get current polygon, index 0, vertices 388
+[INFO] [1795760372.362608867] [robot_avoidance_node]: get current polygon, index 0, vertices 388
+[INFO] [1795760372.362614890] [robot_avoidance_node]: publish topic /car_pose
+[INFO] [1795760372.362693260] [robot_avoidance_node]: get robot footprint success.
+[INFO] [1795760372.362698102] [robot_avoidance_node]: 当前机器人footprint: [ (1.160001, 0.660000), (1.160000, -0.660000), (-0.689999, -0.660000), (-0.690001, 0.660000), ]
+[INFO] [1795760372.362705989] [robot_avoidance_node]: 当前机器人footprint_map: [ (30.651043, 10.695272), (30.937645, 9.406762), (29.131779, 9.005084), (28.845175, 10.293594), ]
+[INFO] [1795760372.362716664] [robot_avoidance_node]: get current polygon, index 0, vertices 388
+[INFO] [1795760372.362726763] [robot_avoidance_node]: 机器人的footprint和当前通道相临, 继续判断避让点是否在岔路口
+[INFO] [1795760372.362732716] [robot_avoidance_node]: 该避让点不在岔路口.
+[INFO] [1795760372.366764899] [robot_avoidance_node]: 横向候选 0 不可通过：与机器人轮廓相交，实际检查 0 个位姿，覆盖 [inf, -inf]，要求 [3.935, 7.935]
+[INFO] [1795760372.368977306] [robot_avoidance_node]: 横向候选 1 不可通过：与机器人轮廓相交，实际检查 0 个位姿，覆盖 [inf, -inf]，要求 [3.885, 7.885]
+[INFO] [1795760372.371300969] [robot_avoidance_node]: 横向候选 2 不可通过：与机器人轮廓相交，实际检查 0 个位姿，覆盖 [inf, -inf]，要求 [3.836, 7.836]
+[INFO] [1795760372.373628717] [robot_avoidance_node]: 横向候选 3 不可通过：与机器人轮廓相交，实际检查 0 个位姿，覆盖 [inf, -inf]，要求 [3.787, 7.787]
+[INFO] [1795760372.375575149] [robot_avoidance_node]: 横向候选 4 不可通过：与机器人轮廓相交，实际检查 0 个位姿，覆盖 [inf, -inf]，要求 [3.772, 7.772]
+[INFO] [1795760372.385237534] [robot_avoidance_node]: 横向候选 5 不可通过：与机器人轮廓相交，实际检查 0 个位姿，覆盖 [inf, -inf]，要求 [3.738, 7.738]
+[INFO] [1795760372.387205319] [robot_avoidance_node]: 横向候选 6 不可通过：与机器人轮廓相交，实际检查 0 个位姿，覆盖 [inf, -inf]，要求 [3.689, 7.689]
+[INFO] [1795760372.389451315] [robot_avoidance_node]: 横向候选 7 不可通过：与机器人轮廓相交，实际检查 0 个位姿，覆盖 [inf, -inf]，要求 [3.640, 7.640]
+[INFO] [1795760372.394422413] [robot_avoidance_node]: 横向候选 8 不可通过：与机器人轮廓相交，实际检查 0 个位姿，覆盖 [inf, -inf]，要求 [3.610, 7.610]
+[INFO] [1795760372.394480820] [robot_avoidance_node]: 未找到可通过路径
+[INFO] [1795760372.394492062] [robot_avoidance_node]: *********检测避让点是否可以通行所耗时间: 0.000000 seconds
+[INFO] [1795760372.396252677] [robot_avoidance_node]: Received request for service /check_car_passable
+[INFO] [1795760372.396274667] [robot_avoidance_node]: 寻找的避让点位置：27.068545,10.644148
+[INFO] [1795760372.396282373] [robot_avoidance_node]: 车子长宽：4.500000, 1.800000, 设置长宽：4.500000, 1.800000
+[INFO] [1795760372.396288464] [robot_avoidance_node]: 开始检测避让点是否可以通行...
+[INFO] [1795760372.396319137] [robot_avoidance_node]: 当前处于正常避车模式
+[INFO] [1795760372.396323871] [robot_avoidance_node]: Begin check passableness. Data source: service
+[INFO] [1795760372.396329267] [robot_avoidance_node]: 前摄像头看见车
+[INFO] [1795760372.396332859] [robot_avoidance_node]: robot_x: 27.068545, robot_y: 10.644148, robot_theta: 2.888227
+[INFO] [1795760372.396338149] [robot_avoidance_node]: car_x: 33.267329, car_y: 14.253402
+[INFO] [1795760372.396342690] [robot_avoidance_node]: car_length: 4.500000, car_width: 2.300000
+[INFO] [1795760372.396359659] [robot_avoidance_node]: get current polygon, index 0, vertices 388
+[INFO] [1795760372.396366588] [robot_avoidance_node]: get current polygon, index 0, vertices 388
+[INFO] [1795760372.396370324] [robot_avoidance_node]: publish topic /car_pose
+[INFO] [1795760372.396433366] [robot_avoidance_node]: get robot footprint success.
+[INFO] [1795760372.396441149] [robot_avoidance_node]: 当前机器人footprint: [ (1.160001, 0.660000), (1.160000, -0.660000), (-0.689999, -0.660000), (-0.690001, 0.660000), ]
+[INFO] [1795760372.396448502] [robot_avoidance_node]: 当前机器人footprint_map: [ (30.651043, 10.695272), (30.937645, 9.406762), (29.131779, 9.005084), (28.845175, 10.293594), ]
+[INFO] [1795760372.396458171] [robot_avoidance_node]: get current polygon, index 0, vertices 388
+[INFO] [1795760372.396467480] [robot_avoidance_node]: 机器人的footprint和当前通道相临, 继续判断避让点是否在岔路口
+[INFO] [1795760372.396473204] [robot_avoidance_node]: 该避让点不在岔路口.
+[INFO] [1795760372.403283666] [robot_avoidance_node]: 横向候选 0 不可通过：与机器人轮廓相交，实际检查 0 个位姿，覆盖 [inf, -inf]，要求 [4.935, 8.935]
+[INFO] [1795760372.405158864] [robot_avoidance_node]: 横向候选 1 不可通过：与机器人轮廓相交，实际检查 0 个位姿，覆盖 [inf, -inf]，要求 [4.971, 8.971]
+[INFO] [1795760372.408430828] [robot_avoidance_node]: 横向候选 2 不可通过：与机器人轮廓相交，实际检查 0 个位姿，覆盖 [inf, -inf]，要求 [5.007, 9.007]
+[INFO] [1795760372.409998485] [robot_avoidance_node]: 横向候选 3 不可通过：与机器人轮廓相交，实际检查 0 个位姿，覆盖 [inf, -inf]，要求 [5.043, 9.043]
+[INFO] [1795760372.411656712] [robot_avoidance_node]: 横向候选 4 不可通过：与机器人轮廓相交，实际检查 0 个位姿，覆盖 [inf, -inf]，要求 [5.054, 9.054]
+[INFO] [1795760372.415157072] [robot_avoidance_node]: 横向候选 5 不可通过：与机器人轮廓相交，实际检查 0 个位姿，覆盖 [inf, -inf]，要求 [5.079, 9.079]
+[INFO] [1795760372.425612331] [robot_avoidance_node]: 横向候选 6 不可通过：与机器人轮廓相交，实际检查 0 个位姿，覆盖 [inf, -inf]，要求 [5.115, 9.115]
+[INFO] [1795760372.426886519] [robot_avoidance_node]: 横向候选 7 不可通过：与机器人轮廓相交，实际检查 0 个位姿，覆盖 [inf, -inf]，要求 [5.151, 9.151]
+[INFO] [1795760372.431515114] [robot_avoidance_node]: 横向候选 8 不可通过：与机器人轮廓相交，实际检查 0 个位姿，覆盖 [inf, -inf]，要求 [5.173, 9.173]
+[INFO] [1795760372.431611617] [robot_avoidance_node]: 未找到可通过路径
+[INFO] [1795760372.431634614] [robot_avoidance_node]: *********检测避让点是否可以通行所耗时间: 0.000000 seconds
+[INFO] [1795760372.434830222] [robot_avoidance_node]: Received request for service /check_car_passable
+[INFO] [1795760372.434861369] [robot_avoidance_node]: 寻找的避让点位置：26.968279,10.256918
+[INFO] [1795760372.434868970] [robot_avoidance_node]: 车子长宽：4.500000, 1.800000, 设置长宽：4.500000, 1.800000
+[INFO] [1795760372.434874830] [robot_avoidance_node]: 开始检测避让点是否可以通行...
+[INFO] [1795760372.434879194] [robot_avoidance_node]: 当前处于正常避车模式
+[INFO] [1795760372.434883339] [robot_avoidance_node]: Begin check passableness. Data source: service
+[INFO] [1795760372.434896634] [robot_avoidance_node]: 前摄像头看见车
+[INFO] [1795760372.434915872] [robot_avoidance_node]: robot_x: 26.968279, robot_y: 10.256918, robot_theta: 2.888227
+[INFO] [1795760372.434921281] [robot_avoidance_node]: car_x: 33.267329, car_y: 14.253402
+[INFO] [1795760372.434925992] [robot_avoidance_node]: car_length: 4.500000, car_width: 2.300000
+[INFO] [1795760372.434940761] [robot_avoidance_node]: get current polygon, index 0, vertices 388
+[INFO] [1795760372.434947920] [robot_avoidance_node]: get current polygon, index 0, vertices 388
+[INFO] [1795760372.434952123] [robot_avoidance_node]: publish topic /car_pose
+[INFO] [1795760372.435010650] [robot_avoidance_node]: get robot footprint success.
+[INFO] [1795760372.435015869] [robot_avoidance_node]: 当前机器人footprint: [ (1.160001, 0.660000), (1.160000, -0.660000), (-0.689999, -0.660000), (-0.690001, 0.660000), ]
+[INFO] [1795760372.435023035] [robot_avoidance_node]: 当前机器人footprint_map: [ (30.651043, 10.695272), (30.937645, 9.406762), (29.131779, 9.005084), (28.845175, 10.293594), ]
+[INFO] [1795760372.435032834] [robot_avoidance_node]: get current polygon, index 0, vertices 388
+[INFO] [1795760372.435042443] [robot_avoidance_node]: 机器人的footprint和当前通道相临, 继续判断避让点是否在岔路口
+[INFO] [1795760372.435048194] [robot_avoidance_node]: 该避让点不在岔路口.
+[INFO] [1795760372.437747663] [robot_avoidance_node]: 横向候选 0 不可通过：与机器人轮廓相交，实际检查 0 个位姿，覆盖 [inf, -inf]，要求 [4.937, 8.937]
+[INFO] [1795760372.439478559] [robot_avoidance_node]: 横向候选 1 不可通过：与机器人轮廓相交，实际检查 0 个位姿，覆盖 [inf, -inf]，要求 [4.973, 8.973]
+[INFO] [1795760372.441260505] [robot_avoidance_node]: 横向候选 2 不可通过：与机器人轮廓相交，实际检查 0 个位姿，覆盖 [inf, -inf]，要求 [5.009, 9.009]
+[INFO] [1795760372.449543967] [robot_avoidance_node]: 横向候选 3 不可通过：与机器人轮廓相交，实际检查 0 个位姿，覆盖 [inf, -inf]，要求 [5.045, 9.045]
+[INFO] [1795760372.455461018] [robot_avoidance_node]: 横向候选 4 不可通过：与机器人轮廓相交，实际检查 0 个位姿，覆盖 [inf, -inf]，要求 [5.056, 9.056]
+[INFO] [1795760372.467561113] [robot_avoidance_node]: 横向候选 5 不可通过：与机器人轮廓相交，实际检查 0 个位姿，覆盖 [inf, -inf]，要求 [5.081, 9.081]
+[INFO] [1795760372.470676674] [robot_avoidance_node]: 横向候选 6 不可通过：与机器人轮廓相交，实际检查 0 个位姿，覆盖 [inf, -inf]，要求 [5.117, 9.117]
+[INFO] [1795760372.471963322] [robot_avoidance_node]: 横向候选 7 不可通过：与机器人轮廓相交，实际检查 0 个位姿，覆盖 [inf, -inf]，要求 [5.153, 9.153]
+[INFO] [1795760372.487028834] [robot_avoidance_node]: 横向候选 8 不可通过：与机器人轮廓相交，实际检查 0 个位姿，覆盖 [inf, -inf]，要求 [5.175, 9.175]
+[INFO] [1795760372.487122494] [robot_avoidance_node]: 未找到可通过路径
+[INFO] [1795760372.487138085] [robot_avoidance_node]: *********检测避让点是否可以通行所耗时间: 0.100000 seconds
+[INFO] [1795760372.488614265] [robot_avoidance_node]: Received request for service /check_car_passable
+[INFO] [1795760372.488643532] [robot_avoidance_node]: 寻找的避让点位置：27.033118,9.015306
+[INFO] [1795760372.488651438] [robot_avoidance_node]: 车子长宽：4.500000, 1.800000, 设置长宽：4.500000, 1.800000
+[INFO] [1795760372.488657325] [robot_avoidance_node]: 开始检测避让点是否可以通行...
+[INFO] [1795760372.488661701] [robot_avoidance_node]: 当前处于正常避车模式
+[INFO] [1795760372.488666252] [robot_avoidance_node]: Begin check passableness. Data source: service
+[INFO] [1795760372.488672486] [robot_avoidance_node]: 前摄像头看见车
+[INFO] [1795760372.488676273] [robot_avoidance_node]: robot_x: 27.033118, robot_y: 9.015306, robot_theta: 2.951905
+[INFO] [1795760372.488681193] [robot_avoidance_node]: car_x: 33.267329, car_y: 14.253402
+[INFO] [1795760372.488685886] [robot_avoidance_node]: car_length: 4.500000, car_width: 2.300000
+[INFO] [1795760372.488715259] [robot_avoidance_node]: get current polygon, index 0, vertices 388
+[INFO] [1795760372.488730185] [robot_avoidance_node]: get current polygon, index 0, vertices 388
+[INFO] [1795760372.488735340] [robot_avoidance_node]: publish topic /car_pose
+[INFO] [1795760372.488786218] [robot_avoidance_node]: get robot footprint success.
+[INFO] [1795760372.488790662] [robot_avoidance_node]: 当前机器人footprint: [ (1.160001, 0.660000), (1.160000, -0.660000), (-0.689999, -0.660000), (-0.690001, 0.660000), ]
+[INFO] [1795760372.488797957] [robot_avoidance_node]: 当前机器人footprint_map: [ (30.651043, 10.695272), (30.937645, 9.406762), (29.131779, 9.005084), (28.845175, 10.293594), ]
+[INFO] [1795760372.488807621] [robot_avoidance_node]: get current polygon, index 0, vertices 388
+[INFO] [1795760372.488818105] [robot_avoidance_node]: 机器人的footprint和当前通道相临, 继续判断避让点是否在岔路口
+[INFO] [1795760372.488824033] [robot_avoidance_node]: 该避让点不在岔路口.
+[INFO] [1795760372.495901089] [robot_avoidance_node]: 横向候选 0 不可通过：与机器人轮廓相交，实际检查 0 个位姿，覆盖 [inf, -inf]，要求 [3.933, 7.933]
+[INFO] [1795760372.497489380] [robot_avoidance_node]: 横向候选 1 不可通过：与机器人轮廓相交，实际检查 0 个位姿，覆盖 [inf, -inf]，要求 [3.884, 7.884]
+[INFO] [1795760372.499031441] [robot_avoidance_node]: 横向候选 2 不可通过：与机器人轮廓相交，实际检查 0 个位姿，覆盖 [inf, -inf]，要求 [3.835, 7.835]
+[INFO] [1795760372.514712542] [robot_avoidance_node]: 横向候选 3 不可通过：与机器人轮廓相交，实际检查 0 个位姿，覆盖 [inf, -inf]，要求 [3.785, 7.785]
+[INFO] [1795760372.518515139] [robot_avoidance_node]: 横向候选 4 不可通过：与机器人轮廓相交，实际检查 0 个位姿，覆盖 [inf, -inf]，要求 [3.771, 7.771]
+[INFO] [1795760372.526936181] [robot_avoidance_node]: 横向候选 5 不可通过：与机器人轮廓相交，实际检查 0 个位姿，覆盖 [inf, -inf]，要求 [3.736, 7.736]
+[INFO] [1795760372.531442029] [robot_avoidance_node]: 横向候选 6 不可通过：与机器人轮廓相交，实际检查 0 个位姿，覆盖 [inf, -inf]，要求 [3.687, 7.687]
+[INFO] [1795760372.534820871] [robot_avoidance_node]: 横向候选 7 不可通过：与机器人轮廓相交，实际检查 0 个位姿，覆盖 [inf, -inf]，要求 [3.638, 7.638]
+[INFO] [1795760372.538451135] [robot_avoidance_node]: 横向候选 8 不可通过：与机器人轮廓相交，实际检查 0 个位姿，覆盖 [inf, -inf]，要求 [3.608, 7.608]
+[INFO] [1795760372.538656821] [robot_avoidance_node]: 未找到可通过路径
+[INFO] [1795760372.538690367] [robot_avoidance_node]: *********检测避让点是否可以通行所耗时间: 0.000000 seconds
+[INFO] [1795760372.546366625] [robot_avoidance_node]: Received request for service /check_car_passable
+[INFO] [1795760372.546408612] [robot_avoidance_node]: 寻找的避让点位置：26.868014,9.869689
+[INFO] [1795760372.546417104] [robot_avoidance_node]: 车子长宽：4.500000, 1.800000, 设置长宽：4.500000, 1.800000
+[INFO] [1795760372.546423189] [robot_avoidance_node]: 开始检测避让点是否可以通行...
+[INFO] [1795760372.546427278] [robot_avoidance_node]: 当前处于正常避车模式
+[INFO] [1795760372.546432115] [robot_avoidance_node]: Begin check passableness. Data source: service
+[INFO] [1795760372.546437626] [robot_avoidance_node]: 前摄像头看见车
+[INFO] [1795760372.546441293] [robot_avoidance_node]: robot_x: 26.868014, robot_y: 9.869689, robot_theta: 2.888227
+[INFO] [1795760372.546446542] [robot_avoidance_node]: car_x: 33.267329, car_y: 14.253402
+[INFO] [1795760372.546451356] [robot_avoidance_node]: car_length: 4.500000, car_width: 2.300000
+[INFO] [1795760372.546465406] [robot_avoidance_node]: get current polygon, index 0, vertices 388
+[INFO] [1795760372.546471730] [robot_avoidance_node]: get current polygon, index 0, vertices 388
+[INFO] [1795760372.546492009] [robot_avoidance_node]: publish topic /car_pose
+[INFO] [1795760372.546569011] [robot_avoidance_node]: get robot footprint success.
+[INFO] [1795760372.546573636] [robot_avoidance_node]: 当前机器人footprint: [ (1.159999, 0.660000), (1.160000, -0.660000), (-0.690001, -0.660000), (-0.689999, 0.659999), ]
+[INFO] [1795760372.546580712] [robot_avoidance_node]: 当前机器人footprint_map: [ (30.649933, 10.696496), (30.938131, 9.408342), (29.132763, 9.004428), (28.844566, 10.292583), ]
+[INFO] [1795760372.546591524] [robot_avoidance_node]: get current polygon, index 0, vertices 388
+[INFO] [1795760372.546601009] [robot_avoidance_node]: 机器人的footprint和当前通道相临, 继续判断避让点是否在岔路口
+[INFO] [1795760372.546606627] [robot_avoidance_node]: 该避让点不在岔路口.
+[INFO] [1795760372.553153283] [robot_avoidance_node]: 横向候选 0 不可通过：与机器人轮廓相交，实际检查 0 个位姿，覆盖 [inf, -inf]，要求 [4.029, 8.029]
+[INFO] [1795760372.554807790] [robot_avoidance_node]: 横向候选 1 不可通过：与机器人轮廓相交，实际检查 0 个位姿，覆盖 [inf, -inf]，要求 [3.988, 7.988]
+[INFO] [1795760372.565692704] [robot_avoidance_node]: 横向候选 2 不可通过：与机器人轮廓相交，实际检查 0 个位姿，覆盖 [inf, -inf]，要求 [3.947, 7.947]
+[INFO] [1795760372.572763518] [robot_avoidance_node]: 横向候选 3 不可通过：与机器人轮廓相交，实际检查 0 个位姿，覆盖 [inf, -inf]，要求 [3.906, 7.906]
+[INFO] [1795760372.574951792] [robot_avoidance_node]: 横向候选 4 不可通过：与机器人轮廓相交，实际检查 0 个位姿，覆盖 [inf, -inf]，要求 [3.894, 7.894]
+[INFO] [1795760372.577046301] [robot_avoidance_node]: 横向候选 5 不可通过：与机器人轮廓相交，实际检查 0 个位姿，覆盖 [inf, -inf]，要求 [3.866, 7.866]
+[INFO] [1795760372.638092191] [robot_avoidance_node]: 横向候选 6 不可通过：与机器人轮廓相交，实际检查 0 个位姿，覆盖 [inf, -inf]，要求 [3.825, 7.825]
+[INFO] [1795760372.647399932] [robot_avoidance_node]: 横向候选 7 不可通过：与机器人轮廓相交，实际检查 0 个位姿，覆盖 [inf, -inf]，要求 [3.784, 7.784]
+[INFO] [1795760372.667382847] [robot_avoidance_node]: 横向候选 8 不可通过：与机器人轮廓相交，实际检查 0 个位姿，覆盖 [inf, -inf]，要求 [3.759, 7.759]
+[INFO] [1795760372.667448612] [robot_avoidance_node]: 未找到可通过路径
+[INFO] [1795760372.667460383] [robot_avoidance_node]: *********检测避让点是否可以通行所耗时间: 0.100000 seconds
+[INFO] [1795760372.670290040] [robot_avoidance_node]: Received request for service /check_car_passable
+[INFO] [1795760372.670335325] [robot_avoidance_node]: 寻找的避让点位置：26.767749,9.482459
+[INFO] [1795760372.670344966] [robot_avoidance_node]: 车子长宽：4.500000, 1.800000, 设置长宽：4.500000, 1.800000
+[INFO] [1795760372.670350396] [robot_avoidance_node]: 开始检测避让点是否可以通行...
+[INFO] [1795760372.670354472] [robot_avoidance_node]: 当前处于正常避车模式
+[INFO] [1795760372.670359159] [robot_avoidance_node]: Begin check passableness. Data source: service
+[INFO] [1795760372.670365245] [robot_avoidance_node]: 前摄像头看见车
+[INFO] [1795760372.670369170] [robot_avoidance_node]: robot_x: 26.767749, robot_y: 9.482459, robot_theta: 2.888227
+[INFO] [1795760372.670374284] [robot_avoidance_node]: car_x: 33.267329, car_y: 14.253402
+[INFO] [1795760372.670379088] [robot_avoidance_node]: car_length: 4.500000, car_width: 2.300000
+[INFO] [1795760372.670394177] [robot_avoidance_node]: get current polygon, index 0, vertices 388
+[INFO] [1795760372.670401689] [robot_avoidance_node]: get current polygon, index 0, vertices 388
+[INFO] [1795760372.670405502] [robot_avoidance_node]: publish topic /car_pose
+[INFO] [1795760372.670471475] [robot_avoidance_node]: get robot footprint success.
+[INFO] [1795760372.670477986] [robot_avoidance_node]: 当前机器人footprint: [ (1.159999, 0.660000), (1.160000, -0.660000), (-0.690001, -0.660000), (-0.689999, 0.659999), ]
+[INFO] [1795760372.670501726] [robot_avoidance_node]: 当前机器人footprint_map: [ (30.649933, 10.696496), (30.938131, 9.408342), (29.132763, 9.004428), (28.844566, 10.292583), ]
+[INFO] [1795760372.670511695] [robot_avoidance_node]: get current polygon, index 0, vertices 388
+[INFO] [1795760372.670520032] [robot_avoidance_node]: 机器人的footprint和当前通道相临, 继续判断避让点是否在岔路口
+[INFO] [1795760372.670525996] [robot_avoidance_node]: 该避让点不在岔路口.
+[INFO] [1795760372.677494423] [robot_avoidance_node]: 横向候选 0 不可通过：与机器人轮廓相交，实际检查 0 个位姿，覆盖 [inf, -inf]，要求 [4.026, 8.026]
+[INFO] [1795760372.687482794] [robot_avoidance_node]: 横向候选 1 不可通过：与机器人轮廓相交，实际检查 0 个位姿，覆盖 [inf, -inf]，要求 [3.985, 7.985]
+[INFO] [1795760372.705349625] [robot_avoidance_node]: 横向候选 2 不可通过：与机器人轮廓相交，实际检查 0 个位姿，覆盖 [inf, -inf]，要求 [3.943, 7.943]
+[INFO] [1795760372.709136949] [robot_avoidance_node]: 横向候选 3 不可通过：与机器人轮廓相交，实际检查 0 个位姿，覆盖 [inf, -inf]，要求 [3.902, 7.902]
+[INFO] [1795760372.716690814] [robot_avoidance_node]: 横向候选 4 不可通过：与机器人轮廓相交，实际检查 0 个位姿，覆盖 [inf, -inf]，要求 [3.890, 7.890]
+[INFO] [1795760372.719467419] [robot_avoidance_node]: 横向候选 5 不可通过：与机器人轮廓相交，实际检查 0 个位姿，覆盖 [inf, -inf]，要求 [3.861, 7.861]
+[INFO] [1795760372.724338062] [robot_avoidance_node]: 横向候选 6 不可通过：与机器人轮廓相交，实际检查 0 个位姿，覆盖 [inf, -inf]，要求 [3.820, 7.820]
+[INFO] [1795760372.733502668] [robot_avoidance_node]: 横向候选 7 不可通过：与机器人轮廓相交，实际检查 0 个位姿，覆盖 [inf, -inf]，要求 [3.779, 7.779]
+[INFO] [1795760372.735745319] [robot_avoidance_node]: 横向候选 8 不可通过：与机器人轮廓相交，实际检查 0 个位姿，覆盖 [inf, -inf]，要求 [3.754, 7.754]
+[INFO] [1795760372.735833168] [robot_avoidance_node]: 未找到可通过路径
+[INFO] [1795760372.735858178] [robot_avoidance_node]: *********检测避让点是否可以通行所耗时间: 0.000000 seconds
+[INFO] [1795760372.739860732] [robot_avoidance_node]: Received request for service /check_car_passable
+[INFO] [1795760372.739903570] [robot_avoidance_node]: 寻找的避让点位置：26.957697,8.622481
+[INFO] [1795760372.739911789] [robot_avoidance_node]: 车子长宽：4.500000, 1.800000, 设置长宽：4.500000, 1.800000
+[INFO] [1795760372.739918067] [robot_avoidance_node]: 开始检测避让点是否可以通行...
+[INFO] [1795760372.739923340] [robot_avoidance_node]: 当前处于正常避车模式
+[INFO] [1795760372.739928359] [robot_avoidance_node]: Begin check passableness. Data source: service
+[INFO] [1795760372.739934070] [robot_avoidance_node]: 前摄像头看见车
+[INFO] [1795760372.739938133] [robot_avoidance_node]: robot_x: 26.957697, robot_y: 8.622481, robot_theta: 2.951905
+[INFO] [1795760372.739943076] [robot_avoidance_node]: car_x: 33.267329, car_y: 14.253402
+[INFO] [1795760372.739947660] [robot_avoidance_node]: car_length: 4.500000, car_width: 2.300000
+[INFO] [1795760372.739962094] [robot_avoidance_node]: get current polygon, index 0, vertices 388
+[INFO] [1795760372.739968331] [robot_avoidance_node]: get current polygon, index 0, vertices 388
+[INFO] [1795760372.739972086] [robot_avoidance_node]: publish topic /car_pose
+[INFO] [1795760372.740016915] [robot_avoidance_node]: get robot footprint success.
+[INFO] [1795760372.740021739] [robot_avoidance_node]: 当前机器人footprint: [ (1.159999, 0.660000), (1.160001, -0.660000), (-0.690001, -0.659999), (-0.690000, 0.660000), ]
+[INFO] [1795760372.740029102] [robot_avoidance_node]: 当前机器人footprint_map: [ (30.648825, 10.697717), (30.938616, 9.409920), (29.133747, 9.003776), (28.843958, 10.291573), ]
+[INFO] [1795760372.740054689] [robot_avoidance_node]: get current polygon, index 0, vertices 388
+[INFO] [1795760372.740066380] [robot_avoidance_node]: 机器人的footprint和当前通道相临, 继续判断避让点是否在岔路口
+[INFO] [1795760372.740072607] [robot_avoidance_node]: 该避让点不在岔路口.
+[INFO] [1795760372.744628641] [robot_avoidance_node]: 横向候选 0 不可通过：与机器人轮廓相交，实际检查 0 个位姿，覆盖 [inf, -inf]，要求 [3.932, 7.932]
+[INFO] [1795760372.751493400] [robot_avoidance_node]: 横向候选 1 不可通过：与机器人轮廓相交，实际检查 0 个位姿，覆盖 [inf, -inf]，要求 [3.882, 7.882]
+[INFO] [1795760372.756288857] [robot_avoidance_node]: 横向候选 2 不可通过：与机器人轮廓相交，实际检查 0 个位姿，覆盖 [inf, -inf]，要求 [3.833, 7.833]
+[INFO] [1795760372.761966115] [robot_avoidance_node]: 横向候选 3 不可通过：与机器人轮廓相交，实际检查 0 个位姿，覆盖 [inf, -inf]，要求 [3.783, 7.783]
+[INFO] [1795760372.767615932] [robot_avoidance_node]: 横向候选 4 不可通过：与机器人轮廓相交，实际检查 0 个位姿，覆盖 [inf, -inf]，要求 [3.769, 7.769]
+[INFO] [1795760372.770916087] [robot_avoidance_node]: 横向候选 5 不可通过：与机器人轮廓相交，实际检查 0 个位姿，覆盖 [inf, -inf]，要求 [3.734, 7.734]
+[INFO] [1795760372.777232995] [robot_avoidance_node]: 横向候选 6 不可通过：与机器人轮廓相交，实际检查 0 个位姿，覆盖 [inf, -inf]，要求 [3.685, 7.685]
+[INFO] [1795760372.798651921] [robot_avoidance_node]: 横向候选 7 不可通过：与机器人轮廓相交，实际检查 0 个位姿，覆盖 [inf, -inf]，要求 [3.635, 7.635]
+[INFO] [1795760372.807069135] [robot_avoidance_node]: 横向候选 8 不可通过：与机器人轮廓相交，实际检查 0 个位姿，覆盖 [inf, -inf]，要求 [3.606, 7.606]
+[INFO] [1795760372.807221931] [robot_avoidance_node]: 未找到可通过路径
+[INFO] [1795760372.807241577] [robot_avoidance_node]: *********检测避让点是否可以通行所耗时间: 0.100000 seconds
+[INFO] [1795760372.809553449] [robot_avoidance_node]: Received request for service /check_car_passable
+[INFO] [1795760372.809582527] [robot_avoidance_node]: 寻找的避让点位置：26.802364,10.722193
+[INFO] [1795760372.809590204] [robot_avoidance_node]: 车子长宽：4.500000, 1.800000, 设置长宽：4.500000, 1.800000
+[INFO] [1795760372.809596162] [robot_avoidance_node]: 开始检测避让点是否可以通行...
+[INFO] [1795760372.809600540] [robot_avoidance_node]: 当前处于正常避车模式
+[INFO] [1795760372.809605031] [robot_avoidance_node]: Begin check passableness. Data source: service
+[INFO] [1795760372.809610639] [robot_avoidance_node]: 前摄像头看见车
+[INFO] [1795760372.809614193] [robot_avoidance_node]: robot_x: 26.802364, robot_y: 10.722193, robot_theta: 2.826969
+[INFO] [1795760372.809619406] [robot_avoidance_node]: car_x: 33.267329, car_y: 14.253402
+[INFO] [1795760372.809623872] [robot_avoidance_node]: car_length: 4.500000, car_width: 2.300000
+[INFO] [1795760372.809636853] [robot_avoidance_node]: get current polygon, index 0, vertices 388
+[INFO] [1795760372.809643435] [robot_avoidance_node]: get current polygon, index 0, vertices 388
+[INFO] [1795760372.809647438] [robot_avoidance_node]: publish topic /car_pose
+[INFO] [1795760372.809694353] [robot_avoidance_node]: get robot footprint success.
+[INFO] [1795760372.809698992] [robot_avoidance_node]: 当前机器人footprint: [ (1.159999, 0.660000), (1.160001, -0.660000), (-0.690001, -0.659999), (-0.690000, 0.660000), ]
+[INFO] [1795760372.809706301] [robot_avoidance_node]: 当前机器人footprint_map: [ (30.648825, 10.697717), (30.938616, 9.409920), (29.133747, 9.003776), (28.843958, 10.291573), ]
+[INFO] [1795760372.809715668] [robot_avoidance_node]: get current polygon, index 0, vertices 388
+[INFO] [1795760372.809723428] [robot_avoidance_node]: 机器人的footprint和当前通道相临, 继续判断避让点是否在岔路口
+[INFO] [1795760372.809747364] [robot_avoidance_node]: 该避让点不在岔路口.
+[INFO] [1795760372.816865449] [robot_avoidance_node]: 横向候选 0 不可通过：与机器人轮廓相交，实际检查 0 个位姿，覆盖 [inf, -inf]，要求 [4.818, 8.818]
+[INFO] [1795760372.820543018] [robot_avoidance_node]: 横向候选 1 不可通过：与机器人轮廓相交，实际检查 0 个位姿，覆盖 [inf, -inf]，要求 [4.845, 8.845]
+[INFO] [1795760372.827619015] [robot_avoidance_node]: 横向候选 2 不可通过：与机器人轮廓相交，实际检查 0 个位姿，覆盖 [inf, -inf]，要求 [4.872, 8.872]
+[INFO] [1795760372.831665619] [robot_avoidance_node]: 横向候选 3 不可通过：与机器人轮廓相交，实际检查 0 个位姿，覆盖 [inf, -inf]，要求 [4.898, 8.898]
+[INFO] [1795760372.835069533] [robot_avoidance_node]: 横向候选 4 不可通过：与机器人轮廓相交，实际检查 0 个位姿，覆盖 [inf, -inf]，要求 [4.906, 8.906]
+[INFO] [1795760372.837692454] [robot_avoidance_node]: 横向候选 5 不可通过：与机器人轮廓相交，实际检查 0 个位姿，覆盖 [inf, -inf]，要求 [4.925, 8.925]
+[INFO] [1795760372.846967036] [robot_avoidance_node]: 横向候选 6 不可通过：与机器人轮廓相交，实际检查 0 个位姿，覆盖 [inf, -inf]，要求 [4.951, 8.951]
+[INFO] [1795760372.851177434] [robot_avoidance_node]: 横向候选 7 不可通过：与机器人轮廓相交，实际检查 0 个位姿，覆盖 [inf, -inf]，要求 [4.978, 8.978]
+[INFO] [1795760372.865955822] [robot_avoidance_node]: 横向候选 8 不可通过：与机器人轮廓相交，实际检查 0 个位姿，覆盖 [inf, -inf]，要求 [4.994, 8.994]
+[INFO] [1795760372.866065582] [robot_avoidance_node]: 未找到可通过路径
+[INFO] [1795760372.866085620] [robot_avoidance_node]: *********检测避让点是否可以通行所耗时间: 0.000000 seconds
+[INFO] [1795760372.868649253] [robot_avoidance_node]: Received request for service /check_car_passable
+[INFO] [1795760372.868696433] [robot_avoidance_node]: 寻找的避让点位置：26.678581,10.341828
+[INFO] [1795760372.868709871] [robot_avoidance_node]: 车子长宽：4.500000, 1.800000, 设置长宽：4.500000, 1.800000
+[INFO] [1795760372.868720119] [robot_avoidance_node]: 开始检测避让点是否可以通行...
+[INFO] [1795760372.868728599] [robot_avoidance_node]: 当前处于正常避车模式
+[INFO] [1795760372.868737320] [robot_avoidance_node]: Begin check passableness. Data source: service
+[INFO] [1795760372.868751536] [robot_avoidance_node]: 前摄像头看见车
+[INFO] [1795760372.868758548] [robot_avoidance_node]: robot_x: 26.678581, robot_y: 10.341828, robot_theta: 2.826969
+[INFO] [1795760372.868769187] [robot_avoidance_node]: car_x: 33.267329, car_y: 14.253402
+[INFO] [1795760372.868778126] [robot_avoidance_node]: car_length: 4.500000, car_width: 2.300000
+[INFO] [1795760372.868817028] [robot_avoidance_node]: get current polygon, index 0, vertices 388
+[INFO] [1795760372.868829776] [robot_avoidance_node]: get current polygon, index 0, vertices 388
+[INFO] [1795760372.868836878] [robot_avoidance_node]: publish topic /car_pose
+[INFO] [1795760372.869321992] [robot_avoidance_node]: get robot footprint success.
+[INFO] [1795760372.869517001] [robot_avoidance_node]: 当前机器人footprint: [ (1.159999, 0.660000), (1.160001, -0.660000), (-0.690001, -0.659999), (-0.690000, 0.660000), ]
+[INFO] [1795760372.870428350] [robot_avoidance_node]: 当前机器人footprint_map: [ (30.648825, 10.697717), (30.938616, 9.409920), (29.133747, 9.003776), (28.843958, 10.291573), ]
+[INFO] [1795760372.870496571] [robot_avoidance_node]: get current polygon, index 0, vertices 388
+[INFO] [1795760372.870908830] [robot_avoidance_node]: 机器人的footprint和当前通道相临, 继续判断避让点是否在岔路口
+[INFO] [1795760372.870923275] [robot_avoidance_node]: 该避让点不在岔路口.
+[INFO] [1795760372.896536633] [robot_avoidance_node]: 横向候选 0 不可通过：与机器人轮廓相交，实际检查 0 个位姿，覆盖 [inf, -inf]，要求 [4.810, 8.810]
+[INFO] [1795760372.901751769] [robot_avoidance_node]: 横向候选 1 不可通过：与机器人轮廓相交，实际检查 0 个位姿，覆盖 [inf, -inf]，要求 [4.835, 8.835]
+[INFO] [1795760372.906403636] [robot_avoidance_node]: 横向候选 2 不可通过：与机器人轮廓相交，实际检查 0 个位姿，覆盖 [inf, -inf]，要求 [4.861, 8.861]
+[INFO] [1795760372.909360467] [robot_avoidance_node]: 横向候选 3 不可通过：与机器人轮廓相交，实际检查 0 个位姿，覆盖 [inf, -inf]，要求 [4.887, 8.887]
+[INFO] [1795760372.910701255] [robot_avoidance_node]: 横向候选 4 不可通过：与机器人轮廓相交，实际检查 0 个位姿，覆盖 [inf, -inf]，要求 [4.895, 8.895]
+[INFO] [1795760372.913136270] [robot_avoidance_node]: 横向候选 5 不可通过：与机器人轮廓相交，实际检查 0 个位姿，覆盖 [inf, -inf]，要求 [4.913, 8.913]
+[INFO] [1795760372.915371667] [robot_avoidance_node]: 横向候选 6 不可通过：与机器人轮廓相交，实际检查 0 个位姿，覆盖 [inf, -inf]，要求 [4.939, 8.939]
+[INFO] [1795760372.916677350] [robot_avoidance_node]: 横向候选 7 不可通过：与机器人轮廓相交，实际检查 0 个位姿，覆盖 [inf, -inf]，要求 [4.965, 8.965]
+[INFO] [1795760372.917981179] [robot_avoidance_node]: 横向候选 8 不可通过：与机器人轮廓相交，实际检查 0 个位姿，覆盖 [inf, -inf]，要求 [4.980, 8.980]
+[INFO] [1795760372.918005648] [robot_avoidance_node]: 未找到可通过路径
+[INFO] [1795760372.918015254] [robot_avoidance_node]: *********检测避让点是否可以通行所耗时间: 0.000000 seconds
+[INFO] [1795760372.925657589] [robot_avoidance_node]: Received request for service /check_car_passable
+[INFO] [1795760372.926749515] [robot_avoidance_node]: 寻找的避让点位置：26.667483,9.095229
+[INFO] [1795760372.926769696] [robot_avoidance_node]: 车子长宽：4.500000, 1.800000, 设置长宽：4.500000, 1.800000
+[INFO] [1795760372.926776692] [robot_avoidance_node]: 开始检测避让点是否可以通行...
+[INFO] [1795760372.926781888] [robot_avoidance_node]: 当前处于正常避车模式
+[INFO] [1795760372.926786596] [robot_avoidance_node]: Begin check passableness. Data source: service
+[INFO] [1795760372.926816494] [robot_avoidance_node]: 前摄像头看见车
+[INFO] [1795760372.926823481] [robot_avoidance_node]: robot_x: 26.667483, robot_y: 9.095229, robot_theta: 2.888227
+[INFO] [1795760372.926830769] [robot_avoidance_node]: car_x: 33.267329, car_y: 14.253402
+[INFO] [1795760372.926836225] [robot_avoidance_node]: car_length: 4.500000, car_width: 2.300000
+[INFO] [1795760372.926867632] [robot_avoidance_node]: get current polygon, index 0, vertices 388
+[INFO] [1795760372.926878417] [robot_avoidance_node]: get current polygon, index 0, vertices 388
+[INFO] [1795760372.926883148] [robot_avoidance_node]: publish topic /car_pose
+[INFO] [1795760372.926933577] [robot_avoidance_node]: get robot footprint success.
+[INFO] [1795760372.926938403] [robot_avoidance_node]: 当前机器人footprint: [ (1.160000, 0.660000), (1.160000, -0.660000), (-0.690000, -0.660000), (-0.690000, 0.660000), ]
+[INFO] [1795760372.926945872] [robot_avoidance_node]: 当前机器人footprint_map: [ (30.647718, 10.698935), (30.939096, 9.411495), (29.134731, 9.003124), (28.843353, 10.290564), ]
+[INFO] [1795760372.926956560] [robot_avoidance_node]: get current polygon, index 0, vertices 388
+[INFO] [1795760372.927335668] [robot_avoidance_node]: 机器人的footprint和当前通道相临, 继续判断避让点是否在岔路口
+[INFO] [1795760372.927352164] [robot_avoidance_node]: 该避让点不在岔路口.
+[INFO] [1795760372.930755649] [robot_avoidance_node]: 横向候选 0 不可通过：与机器人轮廓相交，实际检查 0 个位姿，覆盖 [inf, -inf]，要求 [4.022, 8.022]
+[INFO] [1795760372.933295980] [robot_avoidance_node]: 横向候选 1 不可通过：与机器人轮廓相交，实际检查 0 个位姿，覆盖 [inf, -inf]，要求 [3.981, 7.981]
+[INFO] [1795760372.935838436] [robot_avoidance_node]: 横向候选 2 不可通过：与机器人轮廓相交，实际检查 0 个位姿，覆盖 [inf, -inf]，要求 [3.940, 7.940]
+[INFO] [1795760372.937599656] [robot_avoidance_node]: 横向候选 3 不可通过：与机器人轮廓相交，实际检查 0 个位姿，覆盖 [inf, -inf]，要求 [3.898, 7.898]
+[INFO] [1795760372.939183941] [robot_avoidance_node]: 横向候选 4 不可通过：与机器人轮廓相交，实际检查 0 个位姿，覆盖 [inf, -inf]，要求 [3.886, 7.886]
+[INFO] [1795760372.941492408] [robot_avoidance_node]: 横向候选 5 不可通过：与机器人轮廓相交，实际检查 0 个位姿，覆盖 [inf, -inf]，要求 [3.857, 7.857]
+[INFO] [1795760372.943849947] [robot_avoidance_node]: 横向候选 6 不可通过：与机器人轮廓相交，实际检查 0 个位姿，覆盖 [inf, -inf]，要求 [3.816, 7.816]
+[INFO] [1795760372.945607423] [robot_avoidance_node]: 横向候选 7 不可通过：与机器人轮廓相交，实际检查 0 个位姿，覆盖 [inf, -inf]，要求 [3.774, 7.774]
+[INFO] [1795760372.969789954] [robot_avoidance_node]: 横向候选 8 不可通过：与机器人轮廓相交，实际检查 0 个位姿，覆盖 [inf, -inf]，要求 [3.749, 7.749]
+[INFO] [1795760372.969913031] [robot_avoidance_node]: 未找到可通过路径
+[INFO] [1795760372.969934627] [robot_avoidance_node]: *********检测避让点是否可以通行所耗时间: 0.100000 seconds
+[INFO] [1795760373.008437064] [robot_avoidance_node]: Received request for service /check_car_passable
+[INFO] [1795760373.008504572] [robot_avoidance_node]: 寻找的避让点位置：26.554797,9.961463
+[INFO] [1795760373.008514108] [robot_avoidance_node]: 车子长宽：4.500000, 1.800000, 设置长宽：4.500000, 1.800000
+[INFO] [1795760373.008521105] [robot_avoidance_node]: 开始检测避让点是否可以通行...
+[INFO] [1795760373.008525617] [robot_avoidance_node]: 当前处于正常避车模式
+[INFO] [1795760373.008529899] [robot_avoidance_node]: Begin check passableness. Data source: service
+[INFO] [1795760373.008536098] [robot_avoidance_node]: 前摄像头看见车
+[INFO] [1795760373.008539708] [robot_avoidance_node]: robot_x: 26.554797, robot_y: 9.961463, robot_theta: 2.826969
+[INFO] [1795760373.008544596] [robot_avoidance_node]: car_x: 33.267329, car_y: 14.253402
+[INFO] [1795760373.008549243] [robot_avoidance_node]: car_length: 4.500000, car_width: 2.300000
+[INFO] [1795760373.008565470] [robot_avoidance_node]: get current polygon, index 0, vertices 388
+[INFO] [1795760373.009474333] [robot_avoidance_node]: get current polygon, index 0, vertices 388
+[INFO] [1795760373.009526353] [robot_avoidance_node]: publish topic /car_pose
+[INFO] [1795760373.009711733] [robot_avoidance_node]: get robot footprint success.
+[INFO] [1795760373.009724978] [robot_avoidance_node]: 当前机器人footprint: [ (1.160000, 0.660000), (1.160000, -0.660000), (-0.690000, -0.660000), (-0.690000, 0.660000), ]
+[INFO] [1795760373.009762119] [robot_avoidance_node]: 当前机器人footprint_map: [ (30.647718, 10.698935), (30.939096, 9.411495), (29.134731, 9.003124), (28.843353, 10.290564), ]
+[INFO] [1795760373.009777028] [robot_avoidance_node]: get current polygon, index 0, vertices 388
+[INFO] [1795760373.009796870] [robot_avoidance_node]: 机器人的footprint和当前通道相临, 继续判断避让点是否在岔路口
+[INFO] [1795760373.009805763] [robot_avoidance_node]: 该避让点不在岔路口.
+[INFO] [1795760373.024117762] [robot_avoidance_node]: 横向候选 0 不可通过：与机器人轮廓相交，实际检查 0 个位姿，覆盖 [inf, -inf]，要求 [4.109, 8.109]
+[INFO] [1795760373.027728901] [robot_avoidance_node]: 横向候选 1 不可通过：与机器人轮廓相交，实际检查 0 个位姿，覆盖 [inf, -inf]，要求 [4.075, 8.075]
+[INFO] [1795760373.033987098] [robot_avoidance_node]: 横向候选 2 不可通过：与机器人轮廓相交，实际检查 0 个位姿，覆盖 [inf, -inf]，要求 [4.041, 8.041]
+[INFO] [1795760373.036787504] [robot_avoidance_node]: 横向候选 3 不可通过：与机器人轮廓相交，实际检查 0 个位姿，覆盖 [inf, -inf]，要求 [4.007, 8.007]
+[INFO] [1795760373.039746496] [robot_avoidance_node]: 横向候选 4 不可通过：与机器人轮廓相交，实际检查 0 个位姿，覆盖 [inf, -inf]，要求 [3.997, 7.997]
+[INFO] [1795760373.043366930] [robot_avoidance_node]: 横向候选 5 不可通过：与机器人轮廓相交，实际检查 0 个位姿，覆盖 [inf, -inf]，要求 [3.974, 7.974]
+[INFO] [1795760373.049482728] [robot_avoidance_node]: 横向候选 6 不可通过：与机器人轮廓相交，实际检查 0 个位姿，覆盖 [inf, -inf]，要求 [3.940, 7.940]
+[INFO] [1795760373.052542158] [robot_avoidance_node]: 横向候选 7 不可通过：与机器人轮廓相交，实际检查 0 个位姿，覆盖 [inf, -inf]，要求 [3.906, 7.906]
+[INFO] [1795760373.055493564] [robot_avoidance_node]: 横向候选 8 不可通过：与机器人轮廓相交，实际检查 0 个位姿，覆盖 [inf, -inf]，要求 [3.885, 7.885]
+[INFO] [1795760373.055546715] [robot_avoidance_node]: 未找到可通过路径
+[INFO] [1795760373.055560144] [robot_avoidance_node]: *********检测避让点是否可以通行所耗时间: 0.000000 seconds
+[INFO] [1795760373.059372419] [robot_avoidance_node]: Received request for service /check_car_passable
+[INFO] [1795760373.059404306] [robot_avoidance_node]: 寻找的避让点位置：26.882276,8.229656
+[INFO] [1795760373.059412552] [robot_avoidance_node]: 车子长宽：4.500000, 1.800000, 设置长宽：4.500000, 1.800000
+[INFO] [1795760373.059418639] [robot_avoidance_node]: 开始检测避让点是否可以通行...
+[INFO] [1795760373.059423320] [robot_avoidance_node]: 当前处于正常避车模式
+[INFO] [1795760373.059427698] [robot_avoidance_node]: Begin check passableness. Data source: service
+[INFO] [1795760373.059433639] [robot_avoidance_node]: 前摄像头看见车
+[INFO] [1795760373.059437185] [robot_avoidance_node]: robot_x: 26.882276, robot_y: 8.229656, robot_theta: 2.951905
+[INFO] [1795760373.059442328] [robot_avoidance_node]: car_x: 33.267329, car_y: 14.253402
+[INFO] [1795760373.059446890] [robot_avoidance_node]: car_length: 4.500000, car_width: 2.300000
+[INFO] [1795760373.059461848] [robot_avoidance_node]: get current polygon, index 0, vertices 388
+[INFO] [1795760373.059471110] [robot_avoidance_node]: update current polygon, index 0, vertices 388
+[INFO] [1795760373.059474764] [robot_avoidance_node]: publish topic /car_pose
+[INFO] [1795760373.059513351] [robot_avoidance_node]: get robot footprint success.
+[INFO] [1795760373.059518278] [robot_avoidance_node]: 当前机器人footprint: [ (1.160000, 0.660000), (1.160000, -0.660000), (-0.690000, -0.660000), (-0.690000, 0.660000), ]
+[INFO] [1795760373.059533436] [robot_avoidance_node]: 当前机器人footprint_map: [ (30.647718, 10.698935), (30.939096, 9.411495), (29.134731, 9.003124), (28.843353, 10.290564), ]
+[INFO] [1795760373.059545982] [robot_avoidance_node]: update current polygon, index 0, vertices 388
+[INFO] [1795760373.059556472] [robot_avoidance_node]: 机器人的footprint和当前通道相临, 继续判断避让点是否在岔路口
+[INFO] [1795760373.059562191] [robot_avoidance_node]: 该避让点不在岔路口.
+[INFO] [1795760373.065760946] [robot_avoidance_node]: 横向候选 0 不可通过：与机器人轮廓相交，实际检查 0 个位姿，覆盖 [inf, -inf]，要求 [3.930, 7.930]
+[INFO] [1795760373.068047225] [robot_avoidance_node]: 横向候选 1 不可通过：与机器人轮廓相交，实际检查 0 个位姿，覆盖 [inf, -inf]，要求 [3.880, 7.880]
+[INFO] [1795760373.074790029] [robot_avoidance_node]: 横向候选 2 不可通过：与机器人轮廓相交，实际检查 0 个位姿，覆盖 [inf, -inf]，要求 [3.831, 7.831]
+[INFO] [1795760373.088085442] [robot_avoidance_node]: 横向候选 3 不可通过：与机器人轮廓相交，实际检查 0 个位姿，覆盖 [inf, -inf]，要求 [3.781, 7.781]
+[INFO] [1795760373.096125197] [robot_avoidance_node]: 横向候选 4 不可通过：与机器人轮廓相交，实际检查 0 个位姿，覆盖 [inf, -inf]，要求 [3.767, 7.767]
+[INFO] [1795760373.113066034] [robot_avoidance_node]: 横向候选 5 不可通过：与机器人轮廓相交，实际检查 0 个位姿，覆盖 [inf, -inf]，要求 [3.732, 7.732]
+[INFO] [1795760373.121800610] [robot_avoidance_node]: 横向候选 6 不可通过：与机器人轮廓相交，实际检查 0 个位姿，覆盖 [inf, -inf]，要求 [3.683, 7.683]
+[INFO] [1795760373.133785988] [robot_avoidance_node]: 横向候选 7 不可通过：与机器人轮廓相交，实际检查 2 个位姿，覆盖 [3.633, 3.647]，要求 [3.633, 7.633]
+[INFO] [1795760373.199354941] [robot_avoidance_node]: 横向候选 8 不可通过：与机器人轮廓相交，实际检查 16 个位姿，覆盖 [3.603, 4.123]，要求 [3.603, 7.603]
+[INFO] [1795760373.199456881] [robot_avoidance_node]: 未找到可通过路径
+[INFO] [1795760373.199532389] [robot_avoidance_node]: *********检测避让点是否可以通行所耗时间: 0.100000 seconds
+[INFO] [1795760373.225006701] [robot_avoidance_node]: Received request for service /check_car_passable
+[INFO] [1795760373.225061567] [robot_avoidance_node]: 寻找的避让点位置：26.431014,9.581097
+[INFO] [1795760373.225072292] [robot_avoidance_node]: 车子长宽：4.500000, 1.800000, 设置长宽：4.500000, 1.800000
+[INFO] [1795760373.225078299] [robot_avoidance_node]: 开始检测避让点是否可以通行...
+[INFO] [1795760373.225082423] [robot_avoidance_node]: 当前处于正常避车模式
+[INFO] [1795760373.225086764] [robot_avoidance_node]: Begin check passableness. Data source: service
+[INFO] [1795760373.225093160] [robot_avoidance_node]: 前摄像头看见车
+[INFO] [1795760373.225096795] [robot_avoidance_node]: robot_x: 26.431014, robot_y: 9.581097, robot_theta: 2.826969
+[INFO] [1795760373.225101602] [robot_avoidance_node]: car_x: 33.267329, car_y: 14.253402
+[INFO] [1795760373.225106398] [robot_avoidance_node]: car_length: 4.500000, car_width: 2.300000
+[INFO] [1795760373.225119252] [robot_avoidance_node]: get current polygon, index 0, vertices 388
+[INFO] [1795760373.225125865] [robot_avoidance_node]: get current polygon, index 0, vertices 388
+[INFO] [1795760373.225130038] [robot_avoidance_node]: publish topic /car_pose
+[INFO] [1795760373.225175089] [robot_avoidance_node]: get robot footprint success.
+[INFO] [1795760373.225179496] [robot_avoidance_node]: 当前机器人footprint: [ (1.160000, 0.660000), (1.160000, -0.660000), (-0.690000, -0.660000), (-0.690000, 0.660000), ]
+[INFO] [1795760373.225187156] [robot_avoidance_node]: 当前机器人footprint_map: [ (30.646927, 10.699801), (30.939438, 9.412620), (29.135433, 9.002662), (28.842922, 10.289844), ]
+[INFO] [1795760373.225196907] [robot_avoidance_node]: get current polygon, index 0, vertices 388
+[INFO] [1795760373.225205110] [robot_avoidance_node]: 机器人的footprint和当前通道相临, 继续判断避让点是否在岔路口
+[INFO] [1795760373.225210837] [robot_avoidance_node]: 该避让点不在岔路口.
+[INFO] [1795760373.238057481] [robot_avoidance_node]: 横向候选 0 不可通过：与机器人轮廓相交，实际检查 0 个位姿，覆盖 [inf, -inf]，要求 [4.112, 8.112]
+[INFO] [1795760373.244036393] [robot_avoidance_node]: 横向候选 1 不可通过：与机器人轮廓相交，实际检查 0 个位姿，覆盖 [inf, -inf]，要求 [4.078, 8.078]
+[INFO] [1795760373.246941840] [robot_avoidance_node]: 横向候选 2 不可通过：与机器人轮廓相交，实际检查 0 个位姿，覆盖 [inf, -inf]，要求 [4.045, 8.045]
+[INFO] [1795760373.254266574] [robot_avoidance_node]: 横向候选 3 不可通过：与机器人轮廓相交，实际检查 0 个位姿，覆盖 [inf, -inf]，要求 [4.011, 8.011]
+[INFO] [1795760373.273429882] [robot_avoidance_node]: 横向候选 4 不可通过：与机器人轮廓相交，实际检查 0 个位姿，覆盖 [inf, -inf]，要求 [4.001, 8.001]
+[INFO] [1795760373.299474208] [robot_avoidance_node]: 横向候选 5 不可通过：与机器人轮廓相交，实际检查 0 个位姿，覆盖 [inf, -inf]，要求 [3.978, 7.978]
+[INFO] [1795760373.317247223] [robot_avoidance_node]: 横向候选 6 不可通过：与机器人轮廓相交，实际检查 0 个位姿，覆盖 [inf, -inf]，要求 [3.944, 7.944]
+[INFO] [1795760373.318965199] [robot_avoidance_node]: 横向候选 7 不可通过：与机器人轮廓相交，实际检查 0 个位姿，覆盖 [inf, -inf]，要求 [3.910, 7.910]
+[INFO] [1795760373.327374178] [robot_avoidance_node]: 横向候选 8 不可通过：与机器人轮廓相交，实际检查 0 个位姿，覆盖 [inf, -inf]，要求 [3.890, 7.890]
+[INFO] [1795760373.327462534] [robot_avoidance_node]: 未找到可通过路径
+[INFO] [1795760373.327489413] [robot_avoidance_node]: *********检测避让点是否可以通行所耗时间: 0.100000 seconds
+[INFO] [1795760373.331130288] [robot_avoidance_node]: Received request for service /check_car_passable
+[INFO] [1795760373.331161021] [robot_avoidance_node]: 寻找的避让点位置：26.567218,8.708000
+[INFO] [1795760373.331168162] [robot_avoidance_node]: 车子长宽：4.500000, 1.800000, 设置长宽：4.500000, 1.800000
+[INFO] [1795760373.331173619] [robot_avoidance_node]: 开始检测避让点是否可以通行...
+[INFO] [1795760373.331178357] [robot_avoidance_node]: 当前处于正常避车模式
+[INFO] [1795760373.331182623] [robot_avoidance_node]: Begin check passableness. Data source: service
+[INFO] [1795760373.331189264] [robot_avoidance_node]: 前摄像头看见车
+[INFO] [1795760373.331193233] [robot_avoidance_node]: robot_x: 26.567218, robot_y: 8.708000, robot_theta: 2.888227
+[INFO] [1795760373.331198178] [robot_avoidance_node]: car_x: 33.267329, car_y: 14.253402
+[INFO] [1795760373.331202721] [robot_avoidance_node]: car_length: 4.500000, car_width: 2.300000
+[INFO] [1795760373.331217702] [robot_avoidance_node]: get current polygon, index 0, vertices 388
+[INFO] [1795760373.331224474] [robot_avoidance_node]: get current polygon, index 0, vertices 388
+[INFO] [1795760373.331228439] [robot_avoidance_node]: publish topic /car_pose
+[INFO] [1795760373.331279863] [robot_avoidance_node]: get robot footprint success.
+[INFO] [1795760373.331284208] [robot_avoidance_node]: 当前机器人footprint: [ (1.160000, 0.660000), (1.160001, -0.660000), (-0.690001, -0.659999), (-0.690000, 0.660000), ]
+[INFO] [1795760373.331291531] [robot_avoidance_node]: 当前机器人footprint_map: [ (30.645821, 10.701012), (30.939915, 9.414191), (29.136414, 9.002015), (28.842321, 10.288836), ]
+[INFO] [1795760373.331301751] [robot_avoidance_node]: get current polygon, index 0, vertices 388
+[INFO] [1795760373.331312778] [robot_avoidance_node]: 机器人的footprint和当前通道相临, 继续判断避让点是否在岔路口
+[INFO] [1795760373.331318571] [robot_avoidance_node]: 该避让点不在岔路口.
+[INFO] [1795760373.335142572] [robot_avoidance_node]: 横向候选 0 不可通过：与机器人轮廓相交，实际检查 0 个位姿，覆盖 [inf, -inf]，要求 [4.019, 8.019]
+[INFO] [1795760373.343933960] [robot_avoidance_node]: 横向候选 1 不可通过：与机器人轮廓相交，实际检查 0 个位姿，覆盖 [inf, -inf]，要求 [3.978, 7.978]
+[INFO] [1795760373.357800011] [robot_avoidance_node]: 横向候选 2 不可通过：与机器人轮廓相交，实际检查 0 个位姿，覆盖 [inf, -inf]，要求 [3.936, 7.936]
+[INFO] [1795760373.375698936] [robot_avoidance_node]: 横向候选 3 不可通过：与机器人轮廓相交，实际检查 0 个位姿，覆盖 [inf, -inf]，要求 [3.894, 7.894]
+[INFO] [1795760373.377523460] [robot_avoidance_node]: 横向候选 4 不可通过：与机器人轮廓相交，实际检查 0 个位姿，覆盖 [inf, -inf]，要求 [3.882, 7.882]
+[INFO] [1795760373.385675961] [robot_avoidance_node]: 横向候选 5 不可通过：与机器人轮廓相交，实际检查 0 个位姿，覆盖 [inf, -inf]，要求 [3.853, 7.853]
+[INFO] [1795760373.395839710] [robot_avoidance_node]: 横向候选 6 不可通过：与机器人轮廓相交，实际检查 0 个位姿，覆盖 [inf, -inf]，要求 [3.811, 7.811]
+[INFO] [1795760373.398387265] [robot_avoidance_node]: 横向候选 7 不可通过：与机器人轮廓相交，实际检查 0 个位姿，覆盖 [inf, -inf]，要求 [3.769, 7.769]
+[INFO] [1795760373.401605557] [robot_avoidance_node]: 横向候选 8 不可通过：与机器人轮廓相交，实际检查 0 个位姿，覆盖 [inf, -inf]，要求 [3.744, 7.744]
+[INFO] [1795760373.401650637] [robot_avoidance_node]: 未找到可通过路径
+[INFO] [1795760373.401660890] [robot_avoidance_node]: *********检测避让点是否可以通行所耗时间: 0.000000 seconds
+[INFO] [1795760373.405122956] [robot_avoidance_node]: Received request for service /check_car_passable
+[INFO] [1795760373.405169640] [robot_avoidance_node]: 寻找的避让点位置：26.307230,9.200732
+[INFO] [1795760373.405181352] [robot_avoidance_node]: 车子长宽：4.500000, 1.800000, 设置长宽：4.500000, 1.800000
+[INFO] [1795760373.405189807] [robot_avoidance_node]: 开始检测避让点是否可以通行...
+[INFO] [1795760373.405196074] [robot_avoidance_node]: 当前处于正常避车模式
+[INFO] [1795760373.405230351] [robot_avoidance_node]: Begin check passableness. Data source: service
+[INFO] [1795760373.405240933] [robot_avoidance_node]: 前摄像头看见车
+[INFO] [1795760373.405246309] [robot_avoidance_node]: robot_x: 26.307230, robot_y: 9.200732, robot_theta: 2.826969
+[INFO] [1795760373.405254553] [robot_avoidance_node]: car_x: 33.267329, car_y: 14.253402
+[INFO] [1795760373.405260740] [robot_avoidance_node]: car_length: 4.500000, car_width: 2.300000
+[INFO] [1795760373.405291331] [robot_avoidance_node]: get current polygon, index 0, vertices 388
+[INFO] [1795760373.405301552] [robot_avoidance_node]: get current polygon, index 0, vertices 388
+[INFO] [1795760373.405307696] [robot_avoidance_node]: publish topic /car_pose
+[INFO] [1795760373.405398892] [robot_avoidance_node]: get robot footprint success.
+[INFO] [1795760373.405406233] [robot_avoidance_node]: 当前机器人footprint: [ (1.160000, 0.660000), (1.160001, -0.660000), (-0.690001, -0.659999), (-0.690000, 0.660000), ]
+[INFO] [1795760373.405413778] [robot_avoidance_node]: 当前机器人footprint_map: [ (30.645821, 10.701012), (30.939915, 9.414191), (29.136414, 9.002015), (28.842321, 10.288836), ]
+[INFO] [1795760373.405424234] [robot_avoidance_node]: get current polygon, index 0, vertices 388
+[INFO] [1795760373.405438547] [robot_avoidance_node]: 机器人的footprint和当前通道相临, 继续判断避让点是否在岔路口
+[INFO] [1795760373.405444890] [robot_avoidance_node]: 该避让点不在岔路口.
+[INFO] [1795760373.415187313] [robot_avoidance_node]: 横向候选 0 不可通过：与机器人轮廓相交，实际检查 0 个位姿，覆盖 [inf, -inf]，要求 [4.115, 8.115]
+[INFO] [1795760373.416925553] [robot_avoidance_node]: 横向候选 1 不可通过：与机器人轮廓相交，实际检查 0 个位姿，覆盖 [inf, -inf]，要求 [4.081, 8.081]
+[INFO] [1795760373.418804293] [robot_avoidance_node]: 横向候选 2 不可通过：与机器人轮廓相交，实际检查 0 个位姿，覆盖 [inf, -inf]，要求 [4.048, 8.048]
+[INFO] [1795760373.424497289] [robot_avoidance_node]: 横向候选 3 不可通过：与机器人轮廓相交，实际检查 0 个位姿，覆盖 [inf, -inf]，要求 [4.015, 8.015]
+[INFO] [1795760373.426103083] [robot_avoidance_node]: 横向候选 4 不可通过：与机器人轮廓相交，实际检查 0 个位姿，覆盖 [inf, -inf]，要求 [4.004, 8.004]
+[INFO] [1795760373.427800598] [robot_avoidance_node]: 横向候选 5 不可通过：与机器人轮廓相交，实际检查 0 个位姿，覆盖 [inf, -inf]，要求 [3.981, 7.981]
+[INFO] [1795760373.430209539] [robot_avoidance_node]: 横向候选 6 不可通过：与机器人轮廓相交，实际检查 0 个位姿，覆盖 [inf, -inf]，要求 [3.948, 7.948]
+[INFO] [1795760373.438794028] [robot_avoidance_node]: 横向候选 7 不可通过：与机器人轮廓相交，实际检查 0 个位姿，覆盖 [inf, -inf]，要求 [3.915, 7.915]
+[INFO] [1795760373.441998740] [robot_avoidance_node]: 横向候选 8 不可通过：与机器人轮廓相交，实际检查 0 个位姿，覆盖 [inf, -inf]，要求 [3.894, 7.894]
+[INFO] [1795760373.442072590] [robot_avoidance_node]: 未找到可通过路径
+[INFO] [1795760373.442084121] [robot_avoidance_node]: *********检测避让点是否可以通行所耗时间: 0.100000 seconds
+[INFO] [1795760373.445313407] [robot_avoidance_node]: Received request for service /check_car_passable
+[INFO] [1795760373.445345832] [robot_avoidance_node]: 寻找的避让点位置：26.806856,7.836830
+[INFO] [1795760373.445353863] [robot_avoidance_node]: 车子长宽：4.500000, 1.800000, 设置长宽：4.500000, 1.800000
+[INFO] [1795760373.445359227] [robot_avoidance_node]: 开始检测避让点是否可以通行...
+[INFO] [1795760373.445363921] [robot_avoidance_node]: 当前处于正常避车模式
+[INFO] [1795760373.445368283] [robot_avoidance_node]: Begin check passableness. Data source: service
+[INFO] [1795760373.445374132] [robot_avoidance_node]: 前摄像头看见车
+[INFO] [1795760373.445378318] [robot_avoidance_node]: robot_x: 26.806856, robot_y: 7.836830, robot_theta: 2.951905
+[INFO] [1795760373.445383294] [robot_avoidance_node]: car_x: 33.267329, car_y: 14.253402
+[INFO] [1795760373.445388268] [robot_avoidance_node]: car_length: 4.500000, car_width: 2.300000
+[INFO] [1795760373.445403874] [robot_avoidance_node]: get current polygon, index 0, vertices 388
+[INFO] [1795760373.445413947] [robot_avoidance_node]: update current polygon, index 0, vertices 388
+[INFO] [1795760373.445417926] [robot_avoidance_node]: publish topic /car_pose
+[INFO] [1795760373.445468384] [robot_avoidance_node]: get robot footprint success.
+[INFO] [1795760373.445472807] [robot_avoidance_node]: 当前机器人footprint: [ (1.160000, 0.660000), (1.160001, -0.660000), (-0.690001, -0.659999), (-0.690000, 0.660000), ]
+[INFO] [1795760373.445480015] [robot_avoidance_node]: 当前机器人footprint_map: [ (30.645821, 10.701012), (30.939915, 9.414191), (29.136414, 9.002015), (28.842321, 10.288836), ]
+[INFO] [1795760373.445491995] [robot_avoidance_node]: update current polygon, index 0, vertices 388
+[INFO] [1795760373.445521668] [robot_avoidance_node]: 机器人的footprint和当前通道不相临, 不影响汽车通行, return true
+[INFO] [1795760373.445526661] [robot_avoidance_node]: *********检测避让点是否可以通行所耗时间: 0.000000 seconds
+[INFO] [1795760495.590396341] [rclcpp]: signal_handler(signum=2)

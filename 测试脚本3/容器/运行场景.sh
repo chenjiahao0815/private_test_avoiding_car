@@ -4,6 +4,11 @@ DIR="$(cd "$(dirname "$0")" && pwd)"
 ID="${1:?需要运行编号}"
 HOLD="${2:-1}"
 RUN="$DIR/logs/$ID"
+AVOID_PARAMS="$RUN/避车参数"
+if [ ! -r "$AVOID_PARAMS/garage_avoidance_pkg/garage_navigator/params/config.yaml" ]; then
+  echo "本轮测试缺少本地避车包的参数文件 $AVOID_PARAMS" >&2
+  exit 1
+fi
 # ASCII 路径传给 Nav2，避免旧 launch 把中文路径转义后写入参数。
 FIELD="/tmp/avoid_scene3/$ID"
 WS=/root/avoid_scene3_ws
@@ -85,16 +90,18 @@ wait_active /behavior_server
 # Nav2 使用容器自带接口；避车节点使用本次编译的接口和程序。
 source "$WS/install/local_setup.bash"
 python3 "$DIR/场景测试.py" --check-interface | tee "$RUN/运行信息/interface_check.log"
-start 通过性_robot_avoidance robot_avoidance ros2 run robot_avoidance robot_avoidance --ros-args \
-  --params-file "$WS/install/robot_avoidance/share/robot_avoidance/params/config.yaml" \
-  -p use_sim_time:=true -p car_avoidance_demonstration:=false
+start 通过性_robot_avoidance robot_avoidance ros2 run robot_avoidance robot_avoidance --ros-args -p car_avoidance_demonstration:=false \
+  --params-file "$AVOID_PARAMS/robot_avoidance/params/config.yaml" \
+  -p use_sim_time:=true
 start 右边沿路径_compute_right_edge_path compute_right_edge_path ros2 run garage_utils compute_right_edge_path_server_node --ros-args \
-  --params-file "$WS/install/garage_utils/share/garage_utils/params/config.yaml" -p use_sim_time:=true
-start 贴边_welt_model welt_model ros2 run welt_model welt_model --ros-args -p use_sim_time:=true
+  --params-file "$AVOID_PARAMS/garage_avoidance_pkg/garage_utils/params/config.yaml" -p use_sim_time:=true
+start 贴边_welt_model welt_model ros2 run welt_model welt_model --ros-args \
+  --params-file "$AVOID_PARAMS/welt_model/config/params.yaml" -p use_sim_time:=true
 start 找点_find_parking_space find_parking_space ros2 run find_free_space find_parking_space --ros-args \
-  --params-file "$WS/install/find_free_space/share/find_free_space/params/config.yaml" \
-  -p use_sim_time:=true -p outside_min:=1.1 -p outside_max:=1.4 -p enable_dual_side:=true
-start 避车行为树_garage_navigator garage_navigator ros2 launch garage_navigator navigation_launch.py use_sim_time:=true
+  --params-file "$AVOID_PARAMS/find_free_space/params/config.yaml" \
+  -p use_sim_time:=true
+start 避车行为树_garage_navigator garage_navigator ros2 launch garage_navigator navigation_launch.py use_sim_time:=true \
+  params_file:="$AVOID_PARAMS/garage_avoidance_pkg/garage_navigator/params/config.yaml"
 wait_active /bt_garage_navigator
 value=$(timeout 15 ros2 param get /bt_garage_navigator use_sim_time)
 printf '%s %s\n' /bt_garage_navigator "$value" | tee "$RUN/运行信息/clock_check.log"

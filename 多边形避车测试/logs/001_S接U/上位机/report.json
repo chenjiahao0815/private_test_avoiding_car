@@ -1,0 +1,92 @@
+{
+  "case": "S接U",
+  "title": "S 形接 U 形掉头，再沿平行车道返回",
+  "mode": "auto",
+  "定位": {
+    "map_pose": [
+      9.654,
+      9.755,
+      0.345
+    ],
+    "gazebo_error": 0.0
+  },
+  "拟合": {
+    "vertices": 388,
+    "samples": [
+      126,
+      108
+    ],
+    "lengths": [
+      62.46,
+      53.13
+    ]
+  },
+  "行驶": {
+    "trigger_s": 24.0,
+    "length": 57.9
+  },
+  "来车": {
+    "robot": [
+      29.662,
+      9.799,
+      0.195
+    ],
+    "robot_s": 24.57,
+    "robot_offset_from_center": 0.42,
+    "car": [
+      33.267,
+      14.253,
+      4.413
+    ],
+    "car_s": 30.52
+  },
+  "通过性": {
+    "passable": false
+  },
+  "找点": {
+    "target": [
+      26.807,
+      7.837,
+      2.952
+    ],
+    "source": "auto",
+    "movement": "reverse",
+    "expected_robot_yaw": -0.19,
+    "where": {
+      "along": -2.32,
+      "lateral": -2.28,
+      "side": "右",
+      "in_corridor": false
+    }
+  },
+  "停靠": {
+    "robot": [
+      26.943,
+      7.8,
+      -0.211
+    ],
+    "distance": 0.141,
+    "find_yaw_deg": 169.1,
+    "expected_yaw_error_deg": 1.2,
+    "max_turn_from_start_deg": 34.7,
+    "faces_away_from_car": false,
+    "yaw_vs_corridor_tangent_deg": 0.9,
+    "heading": "顺行驶方向",
+    "where": {
+      "along": -2.24,
+      "lateral": -2.29,
+      "side": "右",
+      "in_corridor": false
+    },
+    "seconds": 28.1
+  },
+  "避车结束": {
+    "wait_seconds": 21.9,
+    "feedback_states": [
+      0,
+      1,
+      2
+    ],
+    "reason": "goal completed."
+  }
+}

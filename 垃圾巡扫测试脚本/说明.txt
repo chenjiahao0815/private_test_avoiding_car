@@ -1,0 +1,21 @@
+垃圾巡扫测试脚本
+
+在本目录执行 ./运行场景.sh。默认复用 capella-ros-core-1，启动 Gazebo 和 RViz，巡扫结束后保留窗口。Ctrl+C 清理本轮进程。--no-hold 完成后退出。--headless 隐藏 Gazebo 客户端并保留 RViz。--wall-x 改变贴边用例 G5 的横坐标，默认 x=6.125。同批垃圾随之平移，触发点吸附到最近的第三直道航点。AVOID_TEST_CONTAINER 可指定有同样安装与 /root/avoid_ws 绑定挂载的容器。
+
+地图和 Gazebo
+  运行时从相邻 测试脚本/容器 读取 生成测试场.py 和 避车测试.rviz 模板。地图沿用参考测试场的空闲地面、外围未知区和围墙。场景坐标下栅格与 Gazebo world 共用一份墙的位置、长度、角度和厚度。
+  Gazebo 启动容器里的 TurtleBot3 模型，由模型提供 /clock、/odom、odom 到 base_footprint 和雷达。robot_state_publisher 提供车体与传感器 TF，map 到 odom 在本轮按同坐标系发布。起点和终点都比对 Gazebo 实体位置与 map 到 base_link。
+  RViz 保留参考配置的地图、网格、TF、全局和局部代价地图、两套车身轮廓、里程计、规划与 TEB 控制器显示。机器人模型订阅 /robot_description。插件垃圾点、贴边点与检查范围直接订阅 /insert_garbage_pose、/insert_anchor_point、/insert_footprint_check。测试脚本在 /sweep_test/scene 额外标注检测输入和任务航点，/sweep_test/trace 显示订阅 TF 得到的历史轨迹。Views 中可切换到跟车俯视。
+
+手动加墙
+  编辑 场景.json 的 walls 可预设墙。start、end 是 map 坐标，width 是厚度，单位米。第一段墙用于自动贴边验收。
+  RViz 中选择 Publish Point 并点选墙的两端，不同两次点之间的距离至少一个地图栅格。wall_editor 由 /clicked_point 接收坐标，在 Gazebo 生成碰撞和视觉墙体，之后调用 /map_server/load_map，使 Nav2 的 StaticLayer 同步占据格。wall_editor.log 和 walls.json 记录本轮添加的墙。
+
+导航和检测
+  每轮将本地 nav2_behavior_tree 源码编译为独立的 InsertGarbagePose 和 RemovePassedGoals 插件，生成带 enable_wall_edge_insert 的本轮 sweep.xml。Nav2 使用容器原启动流程的本轮副本，默认 ROS 域 196，Gazebo 主端口 11366。可通过 SWEEP_TEST_ROS_DOMAIN_ID 和 SWEEP_TEST_GAZEBO_PORT 在独立环境复测。
+  lanes 定义三条横向直道和两端相切的半圆，一次性发送 NavigateThroughPoses。batches 按任务先后列出原始导航点 waypoint 和该点的一组 piles。车进入导航点 0.65 米范围，且上一批已进入并退出剩余航点队列，才触发本批。默认四批，每批两堆。每批在同一个定时器回调内交替发送该批所有堆的确认样本。
+  上侧长墙的内侧边线在 y=11.45 m。G5 至 G8 分两批放在靠墙侧，其中 G5 验证贴边分支。本场景的贴边外移量为 0.45 m。验收要求车体参考点距四个原始垃圾点均不超过 0.65 m。
+  结果核对触发前是否提前驶近、同批插点是否进入同一份航点队列、各批是否重叠，并检查墙体代价 254、两个掉头、导航规划与实走轨迹，以及贴边方向、轮廓和终点。测量以机器人参考点与 Nav2 发布的规划轮廓为准，扫刷覆盖需要另测。
+
+结果
+  logs/latest 指向最近一轮。report.json 含验收、Gazebo 与 TF 对照及垃圾检测记录，trajectory.json 记录实测 [相对秒, x, y]。plans.json 和 goal_queues.json 分别记录全局规划与运行中的剩余航点。scene.world、scene.pgm、scene.rviz、nav2.log 和 sweep.xml 用于复查。

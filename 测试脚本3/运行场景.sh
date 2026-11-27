@@ -2,6 +2,7 @@
 # 默认编译当前源码并运行唯一场景。--no-build 复用本套工作区；--no-hold 结束后清理。
 set -eo pipefail
 ROOT="$(cd "$(dirname "$0")" && pwd)"
+source "$ROOT/../避车参数.sh"
 CTR="${AVOID_TEST_CONTAINER:-capella-ros-core-1}"
 DEST=/capella/avoid_test3
 BUILD=1
@@ -19,6 +20,7 @@ RUN="$ROOT/logs/$ID"
 mkdir -p "$RUN"
 docker exec "$CTR" mkdir -p "$DEST/logs/$ID"
 tar -C "$ROOT/容器" --exclude=__pycache__ -cf - . | docker exec -i "$CTR" tar -xf - -C "$DEST"
+sync_avoidance_params "$CTR" "$DEST/logs/$ID/避车参数"
 sync_logs() {
   # 容器有搬迁前的失效 bind mount 时 docker cp 会失败；从正在运行的容器内导出。
   docker exec "$CTR" tar -C "$DEST/logs/$ID" -cf - . 2>/dev/null \

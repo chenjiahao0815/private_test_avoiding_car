@@ -1,0 +1,25 @@
+welt_model_node:
+  ros__parameters:
+    # 碰撞检测参数
+    width_extend: 0.15         # 宽度方向的扩展阈值（米）
+    move_predict_far: 1.5      # 在目标点远处时，后退/前进方向的预测距离（米）
+    move_predict_near: 0.3     # 在目标点近处时，后退/前进方向的预测距离（米）
+    
+    # 控制参数
+    welt_timeout: 60.0         # 整个action的超时时间（秒）
+    moving_timeout: 30.0       # 移动阶段的超时时间（秒）
+    stop_timeout: 3.0          # 停止检测超时时间（秒）
+    
+    # 运动控制参数
+    linear_velocity_far: 0.5       # 在目标点远处时，直线运动速度（米/秒）
+    linear_velocity_near: 0.3      # 在目标点近处时，直线运动速度（米/秒）
+    angular_velocity: 0.2      # 旋转角速度（弧度/秒）
+    goal_tolerance: 0.2        # 目标点位置容差（米）
+    angle_tolerance: 0.05      # 角度容差（弧度）
+    moving_to_goal_angle_threshold: 0.2 # 移动到目标点时的角度阈值（弧度）,大于这个值就要调节速度，小于这个值就不要调节
+    
+    # 碰撞检测分辨率
+    collision_check_resolution: 0.1   # 碰撞检测步长（米）
+
+    fix_inside_goal_rotation_threshold: 15.0 # 允许双向旋转角度阈值（度）
+    check_collision_rotation_threshold: 15.0 # 碰撞检测旋转角度阈值（度）

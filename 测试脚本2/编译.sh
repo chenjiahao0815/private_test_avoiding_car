@@ -9,7 +9,8 @@ WORKSPACE=/root/avoid_scene2_ws
 LOG_ROOT="${AVOID_TEST_LOG_DIR:-/tmp/avoid_test2_logs}"
 mkdir -p "$LOG_ROOT"
 docker exec "$CTR" mkdir -p "$WORKSPACE/src"
-for item in capella_msgs/capella_ros_msg capella_msgs/garage_utils_msgs \
+for item in capella_msgs/capella_ros_msg capella_msgs/capella_ros_service_interfaces \
+  capella_msgs/garage_utils_msgs garage_avoidance_pkg/garage_road_model \
   garage_avoidance_pkg/garage_behavior_tree garage_avoidance_pkg/garage_navigator \
   garage_avoidance_pkg/garage_utils find_free_space robot_avoidance welt_model; do
   package="${item##*/}"

@@ -1,0 +1,42 @@
+robot_avoidance_node:
+  ros__parameters:
+    car_path_extend_max: 2.0
+    short_side_offset: 0.5
+    car_width_inflation: 0.5
+    distance_robot_to_rect: 1.5
+    debug: true
+    test_rate: 10000.0
+    car_robot_max_dis: 10.0
+    out_of_rect_max_dis: 1.0
+    
+    car_width_ratio: 1.0
+    car_length_ratio: 1.0
+    nearest_side_search_radius: 10.0  # 选近侧边时只投影机器人附近该半径内的采样段
+
+    car_path_rect_r: 0.0
+    car_path_rect_g: 0.0
+    car_path_rect_b: 1.0
+    car_path_rect_a: 0.4
+    car_path_rect_scale_x: 0.15
+
+    car_path_rect_start_r: 0.0
+    car_path_rect_start_g: 1.0
+    car_path_rect_start_b: 0.0
+    car_path_rect_start_a: 1.0
+    car_path_rect_start_scale_x: 0.05
+
+    car_path_rect_end_r: 0.0
+    car_path_rect_end_g: 0.0
+    car_path_rect_end_b: 1.0
+    car_path_rect_end_a: 1.0
+    car_path_rect_end_scale_x: 0.05
+
+    avoidance_point_footprint_r: 0.0
+    avoidance_point_footprint_g: 1.0
+    avoidance_point_footprint_b: 0.0
+    avoidance_point_footprint_a: 1.0
+    avoidance_point_footprint_scale_x: 0.05
+
+
+
+
