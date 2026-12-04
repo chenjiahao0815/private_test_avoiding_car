@@ -89,6 +89,7 @@ def run(report_path, auto_search):
             self.phase = "starting"
             self.car = None
             self.car_speed = 0.0
+            self.last_car_sample = None
             self.last_car_stamp = None
             self.footprint = None
             self.handles = []
@@ -122,7 +123,12 @@ def run(report_path, auto_search):
                     lambda msg: self.record_status(msg, self.find_status), latched)
                 self.create_subscription(GoalStatusArray, "/follow_path/_action/status",
                     lambda msg: self.record_status(msg, self.follow_status), latched)
-            if auto_search:
+            self.junction = None
+            if GEOMETRY.get("t_junction"):
+                from T型避车 import JunctionTest
+                self.junction = JunctionTest(self, GEOMETRY, latched)
+                self.report["parking_mode"] = "automatic"
+            if auto_search or self.junction:
                 self.create_subscription(Marker, "/marker_searching_rect", self.on_search_box, latched)
                 self.create_subscription(Marker, "/marker_selected_parking_point", self.on_selected_parking, latched)
             self.create_subscription(RoadModelArray, "/garage_road_models",
@@ -169,6 +175,7 @@ def run(report_path, auto_search):
         def on_selected_parking(self, msg):
             if msg.action == Marker.ADD and msg.type == Marker.ARROW:
                 pose = msg.pose
+                self.robot_at_selection = self.robot()
                 self.selected_parking = pose.position.x, pose.position.y, yaw_of(pose.orientation)
 
         def on_right_edge_path(self, msg):
@@ -192,10 +199,11 @@ def run(report_path, auto_search):
                     and self.costmap.data[iy * info.size_x + ix] == 254)
 
         def publish_parking_restrictions(self, parking):
-            self.no_go_pub.publish(Polygons())
+            if not GEOMETRY.get("field_replay"):
+                self.no_go_pub.publish(Polygons())
             parking_pose = self.stamp(*parking)
             stop_points = PoseArray(header=parking_pose.header)
-            if not auto_search and not right_edge_finish:
+            if not auto_search and not right_edge_finish and not self.junction:
                 stop_points.poses = [parking_pose.pose]
             self.points_pub.publish(stop_points)
             self.report["external_parking_points"] = len(stop_points.poses)
@@ -290,17 +298,24 @@ def run(report_path, auto_search):
             msg = CarDetectArray()
             if self.car is not None:
                 single = CarDetectSingle()
-                single.pose = self.stamp(*self.car, z=100.0)
-                single.size.x, single.size.y, single.size.z = 4.5, GEOMETRY.get("car_width", 1.8), 1.5
+                single.pose = self.stamp(*self.car, z=200.0 if GEOMETRY.get("field_replay") else 100.0)
+                single.size.x, single.size.y, single.size.z = GEOMETRY.get("car_length", 4.5), GEOMETRY.get("car_width", 1.8), 1.5
                 single.speed.header.frame_id = "map"
-                single.speed.twist.linear.x = self.car_speed
+                single.speed.twist.linear.x = self.car_speed * math.cos(self.car[2])
+                single.speed.twist.linear.y = self.car_speed * math.sin(self.car[2])
                 msg.results.append(single)
             return msg
 
         def tick(self):
+            if self.junction:
+                self.junction.advance_car()
             # 模拟实际发布端：有动车才发布，离开后停止消息，而非依赖空数组心跳。
             if self.car is not None:
-                self.car_pub.publish(self.cars())
+                sample = self.cars()
+                self.last_car_sample = sample
+                self.car_pub.publish(sample)
+                if self.junction:
+                    self.junction.all_cars.publish(sample)
                 self.last_car_stamp = self.now()
             pose = self.robot()
             if pose:
@@ -324,7 +339,7 @@ def run(report_path, auto_search):
             car.ns, car.id, car.type = "car", 1, Marker.CUBE
             if self.car:
                 car.pose = self.stamp(*self.car, z=0.75).pose
-                car.scale.x, car.scale.y, car.scale.z = 4.5, GEOMETRY.get("car_width", 1.8), 1.5
+                car.scale.x, car.scale.y, car.scale.z = GEOMETRY.get("car_length", 4.5), GEOMETRY.get("car_width", 1.8), 1.5
                 car.color.r, car.color.a = 0.9, 0.8
             else:
                 car.action = Marker.DELETE
@@ -412,6 +427,8 @@ def run(report_path, auto_search):
             ])
             parking = GEOMETRY["parking"]
             self.polygon_pub.publish(polygons)
+            if self.junction:
+                self.junction.publish()
             self.publish_parking_restrictions(parking)
             roads = self.wait(
                 lambda: self.road_models and len(self.road_models.roads) == len(self.corridors)
@@ -420,10 +437,23 @@ def run(report_path, auto_search):
                 30, "全部通道的道路模型")
             self.log("通道就绪", count=len(roads), corridor=GEOMETRY["smoke_corridor"],
                      map_sha256=GEOMETRY["map_sha256"])
+            if GEOMETRY.get("field_replay"):
+                from MK24现场回放 import replay
+                replay(self, GEOMETRY, polygons)
+                self.report["result"] = "PASS 现场避车回放"
+                self.save()
+                return
             if right_edge_finish:
                 self.wait(self.obstacle_marked, 20, "注入障碍写入全局代价地图")
                 self.log("代价地图障碍确认", injected_cells=GEOMETRY["obstacle_cells"],
                          obstacle_sample=GEOMETRY["obstacle_sample"], cost=254, car_width=GEOMETRY["car_width"])
+
+            if self.junction:
+                assert self.passable.wait_for_service(timeout_sec=15)
+                self.junction.verify_strategies()
+                if "comb_probes" not in GEOMETRY:
+                    from 目标车更新 import verify_target_updates
+                    verify_target_updates(self, polygons)
 
             nav, nav_result = self.send_nav(FINISH)
             self.log("原任务导航已接收", target=FINISH)
@@ -443,11 +473,15 @@ def run(report_path, auto_search):
             car_yaw = yaw if right_edge_finish else yaw + math.pi
             self.car = (pose[0] + car_distance * math.cos(yaw), pose[1] + car_distance * math.sin(yaw), car_yaw)
             self.car_speed = 0.5
+            if self.junction:
+                self.car = GEOMETRY["car_start"]
+                self.car_speed = 0.0
             self.wait(lambda: self.last_car_stamp is not None, 3, "来车消息发布")
             assert self.passable.wait_for_service(timeout_sec=15)
+            detection = self.last_car_sample.results[0]
             request = IsCarPassable.Request(
-                robot_pose=self.stamp(*pose), car_pose=self.stamp(*self.car, z=100.0),
-                size=self.cars().results[0].size, find_parking_point=False)
+                robot_pose=self.stamp(*pose), car_pose=detection.pose,
+                size=detection.size, find_parking_point=False)
             response = self.passable.call_async(request)
             self.wait(response.done, 10, "车辆通过性结果")
             assert not response.result().is_car_passable, "当前车和机器人可以直接错车，未触发避车"
@@ -467,14 +501,17 @@ def run(report_path, auto_search):
                     states.append(state)
 
             previous_follow = set(self.follow_status) if right_edge_finish else set()
-            goal = GarageVehicleAvoidance.Goal(polygons=polygons.polygons, cars_information=self.cars())
+            goal = GarageVehicleAvoidance.Goal(polygons=polygons.polygons, cars_information=self.last_car_sample)
             sent = self.avoid.send_goal_async(goal, feedback_callback=feedback)
             self.wait(sent.done, 15, "避车 Action 接收")
             handle = sent.result()
             assert handle.accepted, "避车 Action 拒绝"
             self.handles.append(handle)
             result = handle.get_result_async()
-            if right_edge_finish:
+            if self.junction:
+                self.junction.armed = True
+                self.junction.verify_blocked_spur(result, states, right_edge_idle_timeout())
+            elif right_edge_finish:
                 self.verify_right_edge_exit(result, states, previous_follow)
             else:
                 self.verify_parking(result, states, parking)
@@ -526,6 +563,8 @@ def run(report_path, auto_search):
             self.log("恢复并到达原目标", pose=pose, target=FINISH)
 
         def artifacts(self):
+            if self.junction:
+                self.junction.save_map()
             (self.report_path.parent / 'commands.json').write_text(json.dumps(self.commands))
             (self.report_path.parent / "trajectory.json").write_text(json.dumps(self.trace, ensure_ascii=False))
     rclpy.init()
@@ -533,7 +572,7 @@ def run(report_path, auto_search):
     code = 0
     try:
         node.execute()
-        print(f"PASS {GEOMETRY['case']}，已恢复原导航", flush=True)
+        print(f"PASS {GEOMETRY['case']}", flush=True)
     except Exception as exc:
         node.report["result"] = f"FAIL {exc}"
         node.report["error_type"] = type(exc).__name__

@@ -1,0 +1,76 @@
+Panels:
+  - Class: rviz_common/Displays
+    Name: 显示
+Visualization Manager:
+  Class: ""
+  Displays:
+    - Class: rviz_default_plugins/Map
+      Name: MK24 地图
+      Enabled: true
+      Value: true
+      Alpha: 1
+      Color Scheme: map
+      Topic:
+        Depth: 1
+        Durability Policy: Transient Local
+        Reliability Policy: Reliable
+        Value: /map
+    - Class: rviz_default_plugins/Map
+      Name: 全局代价图
+      Enabled: true
+      Value: true
+      Alpha: 0.6
+      Color Scheme: costmap
+      Topic:
+        Depth: 1
+        Durability Policy: Transient Local
+        Reliability Policy: Reliable
+        Value: /global_costmap/costmap
+    - Class: rviz_default_plugins/Map
+      Name: 局部代价图
+      Enabled: false
+      Value: false
+      Alpha: 0.6
+      Color Scheme: costmap
+      Topic:
+        Depth: 1
+        Durability Policy: Transient Local
+        Reliability Policy: Reliable
+        Value: /local_costmap/costmap
+    - Class: rviz_default_plugins/MarkerArray
+      Name: 工厂通道边界
+      Enabled: true
+      Value: true
+      Namespaces: {}
+      Topic:
+        Depth: 1
+        Durability Policy: Transient Local
+        Reliability Policy: Reliable
+        Value: /factory_test/channel_markers
+    - Class: rviz_default_plugins/Polygon
+      Name: 机器人车身轮廓
+      Enabled: true
+      Value: true
+      Color: 255; 135; 40
+      Topic:
+        Depth: 1
+        Durability Policy: Volatile
+        Reliability Policy: Reliable
+        Value: /global_costmap/published_footprint
+  Global Options:
+    Fixed Frame: map
+    Background Color: 48; 48; 48
+    Frame Rate: 30
+  Name: root
+  Views:
+    Current:
+      Class: rviz_default_plugins/TopDownOrtho
+      Name: Current View
+      Target Frame: map
+      Scale: 16
+      X: 8
+      Y: 39
+      Angle: 0
+Window Geometry:
+  Width: 1100
+  Height: 720

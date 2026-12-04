@@ -5,6 +5,7 @@ CASE="${1:?需要用例名}"
 ID="${2:?需要运行编号}"
 HOLD="${3:-0}"
 AUTO_SEARCH="${4:-0}"
+BUILD="${5:-0}"
 mode_args=()
 if [ "$AUTO_SEARCH" = 1 ]; then
   mode_args+=(--auto-search)
@@ -77,6 +78,13 @@ wait_active() {
 }
 source /opt/ros/humble/setup.bash
 source /capella/setup.bash
+# 构建期间也允许 Ctrl+C 终止本轮的 colcon 及编译器子进程。
+exec 9<&0
+setsid bash "$DIR/准备避车程序.sh" "$WS" "$BUILD" <&9 9<&- 8>&- > >(tee "$RUN/运行信息/编译.log") 2>&1 &
+groups+=("$!")
+exec 9<&-
+wait "${groups[-1]}"
+groups=()
 ros2 daemon stop >/dev/null 2>&1 || true
 python3 "$DIR/生成场景.py" --out "$FIELD" \
   --params /capella/share/capella_ros_launcher/param/outdoor_cleaner_qp_2.yaml \
@@ -96,7 +104,7 @@ wait_active /controller_server
 wait_active /behavior_server
 
 # Nav2 使用容器自带接口；避车节点使用本次编译的接口和程序。
-source "$WS/install/local_setup.bash"
+source "$WS/install/setup.bash"
 python3 "$DIR/场景测试.py" --check-interface | tee "$RUN/运行信息/interface_check.log"
 start 通过性_robot_avoidance robot_avoidance ros2 run robot_avoidance robot_avoidance --ros-args -p car_avoidance_demonstration:=false \
   --params-file "$AVOID_PARAMS/robot_avoidance/params/config.yaml" \
@@ -107,8 +115,12 @@ start 贴边_welt_model welt_model ros2 run welt_model welt_model --ros-args \
   --params-file "$AVOID_PARAMS/welt_model/config/params.yaml" -p use_sim_time:=false
 start 道路模型_road_model road_model ros2 run garage_road_model road_model_node --ros-args \
   --params-file "$AVOID_PARAMS/garage_avoidance_pkg/garage_road_model/config/params.yaml" -p use_sim_time:=false
-start 找点_find_free_space find_free_space ros2 run find_free_space find_parking_space --ros-args \
-  --params-file "$AVOID_PARAMS/find_free_space/params/config.yaml" -p use_sim_time:=false
+if [ "$CASE" = MK24_227找点结果回放 ]; then
+  start 找点_find_free_space recorded_find python3 -u "$DIR/MK24现场回放.py" --recorded-find
+else
+  start 找点_find_free_space find_free_space ros2 run find_free_space find_parking_space --ros-args \
+    --params-file "$AVOID_PARAMS/find_free_space/params/config.yaml" -p use_sim_time:=false
+fi
 start 避车行为树_garage_navigator garage_navigator ros2 launch garage_navigator navigation_launch.py use_sim_time:=false \
   params_file:="$AVOID_PARAMS/garage_avoidance_pkg/garage_navigator/params/config.yaml"
 wait_active /bt_garage_navigator

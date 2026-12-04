@@ -1,20 +1,23 @@
 """生成本轮的静态占据地图、水平 S 型任务以及导航和 RViz 配置。"""
 import json
 import math
+import sys
 from copy import deepcopy
 from pathlib import Path
 import xml.etree.ElementTree as ET
 
-import field_template
 import numpy as np
 import yaml
 from PIL import Image
 
 ROOT = Path(__file__).resolve().parent
-SCENE = json.loads((ROOT / '场景.json').read_text())
+SCENE = json.loads((ROOT / 'scene.json').read_text())
+INPUTS = ROOT / 'inputs'
 
 
 def setup_field():
+    import field_template
+
     spec = SCENE['map']
     x, y = spec['origin']
     width, height = spec['size']
@@ -27,6 +30,8 @@ def setup_field():
 
 
 def route():
+    if 'poses' in SCENE:
+        return SCENE['poses']
     lanes = SCENE['lanes']
     x0, x1, y0, spacing, step = (lanes[k] for k in
         ('x_start', 'x_end', 'first_y', 'spacing', 'waypoint_step'))
@@ -94,6 +99,8 @@ def wall_pixels(x, y, wall):
 
 
 def wall_model(name, wall):
+    import field_template
+
     cx, cy, length, yaw = wall_box(wall)
     m = ET.fromstring(field_template.wall(name, cx, cy, length, wall['width']))
     m.find('pose').text = f'{cx} {cy} {field_template.HEIGHT / 2} 0 0 {yaw}'
@@ -122,39 +129,95 @@ def write_map(walls, stem):
     return path
 
 
-def generate():
+def generate_field():
     setup_field()
-    write_map(SCENE['walls'], 'scene')
+    meta = write_map(SCENE['walls'], 'scene')
     world = ET.parse(ROOT / 'avoid_field.world')
     for i, wall in enumerate(SCENE['walls']):
         world.find('world').append(wall_model(f'curb_{i}', wall))
     camera = world.find('./world/gui/camera/pose')
     camera.text = f'{SCENE["lanes"]["x_end"] / 2} 5 38 0 1.5698 {math.pi / 2}'
     world.write(ROOT / 'scene.world', encoding='utf-8', xml_declaration=True)
+    return yaml.safe_load(meta.read_text())
+
+
+def crop_real_map(points):
+    map_dir = INPUTS / 'map'
+    meta = yaml.safe_load((map_dir / 'capella_map.yaml').read_text())
+    resolution = meta['resolution']
+    origin = np.asarray(meta['origin'][:2])
+    with Image.open(map_dir / meta['image']) as source:
+        pixels = np.asarray(source.convert('L'))
+    height, width = pixels.shape
+    xy = np.asarray(points)[:, :2]
+    low = np.floor((xy.min(axis=0) - 8.0 - origin) / resolution).astype(int)
+    high = np.ceil((xy.max(axis=0) + 8.0 - origin) / resolution).astype(int)
+    low = np.maximum(low, 0)
+    high = np.minimum(high, [width, height])
+    free_threshold = 255 * (1 - meta['free_thresh'])
+    for start, end in zip(xy, xy[1:]):
+        samples = np.linspace(start, end, math.ceil(math.dist(start, end) / resolution) * 2 + 1)
+        ix, iy = np.floor((samples - origin) / resolution).astype(int).T
+        if (np.any(ix < 0) or np.any(ix >= width) or np.any(iy < 0) or np.any(iy >= height)
+                or np.any(pixels[height - 1 - iy, ix] <= free_threshold)):
+            raise ValueError('MK38 用例航线经过非自由栅格')
+    Image.fromarray(pixels[height - high[1]:height - low[1], low[0]:high[0]]).save(ROOT / 'scene.pgm')
+    meta['image'] = 'scene.pgm'
+    meta['origin'] = (origin + low * resolution).tolist() + [meta['origin'][2]]
+    (ROOT / 'scene.yaml').write_text(yaml.safe_dump(meta))
+    return meta
+
+
+def move_wall_batch(x):
+    batch = next(b for b in SCENE['batches'] if any(p.get('wall_edge') for p in b['piles']))
+    pile = next(p for p in batch['piles'] if p.get('wall_edge'))
+    lanes = SCENE['lanes']
+    if not lanes['x_start'] <= x <= lanes['x_end']:
+        raise ValueError('靠墙垃圾 x 应位于第三条巡扫直道范围内')
+    dx = x - pile['at'][0]
+    for event in batch['piles']:
+        event['at'][0] += dx
+    count = math.ceil((lanes['x_end'] - lanes['x_start']) / lanes['waypoint_step'])
+    step = (lanes['x_end'] - lanes['x_start']) / count
+    x0 = lanes['x_start']
+    batch['waypoint'][0] = x0 + step * round((batch['waypoint'][0] + dx - x0) / step)
+    (ROOT / 'scene.json').write_text(json.dumps(SCENE, ensure_ascii=False, indent=2))
+
+
+def generate():
+    real_map = 'poses' in SCENE
     points = route()
+    meta = crop_real_map(points) if real_map else generate_field()
     (ROOT / 'route.json').write_text(json.dumps(points))
     (ROOT / 'spawn.txt').write_text(' '.join(map(str, points[0])) + '\n')
     capella = Path('/capella/share/capella_ros_launcher')
     cfg = yaml.safe_load((capella / 'param/outdoor_cleaner_qp_2.yaml').read_text())
-    tree = ET.parse(ROOT / 'template.xml')
-    insert = tree.find('.//InsertGarbagePose')
-    insert.set('enable_wall_edge_insert', 'true')
-    insert.set('enable_visualization', 'true')
-    if 'wall_edge_normal_offset_m' in SCENE:
+    nav = cfg['bt_navigator']['ros__parameters']
+    if real_map:
+        tree = ET.parse(nav['default_nav_through_poses_bt_xml'])
+        # 与真实地图用例一致，固定任务航点由 Nav2 规划，无需 PathCheck 改写。
+        for pipeline in tree.iter('PipelineSequence'):
+            for rate in pipeline.findall('RateController'):
+                if len(rate) == 1 and rate[0].tag == 'PathCheck':
+                    pipeline.remove(rate)
+    else:
+        tree = ET.parse(INPUTS / 'template.xml')
+        insert = tree.find('.//InsertGarbagePose')
+        insert.set('enable_wall_edge_insert', 'true')
+        insert.set('enable_visualization', 'true')
         insert.set('wall_edge_normal_offset_m', str(SCENE['wall_edge_normal_offset_m']))
-    validate_batches(points, insert)
+        validate_batches(points, insert)
+        for lib in ('nav2_insert_garbage_pose_action_bt_node', 'nav2_remove_passed_goals_action_bt_node'):
+            if lib not in nav['plugin_lib_names']:
+                nav['plugin_lib_names'].append(lib)
     bt = ROOT / 'sweep.xml'
     tree.write(bt, encoding='utf-8')
-    nav = cfg['bt_navigator']['ros__parameters']
     nav['default_nav_through_poses_bt_xml'] = str(bt)
-    lib = 'nav2_insert_garbage_pose_action_bt_node'
-    if lib not in nav['plugin_lib_names']:
-        nav['plugin_lib_names'].append(lib)
     for name in ['global_costmap', 'local_costmap']:
         cm = cfg[name][name]['ros__parameters']
         if 'static_layer' not in cm['plugins']:
             raise ValueError(f'{name} 缺少 StaticLayer')
-        cm['resolution'] = SCENE['map']['resolution']
+        cm['resolution'] = meta['resolution']
         cm['always_send_full_costmap'] = True
         cm.pop('filters', None)
         if name == 'global_costmap':
@@ -167,22 +230,20 @@ def generate():
     for src, old, new, dest in [
         ('bringup_launch.py', "'localization_launch.py'", repr(str(ROOT / 'map_only.launch.py')), 'bringup.launch.py'),
         ('nav2_opt.launch.py', "PythonLaunchDescriptionSource([capella_ros_launch_dir, '/launch', '/bringup_launch.py'])",
-         f"PythonLaunchDescriptionSource({str(ROOT / 'bringup.launch.py')!r})", 'nav2_opt.launch.py'),
-        ('rviz_launch.py', "arguments=['-d', rviz_config_file],",
-         "arguments=['-d', rviz_config_file], parameters=[{'use_sim_time': True}],", 'rviz.launch.py')]:
+         f"PythonLaunchDescriptionSource({str(ROOT / 'bringup.launch.py')!r})", 'nav2_opt.launch.py')]:
         body = (launch / src).read_text()
         if body.count(old) != 1:
             raise RuntimeError(f'{src} 与当前仿真入口不兼容')
         body = body.replace(old, new)
         if dest == 'nav2_opt.launch.py':
-            body = body.replace(
-                "PythonLaunchDescriptionSource([capella_ros_launch_dir, '/launch', '/rviz_launch.py'])",
-                f"PythonLaunchDescriptionSource({str(ROOT / 'rviz.launch.py')!r})")
-            # Gazebo 的 SDF 已发布 odom 和传感器，bringup_opt 提供机器人模型的 TF。
-            body = body.replace('        launch_description.add_action(fake_with_gazebo_launch)\n', '')
+            # RViz 单独运行，窗口退出时导航和仿真继续。
+            body = body.replace('        launch_description.add_action(rviz_launch)\n', '')
+            if not real_map:
+                # Gazebo 的 SDF 已发布 odom 和传感器。
+                body = body.replace('        launch_description.add_action(fake_with_gazebo_launch)\n', '')
         (ROOT / dest).write_text(body)
 
-    rviz = yaml.safe_load((ROOT / 'template.rviz').read_text())
+    rviz = yaml.safe_load((INPUTS / 'template.rviz').read_text())
     vm = rviz['Visualization Manager']
     names = {'Grid', 'TF', 'Map', 'Global Planner', 'Controller',
              'PosesFromAgent', 'PosesFromPlanner', 'Odometry'}
@@ -226,4 +287,6 @@ def generate():
 
 
 if __name__ == '__main__':
+    if len(sys.argv) > 1 and sys.argv[1]:
+        move_wall_batch(float(sys.argv[1]))
     generate()

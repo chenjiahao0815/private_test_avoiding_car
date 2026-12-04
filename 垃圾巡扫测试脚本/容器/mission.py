@@ -11,7 +11,7 @@ import rclpy
 from action_msgs.msg import GoalStatus
 from capella_ros_msg.msg import GarbageDetect
 from gazebo_msgs.srv import GetEntityState
-from geometry_msgs.msg import Point, PolygonStamped, PoseStamped
+from geometry_msgs.msg import Point, PolygonStamped, PoseStamped, PoseWithCovarianceStamped
 from nav2_msgs.action import NavigateThroughPoses
 from nav2_msgs.msg import Costmap
 from nav_msgs.msg import OccupancyGrid, Path
@@ -20,6 +20,7 @@ from rclpy.node import Node
 from rclpy.parameter import Parameter
 from rclpy.qos import QoSProfile, DurabilityPolicy, ReliabilityPolicy
 from rosgraph_msgs.msg import Clock
+from std_srvs.srv import Trigger
 from tf2_ros import Buffer, TransformException, TransformListener
 from visualization_msgs.msg import Marker, MarkerArray
 
@@ -49,11 +50,16 @@ def passes_in_order(points, targets, tolerance):
 
 class Mission(Node):
     def __init__(self):
-        super().__init__('sweep_test_mission', parameter_overrides=[Parameter('use_sim_time', value=True)])
+        self.real_map = 'poses' in SCENE
+        super().__init__('sweep_test_mission',
+                         parameter_overrides=[Parameter('use_sim_time', value=not self.real_map)])
         self.tf = Buffer()
         self.listener = TransformListener(self.tf, self)
         self.nav = ActionClient(self, NavigateThroughPoses, '/navigate_through_poses')
-        self.gazebo = self.create_client(GetEntityState, '/get_entity_state')
+        if self.real_map:
+            self.initial_pose = self.create_publisher(PoseWithCovarianceStamped, '/initialpose', 10)
+        else:
+            self.gazebo = self.create_client(GetEntityState, '/get_entity_state')
         self.sim_clock = False
         self.localization = {}
         self.path = route()
@@ -64,10 +70,11 @@ class Mission(Node):
             self.batches.append(dict(name=spec['name'], waypoint=spec['waypoint'], events=events))
             self.events.extend(events)
         self.next_batch = 0
-        insert = ET.parse(ROOT / 'sweep.xml').find('.//InsertGarbagePose')
-        self.confirmations = int(insert.get('confirm_match_num'))
-        self.wall_offset = float(insert.get('wall_edge_normal_offset_m'))
-        self.match_radius = max(.5, abs(self.wall_offset) + .10)
+        if not self.real_map:
+            insert = ET.parse(ROOT / 'sweep.xml').find('.//InsertGarbagePose')
+            self.confirmations = int(insert.get('confirm_match_num'))
+            self.wall_offset = float(insert.get('wall_edge_normal_offset_m'))
+            self.match_radius = max(.5, abs(self.wall_offset) + .10)
         self.trace = []
         self.plans = []
         self.queues = []
@@ -78,23 +85,26 @@ class Mission(Node):
         self.footprint = None
         self.grid = None
         self.goal_handle = None
+        self.action_status = None
         self.moving = False
         self.started = time.monotonic()
-        self.detect = self.create_publisher(GarbageDetect, '/garbage_rectangle_points', 10)
+        if not self.real_map:
+            self.detect = self.create_publisher(GarbageDetect, '/garbage_rectangle_points', 10)
+            self.create_subscription(Clock, '/clock', self.on_clock,
+                                     QoSProfile(depth=1, reliability=ReliabilityPolicy.BEST_EFFORT))
         self.viz = self.create_publisher(MarkerArray, '/sweep_test/scene', 10)
         self.trace_viz = self.create_publisher(MarkerArray, '/sweep_test/trace', 10)
-        self.create_subscription(Clock, '/clock', self.on_clock,
-                                 QoSProfile(depth=1, reliability=ReliabilityPolicy.BEST_EFFORT))
         latched = QoSProfile(depth=1, durability=DurabilityPolicy.TRANSIENT_LOCAL)
         self.create_subscription(OccupancyGrid, '/map', self.on_map, latched)
         self.create_subscription(PolygonStamped, '/local_costmap/published_footprint', self.on_footprint, 10)
-        for name in ('global', 'local'):
-            self.create_subscription(Costmap, f'/{name}_costmap/costmap_raw',
-                                     lambda msg, key=name: self.on_cost(msg, key), latched)
         self.create_subscription(Path, '/plan', lambda m: self.record_path(m, self.plans), 10)
-        self.create_subscription(Path, '/removed_plan', lambda m: self.record_path(m, self.queues), 10)
-        for topic in ('/insert_garbage_pose', '/insert_anchor_point'):
-            self.create_subscription(MarkerArray, topic, self.on_markers, 10)
+        if not self.real_map:
+            for name in ('global', 'local'):
+                self.create_subscription(Costmap, f'/{name}_costmap/costmap_raw',
+                                         lambda msg, key=name: self.on_cost(msg, key), latched)
+            self.create_subscription(Path, '/removed_plan', lambda m: self.record_path(m, self.queues), 10)
+            for topic in ('/insert_garbage_pose', '/insert_anchor_point'):
+                self.create_subscription(MarkerArray, topic, self.on_markers, 10)
         self.create_timer(.1, self.tick)
         self.create_timer(.5, self.visualize)
 
@@ -306,18 +316,42 @@ class Mission(Node):
         raise TimeoutError(f'{label}超时，车位 {self.robot()}')
 
     def run(self):
-        self.wait(lambda: self.sim_clock and self.gazebo.service_is_ready()
-                  and self.nav.server_is_ready() and self.robot() and self.footprint
-                  and 'global' in self.wall_seen and self.grid is not None
-                  and self.detect.get_subscription_count(), 240, '等待 Gazebo、Nav2、地图、插件和 TF')
-        self.check_localization('起点')
-        if math.dist(self.robot(), self.path[0][:2]) > .2:
-            raise RuntimeError(f'Gazebo 机器人未生成在任务起点 {self.path[0][:2]}')
-        for i, wall in enumerate(SCENE['walls']):
-            position = self.gazebo_position(f'curb_{i}')
-            if math.dist(position, wall_box(wall)[:2]) > .1:
-                raise RuntimeError(f'Gazebo 墙 curb_{i} 与地图位置不一致')
-            print(f'Gazebo 墙 curb_{i} 世界坐标 {position}', flush=True)
+        self.wait(lambda: self.nav.server_is_ready() and self.robot()
+                  and self.footprint and self.grid is not None, 90, '等待 Nav2、地图和 TF')
+        lifecycle = self.create_client(Trigger, '/lifecycle_manager_navigation/is_active')
+        pending = None
+
+        def navigation_active():
+            nonlocal pending
+            if pending is None and lifecycle.service_is_ready():
+                pending = lifecycle.call_async(Trigger.Request())
+            if pending is not None and pending.done():
+                active = pending.result().success
+                pending = None
+                return active
+            return False
+
+        self.wait(navigation_active, 60, '等待 Nav2 生命周期激活')
+        if self.real_map:
+            self.wait(self.initial_pose.get_subscription_count, 10, '虚拟定位初始化接口')
+            pose = self.pose(*self.path[0])
+            msg = PoseWithCovarianceStamped()
+            msg.header, msg.pose.pose = pose.header, pose.pose
+            msg.pose.covariance[0] = msg.pose.covariance[7] = msg.pose.covariance[35] = .01
+            self.initial_pose.publish(msg)
+            self.wait(lambda: (position := self.robot()) is not None
+                      and math.dist(position, self.path[0][:2]) < .15, 10, '定位到 MK38 起点')
+        else:
+            self.wait(lambda: self.sim_clock and self.gazebo.service_is_ready() and 'global' in self.wall_seen
+                      and self.detect.get_subscription_count(), 90, '等待 Gazebo、墙体代价图和巡扫插件')
+            self.check_localization('起点')
+            if math.dist(self.robot(), self.path[0][:2]) > .2:
+                raise RuntimeError(f'Gazebo 机器人未生成在任务起点 {self.path[0][:2]}')
+            for i, wall in enumerate(SCENE['walls']):
+                position = self.gazebo_position(f'curb_{i}')
+                if math.dist(position, wall_box(wall)[:2]) > .1:
+                    raise RuntimeError(f'Gazebo 墙 curb_{i} 与地图位置不一致')
+                print(f'Gazebo 墙 curb_{i} 世界坐标 {position}', flush=True)
         goal = NavigateThroughPoses.Goal()
         goal.behavior_tree = str(ROOT / 'sweep.xml')
         goal.poses = [self.pose(*p) for p in self.path[1:]]
@@ -329,13 +363,15 @@ class Mission(Node):
         if not self.goal_handle.accepted:
             raise RuntimeError('Nav2 拒绝巡扫任务')
         self.moving = True
-        print(f'S 型导航已接收，共 {len(goal.poses)} 个航点', flush=True)
+        print(f'Nav2 已接收任务，共 {len(goal.poses)} 个航点', flush=True)
         future = self.goal_handle.get_result_async()
-        self.wait(future.done, 420, '巡扫任务')
-        status = future.result().status
+        self.wait(future.done, 90 if self.real_map else 420, '巡扫任务')
+        self.action_status = future.result().status
         self.moving = False
-        self.check_localization('终点')
-        return self.assess(status)
+        print(f'导航返回 {self.action_status}，车位 {self.robot()}', flush=True)
+        if not self.real_map and self.action_status == GoalStatus.STATUS_SUCCEEDED:
+            self.check_localization('终点')
+        return self.assess(self.action_status)
 
     def assess(self, status):
         errors = []
@@ -345,13 +381,18 @@ class Mission(Node):
         check(status == GoalStatus.STATUS_SUCCEEDED, f'导航返回 {status}')
         trace = [p[1:] for p in self.trace]
         check(bool(trace) and math.dist(trace[-1], self.path[-1][:2]) < .8, '终点偏差超过 0.8 m')
+        check(bool(self.plans), '未收到 Nav2 全局规划')
+        check(self.footprints > 0 and self.collisions == 0, '实走车身与占据栅格相交或无 footprint 记录')
+        if self.real_map:
+            check(passes_in_order(trace, [p[:2] for p in self.path[1:]], 1.0), '实走未按顺序经过任务航点')
+            return {'result': 'FAIL' if errors else 'PASS', 'errors': errors,
+                    'final_pose': self.robot(), 'goal': self.path[-1][:2]}
         lanes = SCENE['lanes']
         radius = lanes['spacing'] / 2
         gates = [(lanes['x_end'] + radius, lanes['first_y'] + radius),
                  (lanes['x_start'] - radius, lanes['first_y'] + 3 * radius)]
         check(passes_in_order(trace, gates, 1.2), '未按顺序经过两处掉头位置')
         check(self.wall_seen == {'global', 'local'}, '全局或局部 costmap 未确认墙')
-        check(self.footprints > 0 and self.collisions == 0, '实走车身与墙相交或无 footprint 记录')
         for i, batch in enumerate(self.batches):
             since = batch.get('trigger_time', math.inf)
             check(math.isfinite(since), f"{batch['name']} 未在导航点发布")
@@ -435,7 +476,8 @@ def main():
         if node.goal_handle and rclpy.ok():
             rclpy.spin_until_future_complete(node, node.goal_handle.cancel_goal_async(), timeout_sec=2)
     finally:
-        result.update(events=node.events, plugin_points=node.marks, wall_cost_254=sorted(node.wall_seen),
+        result.update(action_status=node.action_status, events=node.events, plugin_points=node.marks,
+                      wall_cost_254=sorted(node.wall_seen),
                       batches=[dict(b, events=[e['name'] for e in b['events']]) for b in node.batches],
                       gazebo_tf=node.localization,
                       footprint_samples=node.footprints, footprint_hits=node.collisions,
@@ -444,7 +486,9 @@ def main():
                             ('goal_queues', node.queues)]:
             (ROOT / f'{name}.json').write_text(json.dumps(value, indent=2 if name == 'report' else None,
                                                            ensure_ascii=False))
-        print(result, flush=True)
+        print(f"验收 {result['result']}", flush=True)
+        for error in result.get('errors', []):
+            print(f'  {error}', flush=True)
         node.destroy_node()
         if rclpy.ok():
             rclpy.shutdown()

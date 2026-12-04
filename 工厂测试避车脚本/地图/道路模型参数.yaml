@@ -1,0 +1,27 @@
+/garage_road_model:
+  ros__parameters:
+    cap_side_ratio: 0.75
+    collinear_tolerance: 0.05
+    control_spacing: 1.2
+    corner_angle_rad: 0.9
+    curve_check_spacing: 0.05
+    fit_attempts: 5
+    frame_id: map
+    initial_lambda: 1.0
+    junction_angle_rad: 0.7
+    max_controls: 48
+    max_fit_error: 0.08
+    output_sample_spacing: 0.5
+    piece_angle_rad: 0.5
+    qos_overrides:
+      /parameter_events:
+        publisher:
+          depth: 1000
+          durability: volatile
+          history: keep_last
+          reliability: reliable
+    resample_spacing: 0.2
+    sample_spacing: 0.2
+    use_sim_time: false
+    width_success_fraction: 0.45
+

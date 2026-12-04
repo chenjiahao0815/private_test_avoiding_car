@@ -4,25 +4,26 @@ ROOT="$(cd "$(dirname "$0")/.." && pwd)"
 source "$ROOT/../避车参数.sh"
 CTR="${AVOID_TEST_CONTAINER:-capella-ros-core-1}"
 DEST=/capella/avoid_real_map_test
-WS=/root/avoid_complex_ws
 CASE=原图中段主路_外部停靠
 LOGS="$ROOT/logs"
 
 HOLD=0
 AUTO_SEARCH=0
+BUILD=1
 for arg in "$@"; do
   case "$arg" in
     --hold) HOLD=1 ;;
     --no-hold) HOLD=0 ;;
     --auto-search) AUTO_SEARCH=1 ;;
     --case=*) CASE="${arg#--case=}" ;;
-    --no-build) ;;
+    --no-build) BUILD=0 ;;
     -h|--help)
       if [ "$CASE" = 原图中段主路_外部停靠 ]; then
-        echo "用法：$0 [--auto-search] [--hold|--no-hold]"
+        echo "用法：$0 [--auto-search] [--hold|--no-hold] [--no-build]"
       else
-        echo "用法：$(dirname "$0")/$CASE.sh [--hold|--no-hold]"
+        echo "用法：$(dirname "$0")/$CASE.sh [--hold|--no-hold] [--no-build]"
       fi
+      echo "默认在容器编译当前本地源码，源码一致时直接运行。--no-build 使用已有安装。"
       exit 0
       ;;
     *) echo "未知参数 $arg" >&2; exit 2 ;;
@@ -33,13 +34,7 @@ if [ "$AUTO_SEARCH" = 1 ] && [ "$CASE" != 原图中段主路_外部停靠 ]; the
   echo "--auto-search 仅用于原图中段主路_外部停靠入口" >&2
   exit 2
 fi
-if ! docker exec "$CTR" bash -c '
-  test -r "$1/install/local_setup.bash" &&
-    test -x "$1/install/garage_navigator/lib/garage_navigator/bt_garage_navigator"
-' bash "$WS"; then
-  echo "容器 $CTR 中缺少已安装的避车程序 $WS/install" >&2
-  exit 1
-fi
+docker exec "$CTR" true
 
 mkdir -p "$LOGS"
 exec 9>"$LOGS/.序号锁"
@@ -80,8 +75,23 @@ except (FileNotFoundError, ProcessLookupError):
 
 trap stop_run INT TERM
 trap sync_logs EXIT
-echo "[$ID] 开始，日志 $RUN"
-docker exec "$CTR" bash "$DEST/运行场景.sh" "$CASE" "$REMOTE_ID" "$HOLD" "$AUTO_SEARCH" &
+echo "[$ID] 开始，容器 $CTR，日志 $RUN"
+runner_args=(bash "$DEST/运行场景.sh" "$CASE" "$REMOTE_ID" "$HOLD" "$AUTO_SEARCH" "$BUILD")
+if [ "$BUILD" = 1 ]; then
+  # 仅传本轮导航使用的包。容器内持有用例锁后再准备工作区。
+  source_dir="$(cd "$ROOT/../../../pkgs/avoiding_car" && pwd)"
+  packages=(capella_msgs/{capella_ros_msg,capella_ros_service_interfaces,garage_utils_msgs}
+            garage_avoidance_pkg/{garage_road_model,garage_behavior_tree,garage_navigator,garage_utils}
+            find_free_space robot_avoidance welt_model)
+  for package in "${packages[@]}"; do
+    test -r "$source_dir/$package/package.xml" || { echo "缺少本地源码 $source_dir/$package" >&2; exit 1; }
+  done
+  tar -C "$source_dir" --sort=name --numeric-owner --owner=0 --group=0 \
+    --exclude=.git --exclude=__pycache__ --exclude=build --exclude=install --exclude=log \
+    --exclude='*.log' -czf - "${packages[@]}" | docker exec -i "$CTR" "${runner_args[@]}" &
+else
+  docker exec "$CTR" "${runner_args[@]}" &
+fi
 runner=$!
 while kill -0 "$runner" 2>/dev/null; do
   sync_logs

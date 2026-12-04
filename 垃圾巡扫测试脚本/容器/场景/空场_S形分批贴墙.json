@@ -3,7 +3,7 @@
   "lanes": {"x_start": 0.0, "x_end": 24.0, "first_y": 0.0, "spacing": 5.0, "waypoint_step": 1.5},
   "walls": [{"start": [-1.0, 11.65], "end": [25.0, 11.65], "width": 0.4}],
   "manual_wall_width": 0.4,
-  "wall_edge_normal_offset_m": 0.45,
+  "wall_edge_normal_offset_m": 1.0,
   "batches": [
     {"name": "第一直道", "waypoint": [13.5, 0.0], "piles": [
       {"name": "G1", "at": [15.5, -0.65]},
@@ -14,8 +14,8 @@
       {"name": "G4", "at": [7.8, 5.85]}
     ]},
     {"name": "靠墙首段", "waypoint": [3.0, 10.0], "piles": [
-      {"name": "G5", "at": [6.125, 10.25], "near_wall": true, "wall_edge": true},
-      {"name": "G6", "at": [7.275, 9.825], "near_wall": true}
+      {"name": "G5", "at": [6.125, 10.9], "near_wall": true, "wall_edge": true},
+      {"name": "G6", "at": [7.275, 10.45], "near_wall": true}
     ]},
     {"name": "靠墙末段", "waypoint": [15.0, 10.0], "piles": [
       {"name": "G7", "at": [17.025, 10.30], "near_wall": true},

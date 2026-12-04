@@ -1,68 +1,98 @@
 #!/usr/bin/env bash
-set -eo pipefail
+set -euo pipefail
 here="$(cd "$(dirname "$0")" && pwd)"
-hold=1
-wall_x=""
+case_name=""
+hold=0
 headless=False
+gazebo_gui=False
+wall_x=""
 while (($#)); do
   case "$1" in
+    --case=*) case_name="${1#--case=}" ;;
     --hold) hold=1 ;;
     --no-hold) hold=0 ;;
     --headless) headless=True ;;
-    --wall-x) wall_x="${2:?--wall-x 需要地图 x 坐标}"; shift ;;
-    -h|--help) echo '用法：./运行场景.sh [--hold|--no-hold] [--headless] [--wall-x 米]（--headless 仅隐藏 Gazebo 客户端，RViz 仍启动）'; exit 0 ;;
+    --gazebo-gui) gazebo_gui=True ;;
+    --wall-x)
+      if (($# < 2)); then echo '--wall-x 需要地图 x 坐标' >&2; exit 2; fi
+      wall_x="$2"
+      shift ;;
+    -h|--help)
+      echo '用法：运行场景.sh [--case=原图中段主路_基础导航|空场_S形分批贴墙] [--hold|--no-hold] [--headless|--gazebo-gui] [--wall-x 米]'
+      exit 0 ;;
     *) echo "未知选项 $1" >&2; exit 2 ;;
   esac
   shift
 done
+
+if [[ -z "$case_name" ]]; then
+  case_name=原图中段主路_基础导航
+  if [[ -n "$wall_x" ]]; then case_name=空场_S形分批贴墙; fi
+fi
+reference="$here/../真实地图测试脚本"
+case "$case_name" in
+  原图中段主路_基础导航)
+    mode=fake
+    if [[ -n "$wall_x" ]]; then echo '--wall-x 仅用于空场_S形分批贴墙' >&2; exit 2; fi ;;
+  空场_S形分批贴墙) mode=gazebo ;;
+  *) echo "未知用例 $case_name" >&2; exit 2 ;;
+esac
 ctr="${AVOID_TEST_CONTAINER:-capella-ros-core-1}"
 domain="${SWEEP_TEST_ROS_DOMAIN_ID:-196}"
 port="${SWEEP_TEST_GAZEBO_PORT:-11366}"
-[[ "$domain" =~ ^[0-9]+$ && "$port" =~ ^[0-9]+$ ]] || { echo '仿真域和端口必须是数字' >&2; exit 2; }
-bind=$(docker inspect -f '{{range .Mounts}}{{if eq .Destination "/root/avoid_ws"}}{{.Source}}{{end}}{{end}}' "$ctr")
-[[ -d "$bind" && -w "$bind" ]] || { echo '找不到容器 /root/avoid_ws 对应的可写宿主机挂载目录' >&2; exit 1; }
-pkg="$here/../../../pkgs/navigation2/nav2_behavior_tree"
-mkdir -p "$bind/.garbage_sweep" "$here/logs"
-run=$(mktemp -d "$bind/.garbage_sweep/$(date +%Y%m%d_%H%M%S)_XXXXXX")
-id=$(basename "$run")
-remote="/root/avoid_ws/.garbage_sweep/$id"
-ln -s "$(realpath --relative-to="$here/logs" "$run")" "$here/logs/$id"
-ln -sfn "$id" "$here/logs/latest"
-cp "$here/"{场景.json,scene.py,mission.py,wall_editor.py,容器运行.sh,结果图.py} "$run/"
-if [[ -n "$wall_x" ]]; then
-  python3 - "$run/场景.json" "$wall_x" <<'PY'
-import json, math, sys
-from pathlib import Path
-path = Path(sys.argv[1])
-scene = json.loads(path.read_text())
-batch = next(b for b in scene['batches'] if any(p.get('wall_edge') for p in b['piles']))
-event = next(p for p in batch['piles'] if p.get('wall_edge'))
-x = float(sys.argv[2])
-lanes = scene['lanes']
-if not math.isfinite(x) or not lanes['x_start'] <= x <= lanes['x_end']:
-    sys.exit('靠墙垃圾 x 应位于第三条巡扫直道范围内')
-dx = x - event['at'][0]
-for pile in batch['piles']:
-    pile['at'][0] += dx
-count = math.ceil((lanes['x_end'] - lanes['x_start']) / lanes['waypoint_step'])
-step = (lanes['x_end'] - lanes['x_start']) / count
-waypoint_x = batch['waypoint'][0] + dx
-batch['waypoint'][0] = lanes['x_start'] + step * round((waypoint_x - lanes['x_start']) / step)
-path.write_text(json.dumps(scene, ensure_ascii=False, indent=2))
-PY
+if ! [[ "$domain" =~ ^[0-9]{1,3}$ && "$port" =~ ^[0-9]{1,5}$ ]] ||
+    ((10#$domain < 1 || 10#$domain > 232 || 10#$port < 1024 || 10#$port > 65535)); then
+  echo 'ROS 域应在 1–232，Gazebo 端口应在 1024–65535' >&2
+  exit 2
 fi
-cp "$here/map_only.launch.py" "$run/map_only.launch.py"
-cp "$here/../测试脚本/容器/避车测试.rviz" "$run/template.rviz"
-cp "$here/../测试脚本/容器/测试场/生成测试场.py" "$run/field_template.py"
-cp "$pkg/doc/demo.xml" "$run/template.xml"
-tar -C "$pkg" --sort=name --mtime='@0' --owner=0 --group=0 -cf "$run/source.tar" CMakeLists.txt package.xml include plugins src nav2_tree_nodes.xml
-echo "本次日志 $here/logs/$id"
-docker exec "$ctr" bash "$remote/容器运行.sh" "$remote" "$hold" "$headless" "$domain" "$port" &
-runner=$!
+domain=$((10#$domain))
+port=$((10#$port))
+if ! docker exec "$ctr" test -r /capella/setup.bash; then
+  echo "容器 $ctr 需要正在运行并安装 Capella 仿真导航" >&2
+  exit 1
+fi
+
+mkdir -p "$here/logs"
+run=$(mktemp -d "$here/logs/$(date +%Y%m%d_%H%M%S)_${case_name}_XXXXXX")
+remote=$(docker exec "$ctr" mktemp -d /tmp/garbage-sweep.XXXXXXXX)
+collect() {
+  local status=$?
+  if docker exec "$ctr" tar -C "$remote" --exclude=inputs --exclude=__pycache__ -cf - . |
+      tar --no-same-owner -xf - -C "$run"; then
+    ln -sfn "$(basename "$run")" "$here/logs/latest"
+    docker exec "$ctr" rm -r -- "$remote"
+  else
+    echo "日志回传失败，容器日志目录 $remote" >&2
+    if ((status == 0)); then status=1; fi
+  fi
+  exit "$status"
+}
 stop() {
-  docker exec "$ctr" bash -c 'if [ -s "$1/runner.pid" ]; then kill -TERM "$(cat "$1/runner.pid")" 2>/dev/null || true; fi' bash "$remote"
-  wait "$runner" || true
+  docker exec "$ctr" bash -c 'if [ -s "$1/runner.pid" ]; then kill -TERM "$(cat "$1/runner.pid")" 2>/dev/null || true; fi' bash "$remote" || true
+  wait "$runner" 2>/dev/null || true
   exit 130
 }
+trap collect EXIT
+docker exec "$ctr" mkdir "$remote/inputs"
+tar -C "$here/容器" --exclude=__pycache__ --exclude=./场景 -cf - . |
+  docker exec -i "$ctr" tar -xf - -C "$remote"
+docker cp "$here/容器/场景/$case_name.json" "$ctr:$remote/scene.json"
+docker cp "$reference/容器/避车测试.rviz" "$ctr:$remote/inputs/template.rviz"
+
+if [[ "$mode" == fake ]]; then
+  docker cp "$reference/地图/mk38" "$ctr:$remote/inputs/map"
+else
+  pkg="$here/../../../pkgs/navigation2/nav2_behavior_tree"
+  field="$here/../多边形避车测试/容器/测试场/生成测试场.py"
+  docker cp "$field" "$ctr:$remote/field_template.py"
+  docker cp "$pkg/doc/demo.xml" "$ctr:$remote/inputs/template.xml"
+  tar -C "$pkg" --sort=name --mtime='@0' --owner=0 --group=0 -cf - \
+    CMakeLists.txt package.xml include plugins src nav2_tree_nodes.xml |
+    docker exec -i "$ctr" bash -c 'cat > "$1/inputs/source.tar"' bash "$remote"
+fi
+
+echo "[$case_name] 容器 $ctr，ROS 域 $domain，日志 $run"
+docker exec "$ctr" bash "$remote/容器运行.sh" "$remote" "$mode" "$domain" "$port" "$headless" "$hold" "$wall_x" "$gazebo_gui" &
+runner=$!
 trap stop INT TERM
 wait "$runner"
