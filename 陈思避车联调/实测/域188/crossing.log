@@ -1,0 +1,159 @@
+READY [-0.88693, 0.92487, 2.71072] [(-2.199, 0.967), (-1.773, 1.894), (-0.074, 1.113), (-0.5, 0.186)]
+RUN cross_busy
+0.0 start [-0.0, -0.3, -0.0]
+0.0 scene yield
+0.0 cell [0.0, -5.35, 254, -1]
+0.0 cell [0.0, 5.5, 254, -1]
+0.251 can_pass False
+0.258 find 2
+0.474 first_search {'status': 6, 'side': 0, 'p': None, 'kind': 0}
+0.474 load lane40
+0.48 find 6
+Traceback (most recent call last):
+  File "/tmp/navlab_188/drives.py", line 179, in run
+    branch(n,case)
+  File "/tmp/navlab_188/branches.py", line 117, in branch
+    if case.startswith(('far','cross_')): far(n,case)
+  File "/tmp/navlab_188/branches.py", line 33, in far
+    load(n,base,[(0.,-1.85,False)])
+  File "/tmp/navlab_188/drives.py", line 23, in load
+    n.load(name,probes)
+  File "/tmp/navlab_188/lab.py", line 219, in load
+    self.wait(lambda: cell(self.data[k],x,y)==254 if blocked else 0<=cell(self.data[k],x,y)<253,4,f'{name} {k} {x} {y} 占用值与地图不一致')
+  File "/tmp/navlab_188/lab.py", line 177, in wait
+    if now()>=end: raise TimeoutError(why)
+TimeoutError: lane40 g 0.0 -1.85 占用值与地图不一致
+5.064 end [0.0, -0.3, -0.0]
+SAVED cross_busy
+RUN cross_intrude
+0.0 start [-0.0, -0.3, -0.0]
+0.0 scene yield
+0.001 cell [0.0, -5.35, 254, -1]
+0.001 cell [0.0, 5.5, 254, -1]
+0.146 can_pass False
+0.153 find 2
+0.375 first_search {'status': 6, 'side': 0, 'p': None, 'kind': 0}
+0.375 load lane40
+0.382 find 6
+Traceback (most recent call last):
+  File "/tmp/navlab_188/drives.py", line 179, in run
+    branch(n,case)
+  File "/tmp/navlab_188/branches.py", line 117, in branch
+    if case.startswith(('far','cross_')): far(n,case)
+  File "/tmp/navlab_188/branches.py", line 33, in far
+    load(n,base,[(0.,-1.85,False)])
+  File "/tmp/navlab_188/drives.py", line 23, in load
+    n.load(name,probes)
+  File "/tmp/navlab_188/lab.py", line 219, in load
+    self.wait(lambda: cell(self.data[k],x,y)==254 if blocked else 0<=cell(self.data[k],x,y)<253,4,f'{name} {k} {x} {y} 占用值与地图不一致')
+  File "/tmp/navlab_188/lab.py", line 177, in wait
+    if now()>=end: raise TimeoutError(why)
+TimeoutError: lane40 g 0.0 -1.85 占用值与地图不一致
+4.973 end [-0.0, -0.3, -0.0]
+SAVED cross_intrude
+RUN cross_still
+0.0 start [-0.0, -0.3, -0.0]
+0.0 scene yield
+0.001 cell [0.0, -5.35, 254, -1]
+0.001 cell [0.0, 5.5, 254, -1]
+0.149 can_pass False
+0.159 find 2
+0.377 first_search {'status': 6, 'side': 0, 'p': None, 'kind': 0}
+0.378 load lane40
+0.381 find 6
+Traceback (most recent call last):
+  File "/tmp/navlab_188/drives.py", line 179, in run
+    branch(n,case)
+  File "/tmp/navlab_188/branches.py", line 117, in branch
+    if case.startswith(('far','cross_')): far(n,case)
+  File "/tmp/navlab_188/branches.py", line 33, in far
+    load(n,base,[(0.,-1.85,False)])
+  File "/tmp/navlab_188/drives.py", line 23, in load
+    n.load(name,probes)
+  File "/tmp/navlab_188/lab.py", line 219, in load
+    self.wait(lambda: cell(self.data[k],x,y)==254 if blocked else 0<=cell(self.data[k],x,y)<253,4,f'{name} {k} {x} {y} 占用值与地图不一致')
+  File "/tmp/navlab_188/lab.py", line 177, in wait
+    if now()>=end: raise TimeoutError(why)
+TimeoutError: lane40 g 0.0 -1.85 占用值与地图不一致
+4.967 end [-0.0, -0.3, -0.0]
+SAVED cross_still
+RUN cross_clear
+0.0 start [-0.0, -0.3, -0.0]
+0.0 scene yield
+0.001 cell [0.0, -5.35, 254, -1]
+0.001 cell [0.0, 5.5, 254, -1]
+0.19 can_pass False
+0.199 find 2
+0.393 first_search {'status': 6, 'side': 0, 'p': None, 'kind': 0}
+0.393 load lane40
+0.399 find 6
+Traceback (most recent call last):
+  File "/tmp/navlab_188/drives.py", line 179, in run
+    branch(n,case)
+  File "/tmp/navlab_188/branches.py", line 117, in branch
+    if case.startswith(('far','cross_')): far(n,case)
+  File "/tmp/navlab_188/branches.py", line 33, in far
+    load(n,base,[(0.,-1.85,False)])
+  File "/tmp/navlab_188/drives.py", line 23, in load
+    n.load(name,probes)
+  File "/tmp/navlab_188/lab.py", line 219, in load
+    self.wait(lambda: cell(self.data[k],x,y)==254 if blocked else 0<=cell(self.data[k],x,y)<253,4,f'{name} {k} {x} {y} 占用值与地图不一致')
+  File "/tmp/navlab_188/lab.py", line 177, in wait
+    if now()>=end: raise TimeoutError(why)
+TimeoutError: lane40 g 0.0 -1.85 占用值与地图不一致
+4.98 end [-0.0, -0.3, -0.0]
+SAVED cross_clear
+RUN cross_block
+0.0 start [0.0, -0.3, -0.0]
+0.0 scene yield
+0.0 cell [0.0, -5.35, 254, -1]
+0.0 cell [0.0, 5.5, 254, -1]
+0.187 can_pass False
+0.195 find 2
+0.413 first_search {'status': 6, 'side': 0, 'p': None, 'kind': 0}
+0.413 load lane40
+0.421 find 6
+Traceback (most recent call last):
+  File "/tmp/navlab_188/drives.py", line 179, in run
+    branch(n,case)
+  File "/tmp/navlab_188/branches.py", line 117, in branch
+    if case.startswith(('far','cross_')): far(n,case)
+  File "/tmp/navlab_188/branches.py", line 33, in far
+    load(n,base,[(0.,-1.85,False)])
+  File "/tmp/navlab_188/drives.py", line 23, in load
+    n.load(name,probes)
+  File "/tmp/navlab_188/lab.py", line 219, in load
+    self.wait(lambda: cell(self.data[k],x,y)==254 if blocked else 0<=cell(self.data[k],x,y)<253,4,f'{name} {k} {x} {y} 占用值与地图不一致')
+  File "/tmp/navlab_188/lab.py", line 177, in wait
+    if now()>=end: raise TimeoutError(why)
+TimeoutError: lane40 g 0.0 -1.85 占用值与地图不一致
+4.999 end [-0.0, -0.3, -0.0]
+SAVED cross_block
+RUN edge_shut
+0.0 start [0.0, -0.3, -0.0]
+0.0 scene aisle
+0.0 cell [0.0, -5.3, 254, -1]
+0.0 cell [0.0, 5.3, 254, -1]
+0.172 can_pass False
+0.181 find 2
+0.38 candidate {'status': 6, 'side': 0, 'p': None, 'kind': 0}
+0.38 cars [1, 0]
+0.386 find 6
+0.388 state 0
+0.393 garage 2
+0.397 find 2
+0.397 state 1
+0.59 find 6
+0.616 garage 4
+1.62 load shut
+2.201 cell [3.9, 0.0, 254, 254]
+2.201 cell [0.0, -5.3, 254, -1]
+2.201 cell [0.0, 5.3, 254, -1]
+2.201 cell [3.95, 0.0, 254, 254]
+2.201 applied shut
+2.201 observed [0.0, -0.3, -0.0]
+2.201 test_cancel False
+2.201 garage_result [4, True, 'goal completed.']
+2.201 cars [0, 0]
+2.753 end [-0.0, -0.3, -0.0]
+SAVED edge_shut

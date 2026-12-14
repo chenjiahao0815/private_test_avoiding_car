@@ -1,0 +1,135 @@
+READY [0.0, 0.0, 0.0] [(1.21, 0.51), (1.21, -0.51), (-0.66, -0.51), (-0.66, 0.51)]
+0.0 start [0.0, -0.3, 0.0]
+0.0 scene aisle
+0.001 cell [0.0, -5.3, 254, -1]
+0.001 cell [0.0, 5.3, 254, -1]
+0.001 cars [1, 0]
+0.175 can_pass False
+0.176 garage 2
+0.177 state 0
+0.179 find 2
+0.187 state 1
+0.404 find 6
+0.418 find 2
+0.581 find 6
+0.597 edge 2
+0.599 edge 4
+0.607 state 3
+0.798 follow 2
+1.599 test_cancel True
+1.599 cancel g3
+1.6 garage 3
+1.607 follow 3
+1.608 garage_result [5, False, 'canceled']
+1.608 cars [0, 0]
+1.608 garage 5
+1.699 follow 5
+2.159 end [0.23712, -0.27392, 0.24814]
+SAVED retry_first
+0.0 start [-0.0, -0.3, -0.0]
+0.0 scene aisle
+0.0 cell [0.0, -5.3, 254, -1]
+0.0 cell [0.0, 5.3, 254, -1]
+0.0 cars [1, 0]
+0.106 can_pass False
+0.108 garage 2
+0.108 state 0
+0.109 find 2
+0.118 state 1
+0.33 find 6
+0.349 find 2
+0.515 find 6
+0.529 edge 2
+0.53 edge 4
+0.538 state 3
+0.719 follow 2
+1.52 test_cancel True
+1.52 cancel g3
+1.521 garage 3
+1.528 follow 3
+1.529 garage_result [5, False, 'canceled']
+1.529 cars [0, 0]
+1.529 garage 5
+1.619 follow 5
+2.08 end [0.25921, -0.27134, 0.22891]
+SAVED retry_short
+0.0 start [-0.0, -0.3, -0.0]
+0.0 scene aisle
+0.001 cell [0.0, -5.3, 254, -1]
+0.001 cell [0.0, 5.3, 254, -1]
+0.001 cars [1, 0]
+0.106 can_pass False
+0.108 garage 2
+0.108 state 0
+0.109 find 2
+0.118 state 1
+0.334 find 6
+0.36 garage 4
+1.16 test_cancel False
+1.16 garage_result [4, True, 'goal completed.']
+1.16 cars [0, 0]
+1.72 end [-0.0, -0.3, -0.0]
+SAVED retry_long
+0.0 start [-0.0, -0.3, -0.0]
+0.0 scene aisle
+0.0 cell [0.0, -5.3, 254, -1]
+0.0 cell [0.0, 5.3, 254, -1]
+0.0 cars [1, 0]
+0.186 can_pass False
+0.187 garage 2
+0.188 state 0
+0.19 find 2
+0.198 state 1
+0.41 find 6
+0.429 find 2
+0.619 find 6
+0.628 edge 2
+0.629 edge 4
+0.638 state 3
+0.808 follow 2
+1.613 load shut
+1.629 find 2
+1.638 state 1
+1.815 find 6
+2.204 cell [3.9, 0.0, 254, 254]
+2.204 cell [0.0, -5.3, 254, -1]
+2.204 cell [0.0, 5.3, 254, -1]
+2.204 cell [3.95, 0.0, 254, 254]
+2.204 applied shut
+2.839 find 2
+2.999 find 6
+4.018 find 2
+4.201 find 6
+5.229 find 2
+5.412 find 6
+6.429 find 2
+6.589 find 6
+6.7 follow 6
+7.169 follow 2
+7.619 find 2
+7.804 find 6
+8.83 find 2
+9.013 find 6
+10.039 find 2
+10.197 find 6
+11.219 find 2
+11.401 find 6
+12.429 find 2
+12.621 find 6
+13.649 find 2
+13.821 find 6
+14.849 find 2
+15.019 find 6
+16.04 find 2
+16.204 observed [-4.96831, -0.04378, 3.18304]
+16.204 test_cancel True
+16.204 cancel g1
+16.205 garage 3
+16.209 garage_result [5, False, 'canceled']
+16.209 cars [0, 0]
+16.21 find 6
+16.21 follow 3
+16.21 garage 5
+16.27 follow 5
+16.767 end [-5.06823, -0.04778, 3.1795]
+SAVED retry_wall

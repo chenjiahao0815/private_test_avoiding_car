@@ -1,0 +1,760 @@
+READY [2.34552, -0.30001, 0.0] [(3.556, 0.21), (3.556, -0.81), (1.686, -0.81), (1.686, 0.21)]
+RUN far_busy
+0.0 start [0.0, -0.3, -0.0]
+0.0 scene farwall
+0.002 cell [0.0, -5.125, 254, 254]
+0.002 cell [0.0, 5.7, 254, -1]
+0.099 can_pass False
+0.101 find 2
+0.319 candidate {'status': 6, 'side': 0, 'p': None, 'kind': 0}
+0.319 cars [1, 0]
+0.321 find 6
+0.328 state 0
+0.329 garage 2
+0.332 find 2
+0.335 state 1
+0.532 find 6
+0.548 find 2
+0.716 find 6
+0.729 edge 2
+0.731 edge 4
+0.739 state 3
+0.916 follow 2
+1.737 find 2
+1.745 state 1
+1.929 find 6
+2.958 find 2
+3.132 find 6
+4.157 find 2
+4.339 find 6
+5.366 find 2
+5.517 find 6
+6.546 find 2
+6.719 find 6
+7.747 find 2
+7.93 find 6
+8.949 find 2
+9.13 find 6
+10.147 find 2
+10.325 find 6
+11.347 find 2
+11.516 find 6
+12.547 find 2
+12.725 find 6
+13.218 observed [-7.19257, 0.99683, 3.14127]
+13.218 test_cancel True
+13.218 cancel g1
+13.219 garage 3
+13.22 follow 3
+13.223 garage_result [5, False, 'canceled']
+13.223 cars [0, 0]
+13.224 garage 5
+13.317 follow 5
+13.777 end [-7.32591, 0.99689, 3.14093]
+SAVED far_busy
+RUN far_intrude
+0.0 start [0.0, -0.3, 0.0]
+0.0 scene farwall
+0.0 cell [0.0, -5.125, 254, 254]
+0.001 cell [0.0, 5.7, 254, -1]
+0.218 can_pass False
+0.22 find 2
+0.442 candidate {'status': 6, 'side': 0, 'p': None, 'kind': 0}
+0.443 cars [1, 0]
+0.444 garage 2
+0.445 find 6
+0.445 state 0
+0.45 find 2
+0.456 state 1
+0.655 find 6
+0.666 find 2
+0.833 find 6
+0.846 edge 2
+0.849 edge 4
+0.855 state 3
+1.029 follow 2
+1.335 cars [0, 1]
+1.848 find 2
+1.855 state 1
+2.04 find 6
+2.311 intrusion [0.38837, -0.17975, 0.7046]
+2.312 cars [1, 1]
+3.067 find 2
+3.245 find 6
+4.267 find 2
+4.448 find 6
+5.457 find 2
+5.657 find 6
+6.119 observed [-0.06565, 0.9525, 2.40597]
+6.119 test_cancel True
+6.119 cancel g1
+6.12 garage 3
+6.126 follow 3
+6.126 garage_result [5, False, 'canceled']
+6.126 cars [0, 0]
+6.128 garage 5
+6.13 follow 5
+6.682 end [-0.09068, 0.97488, 2.42997]
+SAVED far_intrude
+RUN far_still
+0.0 start [0.0, -0.3, 0.0]
+0.0 scene farwall
+0.0 cell [0.0, -5.125, 254, 254]
+0.0 cell [0.0, 5.7, 254, -1]
+0.086 can_pass False
+0.088 find 2
+0.314 candidate {'status': 6, 'side': 0, 'p': None, 'kind': 0}
+0.314 cars [1, 0]
+0.316 garage 2
+0.317 find 6
+0.317 state 0
+0.322 find 2
+0.326 state 1
+0.513 find 6
+0.529 find 2
+0.693 find 6
+0.707 edge 2
+0.71 edge 4
+0.716 state 3
+0.897 follow 2
+1.2 cars [0, 1]
+1.709 find 2
+1.717 state 1
+1.908 find 6
+2.929 find 2
+3.126 find 6
+4.149 find 2
+4.302 find 6
+5.319 find 2
+5.522 find 6
+6.542 find 2
+6.718 find 6
+7.738 find 2
+7.915 find 6
+8.942 find 2
+9.125 find 6
+10.149 find 2
+10.299 find 6
+11.329 find 2
+11.513 find 6
+12.529 find 2
+12.706 find 6
+13.729 find 2
+13.901 find 6
+14.919 find 2
+15.09 find 6
+16.114 find 2
+16.305 find 6
+17.319 find 2
+17.503 find 6
+18.529 find 2
+18.688 find 6
+19.706 follow 4
+19.709 find 2
+19.729 find 3
+19.737 garage 4
+19.742 find 5
+20.34 park [-13.562, 1.00002, 3.14159]
+20.342 recheck False
+20.342 observed [-13.562, 1.00002, 3.14159]
+20.342 test_cancel False
+20.342 garage_result [4, True, 'goal completed.']
+20.342 cars [0, 0]
+20.9 end [-13.562, 1.00002, 3.14159]
+SAVED far_still
+RUN far_clear
+0.0 start [0.0, -0.3, 0.0]
+0.0 scene farwall
+0.0 cell [0.0, -5.125, 254, 254]
+0.001 cell [0.0, 5.7, 254, -1]
+0.128 can_pass False
+0.133 find 2
+0.359 candidate {'status': 6, 'side': 0, 'p': None, 'kind': 0}
+0.359 cars [1, 0]
+0.361 find 6
+0.363 garage 2
+0.367 state 0
+0.37 find 2
+0.373 state 1
+0.536 find 6
+0.549 find 2
+0.747 find 6
+0.754 edge 2
+0.756 edge 4
+0.763 state 3
+0.934 follow 2
+1.24 cars [0, 1]
+1.667 load farstop
+1.757 find 2
+1.765 state 1
+1.95 find 6
+2.253 cell [-3.0, 1.0, 254, 254]
+2.253 cell [0.0, -5.125, 254, 254]
+2.253 cell [0.0, 5.7, 254, -1]
+2.253 cell [-2.95, 1.2, 254, 254]
+2.253 applied farstop
+2.98 find 2
+3.152 find 6
+4.18 find 2
+4.339 find 6
+5.253 load farwall
+5.367 find 2
+5.559 find 6
+5.86 cell [-3.0, 1.0, 0, 0]
+5.861 cell [0.0, -5.125, 254, 254]
+5.861 cell [0.0, 5.7, 254, -1]
+5.861 applied farwall
+6.586 find 2
+6.744 find 6
+7.766 find 2
+7.947 find 6
+8.967 find 2
+9.144 find 6
+10.166 find 2
+10.347 find 6
+11.372 find 2
+11.554 find 6
+12.576 find 2
+12.763 find 6
+13.786 find 2
+13.936 find 6
+14.956 find 2
+15.156 find 6
+16.169 find 2
+16.35 find 6
+17.367 find 2
+17.54 find 6
+18.569 find 2
+18.73 find 6
+19.757 find 2
+19.946 find 6
+20.97 find 2
+21.134 find 6
+22.156 find 2
+22.344 find 6
+23.368 find 2
+23.533 find 6
+23.618 follow 4
+23.656 garage 4
+24.26 park [-13.58348, 1.00002, 3.14161]
+24.262 recheck False
+24.262 observed [-13.58348, 1.00002, 3.14161]
+24.262 test_cancel False
+24.262 garage_result [4, True, 'goal completed.']
+24.262 cars [0, 0]
+24.817 end [-13.58348, 1.00002, 3.14161]
+SAVED far_clear
+RUN far_block
+0.0 start [0.0, -0.3, -0.0]
+0.0 scene farwall
+0.0 cell [0.0, -5.125, 254, 254]
+0.0 cell [0.0, 5.7, 254, -1]
+0.236 can_pass False
+0.24 find 2
+0.432 candidate {'status': 6, 'side': 0, 'p': None, 'kind': 0}
+0.432 cars [1, 0]
+0.434 garage 2
+0.435 find 6
+0.436 state 0
+0.442 find 2
+0.444 state 1
+0.636 find 6
+0.648 find 2
+0.837 find 6
+0.845 edge 2
+0.848 edge 4
+0.854 state 3
+1.044 follow 2
+1.345 cars [0, 1]
+1.773 load farstop
+1.857 find 2
+1.865 state 1
+2.054 find 6
+2.364 cell [-3.0, 1.0, 254, 254]
+2.364 cell [0.0, -5.125, 254, 254]
+2.364 cell [0.0, 5.7, 254, -1]
+2.364 cell [-2.95, 1.2, 254, 254]
+2.364 applied farstop
+3.071 find 2
+3.238 find 6
+4.268 find 2
+4.433 find 6
+5.457 find 2
+5.653 find 6
+6.668 find 2
+6.833 find 6
+7.848 find 2
+8.041 find 6
+9.057 find 2
+9.251 find 6
+10.27 find 2
+10.642 find 6
+11.667 find 2
+11.845 find 6
+12.86 find 2
+13.06 find 6
+14.085 find 2
+14.258 find 6
+15.288 find 2
+15.467 find 6
+16.487 find 2
+16.648 find 6
+17.668 find 2
+17.829 find 6
+18.858 find 2
+19.044 find 6
+20.069 find 2
+20.232 find 6
+21.249 find 2
+21.435 find 6
+21.973 follow 4
+22.005 observed [-13.54959, 1.00026, 3.14246]
+22.006 test_cancel False
+22.006 garage_result [4, True, 'goal completed.']
+22.006 cars [0, 0]
+22.006 garage 4
+22.56 end [-13.56524, 1.00025, 3.14243]
+SAVED far_block
+RUN far_fixed
+0.0 start [0.0, -0.3, 0.0]
+0.0 scene open
+0.189 can_pass False
+0.193 find 2
+0.396 target [-3.2, 2.8, 0.0]
+0.399 candidate {'status': 4, 'side': 3, 'p': [-3.2, 2.8, 0.0], 'kind': 30}
+0.4 cars [1, 0]
+0.402 find 4
+0.403 state 0
+0.404 garage 2
+0.411 find 2
+0.411 state 1
+0.587 target [-3.2, 2.8, 0.0]
+0.593 find 4
+0.612 welt 2
+0.625 state 2
+12.712 observed [-2.60633, 2.22118, -0.77317]
+12.712 test_cancel True
+12.712 cancel g2
+12.714 garage 3
+12.723 welt 3
+12.724 garage_result [5, False, 'canceled']
+12.724 cars [0, 0]
+12.724 garage 5
+12.731 welt 5
+13.28 end [-2.61062, 2.22537, -0.77297]
+SAVED far_fixed
+RUN edge_rear
+0.0 start [0.0, -0.3, 0.0]
+0.0 scene aisle
+0.0 cell [0.0, -5.3, 254, -1]
+0.0 cell [0.0, 5.3, 254, -1]
+0.25 can_pass False
+0.255 find 2
+0.477 candidate {'status': 6, 'side': 0, 'p': None, 'kind': 0}
+0.478 cars [1, 0]
+0.479 find 6
+0.481 state 0
+0.481 garage 2
+0.487 find 2
+0.489 state 1
+0.686 find 6
+0.704 find 2
+0.87 find 6
+0.88 edge 2
+0.882 edge 4
+0.889 state 3
+1.07 follow 2
+1.888 find 2
+1.89 state 1
+2.087 find 6
+3.107 find 2
+3.278 find 6
+4.305 find 2
+4.485 find 6
+5.514 find 2
+5.685 find 6
+6.705 find 2
+6.882 find 6
+7.908 find 2
+8.084 find 6
+9.105 find 2
+9.283 find 6
+10.306 find 2
+10.49 find 6
+11.516 find 2
+11.696 find 6
+12.08 observed [7.44095, -0.60287, -0.00315]
+12.08 test_cancel True
+12.08 cancel g1
+12.082 garage 3
+12.091 follow 3
+12.092 garage_result [5, False, 'canceled']
+12.092 cars [0, 0]
+12.093 garage 5
+12.171 follow 5
+12.643 end [7.56095, -0.60321, -0.00235]
+SAVED edge_rear
+RUN edge_front
+0.0 start [0.0, -0.3, 0.0]
+0.0 scene aisle
+0.0 cell [0.0, -5.3, 254, 254]
+0.0 cell [0.0, 5.3, 254, -1]
+0.128 can_pass False
+0.132 find 2
+0.361 candidate {'status': 6, 'side': 0, 'p': None, 'kind': 0}
+0.361 cars [1, 0]
+0.365 find 6
+0.367 garage 2
+0.367 state 0
+0.371 find 2
+0.377 state 1
+0.55 find 6
+0.562 find 2
+0.754 find 6
+0.768 edge 2
+0.77 edge 4
+0.777 state 3
+0.952 follow 2
+1.773 find 2
+1.777 state 1
+1.941 find 6
+2.963 find 2
+3.162 find 6
+4.192 find 2
+4.344 find 6
+5.362 find 2
+5.547 find 6
+6.575 find 2
+6.756 find 6
+7.782 find 2
+7.961 find 6
+8.973 find 2
+9.155 find 6
+10.179 find 2
+10.367 find 6
+11.387 find 2
+11.572 find 6
+11.961 observed [-6.97069, 0.61045, 3.14826]
+11.961 test_cancel True
+11.961 cancel g1
+11.962 garage 3
+11.968 follow 3
+11.969 garage_result [5, False, 'canceled']
+11.969 cars [0, 0]
+11.97 garage 5
+12.053 follow 5
+12.52 end [-7.11069, 0.60953, 3.14801]
+SAVED edge_front
+RUN edge_block
+0.0 start [0.0, -0.3, 0.0]
+0.0 scene aisle
+0.0 cell [0.0, -5.3, 254, -1]
+0.0 cell [0.0, 5.3, 254, -1]
+0.127 can_pass False
+0.134 find 2
+0.356 candidate {'status': 6, 'side': 0, 'p': None, 'kind': 0}
+0.356 cars [1, 0]
+0.36 garage 2
+0.362 find 6
+0.362 state 0
+0.367 find 2
+0.368 state 1
+0.558 find 6
+0.577 find 2
+0.744 find 6
+0.762 edge 2
+0.764 edge 4
+0.769 state 3
+0.939 follow 2
+1.775 find 2
+1.779 state 1
+1.94 load stopbar
+1.942 find 6
+2.529 cell [3.9, 0.0, 254, 254]
+2.529 cell [3.95, 0.0, 254, 254]
+2.529 applied stopbar
+2.964 find 2
+3.149 find 6
+4.176 find 2
+4.336 find 6
+5.355 find 2
+5.541 find 6
+6.554 find 2
+6.736 find 6
+6.991 follow 6
+7.764 find 2
+9.798 find 6
+10.17 follow 2
+10.815 find 2
+11.184 find 6
+12.215 find 2
+12.396 find 6
+13.423 find 2
+13.609 find 6
+14.634 find 2
+14.821 find 6
+15.844 find 2
+16.051 find 6
+17.064 find 2
+17.247 find 6
+18.274 find 2
+18.458 find 6
+18.539 observed [-0.91038, 6.72667, 1.77449]
+18.539 test_cancel True
+18.539 cancel g1
+18.54 garage 3
+18.552 follow 3
+18.553 garage_result [5, False, 'canceled']
+18.553 cars [0, 0]
+18.554 garage 5
+18.57 follow 5
+19.107 end [-0.92499, 6.799, 1.76216]
+SAVED edge_block
+RUN edge_lost
+0.0 start [0.0, -0.3, 0.0]
+0.0 scene aisle
+0.0 cell [0.0, -5.3, 254, -1]
+0.0 cell [0.0, 5.3, 254, -1]
+0.108 can_pass False
+0.114 find 2
+0.338 candidate {'status': 6, 'side': 0, 'p': None, 'kind': 0}
+0.338 cars [1, 0]
+0.344 find 6
+0.345 state 0
+0.346 garage 2
+0.351 find 2
+0.352 state 1
+0.548 find 6
+0.567 find 2
+0.734 find 6
+0.741 edge 2
+0.747 edge 4
+0.751 state 3
+0.942 follow 2
+1.748 find 2
+1.751 state 1
+1.951 cars [0, 0]
+1.976 find 6
+2.998 find 2
+3.18 find 6
+4.197 find 2
+4.396 find 6
+5.417 find 2
+5.621 find 6
+6.648 find 2
+6.796 find 6
+7.818 find 2
+8.019 find 6
+9.027 find 2
+9.204 find 6
+10.229 find 2
+10.409 find 6
+11.427 find 2
+11.603 find 6
+11.872 follow 3
+11.884 observed [5.38813, -0.55878, -0.05187]
+11.884 test_cancel False
+11.884 garage_result [4, True, 'goal completed.']
+11.884 cars [0, 0]
+11.884 garage 4
+11.943 follow 5
+12.439 end [5.4877, -0.56377, -0.04763]
+SAVED edge_lost
+RUN edge_change
+0.0 start [0.0, -0.3, -0.0]
+0.0 scene open
+0.086 can_pass False
+0.093 find 2
+0.303 candidate {'status': 6, 'side': 0, 'p': None, 'kind': 0}
+0.303 cars [1, 0]
+0.306 find 6
+0.307 state 0
+0.311 garage 2
+0.313 find 2
+0.315 state 1
+0.5 find 6
+0.522 find 2
+0.681 find 6
+0.697 edge 2
+0.698 edge 4
+0.705 state 3
+0.896 follow 2
+1.71 find 2
+1.714 state 1
+1.892 find 6
+2.913 find 2
+3.08 edit [(4.0, -1.35, 0.0)]
+3.286 find 4
+3.286 target [4.0, -1.35, 0.0]
+3.296 follow 3
+3.297 follow 5
+3.306 welt 2
+3.315 state 2
+17.866 welt 4
+19.08 observed [3.82676, -1.30534, -0.03182]
+19.08 test_cancel True
+19.08 cancel g2
+19.081 garage 3
+19.085 garage_result [5, False, 'canceled']
+19.085 cars [0, 0]
+19.086 garage 5
+19.64 end [3.82676, -1.30534, -0.03182]
+SAVED edge_change
+RUN edge_dead
+0.0 start [0.0, -0.3, 0.0]
+0.0 scene deadend
+0.0 cell [1.775, 0.0, 254, 254]
+0.001 cell [-6.0, 3.275, 254, -1]
+0.001 cell [-6.0, -3.275, 254, -1]
+0.188 can_pass False
+0.195 find 2
+0.396 candidate {'status': 6, 'side': 0, 'p': None, 'kind': 0}
+0.396 cars [1, 0]
+0.402 find 6
+0.403 state 0
+0.406 garage 2
+0.408 find 2
+0.41 state 1
+0.592 find 6
+0.605 find 2
+0.789 find 6
+0.803 edge 2
+0.804 edge 6
+0.809 state 3
+0.835 garage 6
+1.837 observed [0.0, -0.3, 0.0]
+1.837 test_cancel False
+1.837 garage_result [6, False, 'failed']
+1.837 cars [0, 0]
+2.391 end [0.0, -0.3, 0.0]
+SAVED edge_dead
+RUN edge_open
+0.0 start [-4.0, -0.3, 0.0]
+0.0 scene narrows
+0.0 cell [-7.0, -5.3, 254, 254]
+0.0 cell [-7.0, 5.3, 254, -1]
+0.0 cell [7.0, -6.15, 254, -1]
+0.0 cell [7.0, 6.15, 254, -1]
+0.149 can_pass False
+0.158 find 2
+0.363 candidate {'status': 6, 'side': 0, 'p': None, 'kind': 0}
+0.363 cars [1, 0]
+0.368 find 6
+0.369 state 0
+0.369 garage 2
+0.375 find 2
+0.375 state 1
+0.591 find 6
+0.601 find 2
+0.773 find 6
+0.786 edge 2
+0.788 edge 4
+0.795 state 3
+0.956 follow 2
+1.796 find 2
+1.797 state 1
+1.973 find 6
+2.993 find 2
+3.18 find 6
+4.202 find 2
+4.39 find 6
+5.412 find 2
+5.554 target [2.9294, 1.6, 0.0]
+5.559 find 4
+5.566 follow 3
+5.576 welt 2
+5.585 state 2
+5.659 follow 5
+17.958 observed [2.12993, 1.37293, 0.27696]
+17.958 test_cancel True
+17.958 cancel g2
+17.959 garage 3
+17.966 welt 3
+17.967 garage_result [5, False, 'canceled']
+17.967 cars [0, 0]
+17.968 garage 5
+17.987 welt 5
+18.518 end [2.13763, 1.37512, 0.27722]
+SAVED edge_open
+RUN em_clear
+0.0 start [0.0, -0.3, 0.0]
+0.0 scene open
+0.191 can_pass False
+0.191 cars [1, 0]
+0.194 garage 2
+0.194 state 0
+0.201 find 2
+0.204 state 1
+0.386 find 4
+0.387 target [-3.0, -1.35, 3.1416]
+0.405 welt 2
+0.414 state 2
+1.014 load newblock
+1.6 cell [-3.0, -1.0, 254, 254]
+1.6 cell [-2.95, -1.4, 254, 254]
+1.6 applied newblock
+4.606 load open
+5.192 cell [-3.0, -1.0, 0, 0]
+5.193 applied open
+13.956 welt 4
+26.194 observed [-2.831, -1.28933, 0.04269]
+26.38 recheck True
+26.38 test_cancel True
+26.38 cancel g2
+26.381 garage 3
+26.385 garage_result [5, False, 'canceled']
+26.385 cars [0, 0]
+26.386 garage 5
+26.94 end [-2.831, -1.28933, 0.04269]
+SAVED em_clear
+RUN em_block
+0.0 start [0.0, -0.3, 0.0]
+0.0 scene open
+0.168 can_pass False
+0.168 cars [1, 0]
+0.169 garage 2
+0.17 state 0
+0.176 find 2
+0.18 state 1
+0.384 find 4
+0.384 target [-3.0, -1.35, 3.1416]
+0.401 welt 2
+0.41 state 2
+1.002 load newblock
+1.59 cell [-3.0, -1.0, 254, 254]
+1.59 cell [-2.95, -1.4, 254, 254]
+1.59 applied newblock
+13.806 welt 4
+13.977 find 2
+13.979 state 1
+14.186 find 6
+14.191 edge 2
+14.194 edge 4
+14.199 state 3
+14.381 follow 2
+15.196 find 2
+15.199 state 1
+15.381 find 6
+16.398 find 2
+16.603 find 6
+17.617 find 2
+17.785 find 6
+18.8 find 2
+18.994 target [-5.0571, 2.8, 3.1416]
+19.0 find 4
+19.01 follow 3
+19.021 welt 2
+19.03 state 2
+19.082 follow 5
+25.6 observed [-0.78402, 0.87741, 2.7084]
+25.768 recheck False
+25.768 test_cancel True
+25.768 cancel g2
+25.769 garage 3
+25.77 welt 3
+25.771 garage_result [5, False, 'canceled']
+25.771 cars [0, 0]
+25.772 garage 5
+25.807 welt 5
+26.34 end [-0.88693, 0.92487, 2.71072]
+SAVED em_block

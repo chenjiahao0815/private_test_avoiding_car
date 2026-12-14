@@ -1,0 +1,279 @@
+{
+  "events": [
+    [
+      0.0,
+      "start",
+      [
+        -0.0,
+        -4.3,
+        -0.0
+      ]
+    ],
+    [
+      0.0,
+      "scene",
+      "roundabout"
+    ],
+    [
+      0.0,
+      "cell",
+      [
+        0.0,
+        0.0,
+        254,
+        254
+      ]
+    ],
+    [
+      0.101,
+      "find",
+      2
+    ],
+    [
+      0.301,
+      "target",
+      [
+        -0.0,
+        -4.3,
+        3.1416
+      ]
+    ],
+    [
+      0.317,
+      "find",
+      4
+    ],
+    [
+      0.324,
+      "edge",
+      2
+    ],
+    [
+      0.329,
+      "edge",
+      6
+    ],
+    [
+      0.348,
+      "find",
+      2
+    ],
+    [
+      0.5,
+      "target",
+      [
+        -0.0,
+        -4.3,
+        0.0
+      ]
+    ],
+    [
+      0.511,
+      "find",
+      4
+    ],
+    [
+      0.517,
+      "edge",
+      2
+    ],
+    [
+      0.521,
+      "edge",
+      6
+    ],
+    [
+      0.716,
+      "find",
+      2
+    ],
+    [
+      0.896,
+      "end",
+      [
+        -0.0,
+        -4.3,
+        -0.0
+      ]
+    ]
+  ],
+  "points": [],
+  "bans": [
+    [
+      [
+        -16,
+        -9
+      ],
+      [
+        16,
+        -9
+      ],
+      [
+        16,
+        0
+      ],
+      [
+        -16,
+        0
+      ]
+    ]
+  ],
+  "geometry": [
+    [
+      [
+        -9,
+        -7
+      ],
+      [
+        9,
+        -7
+      ],
+      [
+        9,
+        7
+      ],
+      [
+        -9,
+        7
+      ]
+    ]
+  ],
+  "centerlines": [
+    [
+      [
+        -6,
+        -4
+      ],
+      [
+        6,
+        -4
+      ],
+      [
+        6,
+        4
+      ],
+      [
+        -6,
+        4
+      ],
+      [
+        -6,
+        -4
+      ]
+    ]
+  ],
+  "road_index": [
+    0
+  ],
+  "domain": "188",
+  "samples": [
+    {
+      "label": "front",
+      "car": [
+        6.0,
+        -4.0,
+        3.1416,
+        4.5,
+        1.8
+      ],
+      "points": [],
+      "bans": [],
+      "ordinary": true,
+      "park": true,
+      "find": {
+        "status": 4,
+        "side": 1,
+        "p": [
+          -0.0,
+          -4.3,
+          3.1416
+        ],
+        "kind": 10
+      },
+      "ordinary_at_point": true,
+      "park_at_point": true,
+      "cell": 0,
+      "edge": {
+        "status": 6,
+        "ok": false,
+        "n": 0,
+        "reason": "can not find edge index for robot pose (-8.88178e-16, -4.3).",
+        "path": []
+      }
+    },
+    {
+      "label": "rear",
+      "car": [
+        -6.0,
+        -4.0,
+        0.0,
+        4.5,
+        1.8
+      ],
+      "points": [],
+      "bans": [],
+      "ordinary": true,
+      "park": true,
+      "find": {
+        "status": 4,
+        "side": 1,
+        "p": [
+          -0.0,
+          -4.3,
+          0.0
+        ],
+        "kind": 10
+      },
+      "ordinary_at_point": true,
+      "park_at_point": true,
+      "cell": 0,
+      "edge": {
+        "status": 6,
+        "ok": false,
+        "n": 0,
+        "reason": "can not find edge index for robot pose (-8.88178e-16, -4.3).",
+        "path": []
+      }
+    },
+    {
+      "label": "y<=0 excluded",
+      "car": [
+        6.0,
+        -4.0,
+        3.1416,
+        4.5,
+        1.8
+      ],
+      "points": [],
+      "bans": [
+        [
+          [
+            -16,
+            -9
+          ],
+          [
+            16,
+            -9
+          ],
+          [
+            16,
+            0
+          ],
+          [
+            -16,
+            0
+          ]
+        ]
+      ],
+      "ordinary": true,
+      "park": true,
+      "find": {
+        "status": 6,
+        "side": 0,
+        "p": null,
+        "kind": 0
+      }
+    }
+  ],
+  "update": true
+}
