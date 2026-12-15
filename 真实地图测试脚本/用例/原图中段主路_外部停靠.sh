@@ -56,6 +56,18 @@ docker exec "$CTR" mkdir -p "$DEST/logs" "$DEST/地图"
 tar -C "$ROOT/容器" --exclude=__pycache__ -cf - . | docker exec -i "$CTR" tar -xf - -C "$DEST"
 tar -C "$ROOT/地图" -cf - . | docker exec -i "$CTR" tar -xf - -C "$DEST/地图"
 sync_avoidance_params "$CTR" "$DEST/logs/$REMOTE_ID/避车参数"
+if [[ "$CASE" == 原图中段主路_停车复查* ]]; then
+  docker cp "$ROOT/../../../pkgs/avoiding_car/garage_avoidance_pkg/garage_road_model/config/生成最近通道中心线.sh" \
+    "$CTR:$DEST/logs/$REMOTE_ID/生成最近通道中心线.sh"
+fi
+if [[ "$CASE" == *Gazebo实体墙 ]]; then
+  editor_dir="$ROOT/../垃圾巡扫测试脚本/容器"
+  docker exec "$CTR" mkdir -p "$DEST/logs/$REMOTE_ID/editor"
+  for file in scene.py wall_editor.py; do
+    docker cp "$editor_dir/$file" "$CTR:$DEST/logs/$REMOTE_ID/editor/$file"
+  done
+  docker cp "$ROOT/../多边形避车测试/容器/测试场/生成测试场.py" "$CTR:$DEST/logs/$REMOTE_ID/editor/field_template.py"
+fi
 sync_logs() {
   docker exec "$CTR" tar -C "$DEST/logs/$REMOTE_ID" -cf - . 2>/dev/null |
     tar --no-same-owner -xf - -C "$RUN" 2>/dev/null || true

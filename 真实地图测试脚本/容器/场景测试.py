@@ -74,7 +74,7 @@ def run(report_path, auto_search):
     class Tester(Node):
         def __init__(self):
             super().__init__("real_map_avoidance_test", parameter_overrides=[
-                Parameter("use_sim_time", value=False)])
+                Parameter("use_sim_time", value=bool(GEOMETRY.get("gazebo_wall")))])
             self.report_path = Path(report_path)
             self.report = {"result": "RUNNING", "scenario": GEOMETRY["case"],
                            "map_name": GEOMETRY["map_name"], "events": [],
@@ -123,12 +123,23 @@ def run(report_path, auto_search):
                     lambda msg: self.record_status(msg, self.find_status), latched)
                 self.create_subscription(GoalStatusArray, "/follow_path/_action/status",
                     lambda msg: self.record_status(msg, self.follow_status), latched)
+            self.parked_check = None
+            self.blocked_approach = GEOMETRY.get("parked_check") == "blocked"
+            if GEOMETRY.get("gazebo_wall"):
+                from 实体墙测试 import PhysicalWallTest
+                self.parked_check = PhysicalWallTest(self, GEOMETRY, latched)
+            elif self.blocked_approach:
+                from 贴边遇阻 import BlockedApproach
+                self.parked_check = BlockedApproach(self, GEOMETRY, latched)
+            elif GEOMETRY.get("parked_check"):
+                from 停车复查 import ParkedCheck
+                self.parked_check = ParkedCheck(self, GEOMETRY, latched)
             self.junction = None
             if GEOMETRY.get("t_junction"):
                 from T型避车 import JunctionTest
                 self.junction = JunctionTest(self, GEOMETRY, latched)
                 self.report["parking_mode"] = "automatic"
-            if auto_search or self.junction:
+            if auto_search or self.junction or self.blocked_approach:
                 self.create_subscription(Marker, "/marker_searching_rect", self.on_search_box, latched)
                 self.create_subscription(Marker, "/marker_selected_parking_point", self.on_selected_parking, latched)
             self.create_subscription(RoadModelArray, "/garage_road_models",
@@ -199,11 +210,13 @@ def run(report_path, auto_search):
                     and self.costmap.data[iy * info.size_x + ix] == 254)
 
         def publish_parking_restrictions(self, parking):
-            if not GEOMETRY.get("field_replay"):
+            if self.blocked_approach:
+                self.parked_check.restrict(True)
+            elif not GEOMETRY.get("field_replay"):
                 self.no_go_pub.publish(Polygons())
             parking_pose = self.stamp(*parking)
             stop_points = PoseArray(header=parking_pose.header)
-            if not auto_search and not right_edge_finish and not self.junction:
+            if not (auto_search or right_edge_finish or self.junction or self.blocked_approach):
                 stop_points.poses = [parking_pose.pose]
             self.points_pub.publish(stop_points)
             self.report["external_parking_points"] = len(stop_points.poses)
@@ -314,9 +327,12 @@ def run(report_path, auto_search):
                 sample = self.cars()
                 self.last_car_sample = sample
                 self.car_pub.publish(sample)
+                if self.parked_check:
+                    self.parked_check.all_cars.publish(sample)
                 if self.junction:
                     self.junction.all_cars.publish(sample)
                 self.last_car_stamp = self.now()
+                self.last_car_steady = time.monotonic()
             pose = self.robot()
             if pose:
                 self.trace.append([round(self.now(), 3), *pose, self.phase])
@@ -408,6 +424,9 @@ def run(report_path, auto_search):
 
         def localize(self):
             self.wait(lambda: self.robot() and self.footprint, 90, '定位和 footprint')
+            if GEOMETRY.get("gazebo_wall"):
+                self.parked_check.verify_start()
+                return
             initial_pub = self.create_publisher(PoseWithCovarianceStamped, '/initialpose', 10)
             self.wait(lambda: initial_pub.get_subscription_count() > 0, 10, '虚拟定位初始化接口')
             initial = PoseWithCovarianceStamped()
@@ -437,6 +456,8 @@ def run(report_path, auto_search):
                 30, "全部通道的道路模型")
             self.log("通道就绪", count=len(roads), corridor=GEOMETRY["smoke_corridor"],
                      map_sha256=GEOMETRY["map_sha256"])
+            if self.parked_check:
+                self.parked_check.check_model()
             if GEOMETRY.get("field_replay"):
                 from MK24现场回放 import replay
                 replay(self, GEOMETRY, polygons)
@@ -469,8 +490,8 @@ def run(report_path, auto_search):
             assert not nav_result.done(), "原任务在触发来车前结束"
             pose = self.robot()
             yaw = START[2]
-            car_distance = -6.0 if right_edge_finish else 6.0
-            car_yaw = yaw if right_edge_finish else yaw + math.pi
+            car_distance = -6.0 if right_edge_finish or self.blocked_approach else 6.0
+            car_yaw = yaw if right_edge_finish or self.blocked_approach else yaw + math.pi
             self.car = (pose[0] + car_distance * math.cos(yaw), pose[1] + car_distance * math.sin(yaw), car_yaw)
             self.car_speed = 0.5
             if self.junction:
@@ -511,6 +532,10 @@ def run(report_path, auto_search):
             if self.junction:
                 self.junction.armed = True
                 self.junction.verify_blocked_spur(result, states, right_edge_idle_timeout())
+            elif self.blocked_approach:
+                self.parked_check.verify(result, states, right_edge_idle_timeout())
+            elif self.parked_check and self.parked_check.mode == "retry":
+                self.parked_check.verify_retry(result, states, right_edge_idle_timeout())
             elif right_edge_finish:
                 self.verify_right_edge_exit(result, states, previous_follow)
             else:
@@ -545,6 +570,8 @@ def run(report_path, auto_search):
             assert State.WELT in states, f"未进入贴边停靠状态：{states}"
             self.log("停靠完成", pose=pose, target=parking, feedback=states)
 
+            if self.parked_check:
+                self.parked_check.wait_recheck(result, True)
             gone = self.last_car_stamp
             self.car = None
             self.wait(result.done, 35, "车离开后避车返回")

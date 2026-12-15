@@ -275,6 +275,17 @@ def generate(out, map_root, params, rviz_template, case_name, auto_search=False,
                         car_width=max(item["width"] for item in geometry["corridors"]) + resolution,
                         finish=resume_target + [geometry["start"][2]],
                         right_edge_finish=right_edge_finish)
+    if "parked_check" in case:
+        geometry["parked_check"] = case["parked_check"]
+        if "wall_ahead" in case:
+            geometry["wall_ahead"] = case["wall_ahead"]
+        road = next(r for r in geometry["corridors"] if r["name"] == geometry["smoke_corridor"])
+        yaw = geometry["start"][2]
+        forward = np.array([math.cos(yaw), math.sin(yaw)])
+        left = np.array([-forward[1], forward[0]])
+        # 三组共用一个停靠点。目标中心刚过边线，实际停车后的车身仍占用部分路宽。
+        xy = np.array(road["from"]) + 7.5 * forward - (road["width"] / 2 + 0.10) * left
+        geometry.update(parking=[*xy, yaw], car_width=case["car_width"])
     vertices = np.array([point for item in geometry["corridors"] for point in item["polygon"]])
     source_size = list(pixels.shape[::-1])
     if not survey:
@@ -284,6 +295,8 @@ def generate(out, map_root, params, rviz_template, case_name, auto_search=False,
                     map_sha256=hashlib.sha256(image_path.read_bytes()).hexdigest(),
                     source_map_size=source_size, scene_map_size=map_size, scene_map_origin=meta["origin"],
                     resolution=resolution)
+    if case.get("gazebo_wall"):
+        geometry["gazebo_wall"] = True
     start = geometry["start"]
     (out / "geometry.json").write_text(json.dumps(geometry, indent=2, ensure_ascii=False))
     (out / "geometry.env").write_text(
@@ -346,7 +359,9 @@ def generate(out, map_root, params, rviz_template, case_name, auto_search=False,
         launch=launch.replace("PythonLaunchDescriptionSource([capella_ros_launch_dir, '/launch', '/bringup_launch.py'])",
                               "PythonLaunchDescriptionSource("+repr(str(out/'bringup.launch.py'))+")")
         # 无显示器的测试容器不启动 RViz，其退出事件会关闭整个 Nav2 launch。
-        if not os.environ.get("DISPLAY"):
+        if case.get("gazebo_wall"):
+            launch = launch.replace("launch_description.add_action(fake_with_gazebo_launch)", "pass")
+        if not os.environ.get("DISPLAY") or case.get("gazebo_wall"):
             launch = launch.replace("launch_description.add_action(rviz_launch)", "pass")
         (out/'nav2_opt.launch.py').write_text(launch)
     if survey:

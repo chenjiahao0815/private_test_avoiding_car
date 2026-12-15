@@ -1,0 +1,59 @@
+T001_15730710815
+tjdx8888
+
+工具命令操作文档
+一、logwatch命令
+下载最新版logwatch，解压到相关目录“logwatch.exe”
+建议使用cmd进入到logwatch所在目录（不要使用powershell）
+例如：logwatch.exe在桌面上：cd Desktop
+
+1、查看logwatch所有命令和选项的用法：
+logwatch --help或logwatch -h
+2、查看logwatch当前版本：
+logwatch --version
+3、进入预发布环境(需要一直携带-s+ip)：
+logwatch -s http://192.168.200.253:20080
+不加-s，默认生产环境[default: https://edge2.comlife.com.cn]
+4、登录logwatch：
+logwatch login -u <username> -p <password>
+<username>和<password>为app和后台使用的账号密码
+如果无法登录或者存在报错，则需要找开发加权限。
+5、查看所有在线的机器人：
+logwatch ls
+6、查看所有的机器人：
+logwatch ls -a
+7、搜索指定机器人：
+logwatch ls -as <robot_name>
+<robot_name>为机器人部分或完整的名称，不区分大小写
+8、选择指定的机器人：
+logwatch target <robot_product_id>机器人部分或完整的序列号
+<robot_product_id>为机器人部分或完整的序列号，不区分大小写
+9、查看机器人详细信息：
+logwatch inspect -r <robot_product_id>
+-r 指定机器人
+10、查看panel/agent/localizer/core/...容器日志：
+logwatch logs agent -tfn 500 -r <robot_product_id>
+11、远程ssh登录连接机器人：
+logwatch ssh tj2022@<robot_product_id>
+	-密码：tj2022
+	-进入容器内部(agent/core/...)：
+docker exec -it capella-ros-agent-1 bash
+	-手动执行激活初始化环境：
+source setup.bash（或/ros/setup.bash，根据文件所在目录）
+	-ros系统控制 话题信息查看：
+ros2 topic echo /<话题名>
+-其他机器人各部件详细控制命令可在何工的<ros话题>企业微信在线文档中查看
+	
+如果使用logwatch远程登录后，经常断开连接，则在电脑c盘用户中找到.ssh目录：
+		如：C:\Users\Administrator\.ssh中，新建文件config（无后缀）
+		编辑输入以下内容后保存：
+		Host *
+    		ServerAliveInterval 30
+    		ServerAliveCountMax 2
+
+
+ RMS预发布环境地址已改为https://tongji.noelex.net:10443, 后续切换机器人环境、使用logwatch或Navkit Visualizer时请使用新地址。旧地址(http://tongji.noelex.net:20080)会保留一个月，到期后关闭访问。
+优先使用生产环境，如果生产环境显示断线，使用预发布环境再尝试
+
+需要涉及到的脚本请写到这里面，不要直接放到桌面
+C:\Users\OVERPASS\Desktop\fg

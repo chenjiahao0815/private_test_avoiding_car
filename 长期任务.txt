@@ -1,0 +1,26 @@
+linux@DESKTOP-GNILBFM:~/ros_cpp$ docker ps
+CONTAINER ID   IMAGE          COMMAND                  CREATED       STATUS        PORTS     NAMES
+e1a5e020edc6   3358f45d398c   "/capella/entrypoint…"   6 weeks ago   Up 28 hours             capella-ros-core-1
+linux@DESKTOP-GNILBFM:~/ros_cpp$ 
+
+linux@DESKTOP-GNILBFM:~/ros_cpp/avoident_car/vehicle_tracker$ docker ps
+CONTAINER ID   IMAGE          COMMAND                  CREATED        STATUS      PORTS     NAMES
+e1a5e020edc6   3358f45d398c   "/capella/entrypoint…"   2 months ago   Up 3 days             capella-ros-core-1
+给你一个长时任务，我们本地有一个仿真专用的容器，然后程序和接口，都在我们本地的，你可以使用
+linux@DESKTOP-GNILBFM:~/ros_cpp/avoident_car/vehicle_tracker$ 
+本地有一个容器， 它的配置在这个位置
+/home/linux/ros_cpp/vehicle_total/deploy/docker/docker-compose.yml
+我这里有一个导航巡扫程序， 
+
+ros2 launch capella_ros_launcher nav2_opt.launch.py 
+测试环境必须以这个启动，因为它启动的话，有完整的导航逻辑，也可以自动起起来rviz2，和完整的导航环境，你需要在这个导航环境中，
+测试效果，
+1 /home/linux/ros_cpp/vehicle_total/ws是编译区，你把接口包，/home/linux/ros_cpp/vehicle_total/pkgs/capella_msgs和导航程序/home/linux/ros_cpp/vehicle_total/pkgs/navigation2里面跟insert，remove 
+编译到里面
+2 这个launch启动以后，你自己写一个脚本，首先你看看这个地图，我们需要你生成一个脚本，每次当我们执行脚本的时候它就会生成一条U字形的导航路径
+就在机器人初始位置的右前方就有一块空地，你需要生成一个U字形开口朝上的路径然后机器人会跟着这个路径进行导航，
+先就导航就行，后面我们再说具体的测试流程，导航跑通就好了
+然后/home/linux/ros_cpp/vehicle_total/deploy/巡扫/navigate_through_poses_w_replanning_and_recovery_clean_garbage.xml
+这个有一个老旧的行为树，你只看它的内容就好了，然后它现在是不全的，你帮我补全一下这个行为树，然后看看capella_ros_launcher nav2_opt.launch.py 
+用的是哪个行为树，你给它内容拷贝进去，用于测试，单堆开关关闭，贴墙模式启动
+好先做这个吧，你看看还有没有什么遗漏的
