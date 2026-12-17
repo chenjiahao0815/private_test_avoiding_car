@@ -24,7 +24,7 @@ s=f.read_text()
 a=s.index('start robot_avoidance ros2')
 b=s.index('setsid env --default-signal=INT,QUIT,TERM python3 "$src/点车避车上位机.py"',a)
 a=s.index('start robot_avoidance ros2')
-s=s[:a]+'''start modules bash "$ws/tool/start_nodes.sh" /opt/avoidance_tools false
+s=s[:a]+'''start modules bash "$ws/tool/internal/start_nodes.sh" /opt/avoidance_tools false
 active /bt_garage_navigator
 # 节点日志由新模块统一管理，供操作员读取停车复查状态。
 for _ in {1..30}; do

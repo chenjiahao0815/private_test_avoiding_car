@@ -1,6 +1,7 @@
 """Wait for explicit route and garbage requests in the isolated simulation."""
 import json
 import math
+import os
 import random
 import time
 import xml.etree.ElementTree as ET
@@ -34,6 +35,7 @@ class Patrol(Node):
         self.nav_active = False
         self.route_pending = False
         self.goal_handle = None
+        self.last_status = None
         self.map = None
         self.work_circle = None
         self.rng = random.Random()
@@ -177,7 +179,8 @@ class Patrol(Node):
     def route_finished(self, future):
         self.goal_handle = None
         try:
-            self.get_logger().info(f'本趟导航返回 {future.result().status}，当前位置 {self.robot_xy()}')
+            self.last_status = future.result().status
+            self.get_logger().info(f'本趟导航返回 {self.last_status}，当前位置 {self.robot_xy()}')
         except Exception as exc:
             self.get_logger().error(f'读取导航结果失败，{exc}')
 
@@ -241,7 +244,12 @@ def main():
     rclpy.init()
     node = Patrol()
     try:
-        rclpy.spin(node)
+        case = os.environ.get('SWEEP_TEST_CASE')
+        if case:
+            from 五堆阻挡 import run_trial
+            run_trial(node, case)
+        else:
+            rclpy.spin(node)
     except (KeyboardInterrupt, ExternalShutdownException):
         pass
     finally:

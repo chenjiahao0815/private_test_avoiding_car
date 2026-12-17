@@ -6,6 +6,10 @@ base=$(cd "$here/../../.." && pwd)
 old="$base/ws/avoidance_20261215"
 container=${AVOID_TEST_CONTAINER:-capella-ros-core-1}
 workspace=${AVOIDANCE_WORKSPACE:-/opt/avoidance_tools}
+mkdir -p "$here/results"
+exec 9>"$here/results/.integration.lock"
+flock -n 9 || { echo "已有联动测试正在运行" >&2; exit 1; }
+find "$here/results" -maxdepth 1 -type d -name "integration_*" -exec rm -rf -- {} +
 run="$here/results/integration_$(date +%Y%m%d_%H%M%S)_$$"
 mkdir -p "$run/workspace"
 echo "测试结果 $run"

@@ -1,0 +1,63 @@
+
+docker exec -it capella-ros-core-1 bash -c 'source /opt/ros/humble/setup.bash && source /capella/setup.bash && ros2 launch capella_ros_launcher nav2_opt.launch.py'
+
+
+一、外层文件
+
+build.sh
+  在宿主机运行。收集本地源码并复制到容器，在容器中编译避车程序和车辆 RViz 插件。
+
+source.sh
+  在容器终端用 source 加载 ROS、/capella 和本工具的编译环境。其他启动脚本也会调用它。
+
+doctor.sh
+  在宿主机运行，进入容器检查程序包位置、消息接口及序列化。
+
+start_nodes.sh
+  在宿主机运行，在容器中启动通道模型、避车、找停车位、世界模型和行为树等节点，并保存节点日志。
+
+run_mission.sh
+  在宿主机运行，在容器中加载环境并运行 mission.py。场景文件和输出路径需是容器内路径。
+
+mission.py
+  测试用上位机。发布场景数据、发送导航任务；车辆阻路时取消导航并调用避车，结束后恢复导航。
+
+integration_test.sh
+  在宿主机运行。创建独立容器和虚拟屏幕，自动操作 RViz 放车、收车，检查导航和避车流程。当前脚本依赖已删除的 ws/avoidance_20261215 中的资源，按现状无法完整运行，需要先整理依赖。
+
+.gitignore
+  Git 忽略规则，排除本工具生成的 results 目录。
+
+二、internal 内部辅助脚本
+
+这些脚本主要由外层入口调用，一般不需要人工逐个运行。internal/doctor.sh、internal/start_nodes.sh 和 internal/run_mission.sh 是对应宿主机入口在容器内执行的实现。
+
+snapshot.py
+  收集源码并打包，供 build.sh 复制到容器编译。
+
+build_container.sh
+  在容器中解包并编译；源码和安装结果符合条件时跳过重复编译。
+
+test_snapshot.py
+  检查源码快照生成行为的测试脚本。
+
+prepare_integration.py
+  为自动联动测试准备地图、虚拟屏幕和运行脚本。
+
+integration_tail.sh
+  在联动测试中启动测试上位机及自动操作程序，并等待它们结束。
+
+integration_operator.py
+  自动操作虚拟屏幕中的 RViz，放置和删除车辆，并保存截图。
+
+verify_integration.py
+  检查联动过程中的事件、动作结果、轨迹和车辆消息来源，生成验收结果。
+
+write_report.py
+  根据历史联动结果生成验收报告。它要求至少三次成功记录；旧记录已清理，目前只剩一次，因此按现状运行会失败。
+
+三、results 生成目录
+
+保存编译和联动测试的本地记录。目前保留一次编译记录和一次联动测试记录；重新运行对应脚本时会清理同类旧目录。该目录被 Git 忽略，不是正式源码。
+
+当前目录没有 start_rviz.sh。要启动现有导航和 RViz，请使用容器中的 ros2 launch capella_ros_launcher nav2_opt.launch.py；车辆插件是否加载取决于容器环境和 RViz 配置。

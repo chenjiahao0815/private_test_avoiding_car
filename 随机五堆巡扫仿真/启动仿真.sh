@@ -42,7 +42,11 @@ docker exec "$ctr" mkdir "$remote/inputs"
 tar -C "$here/内部" --exclude=__pycache__ -cf - . | docker exec -i "$ctr" tar -xf - -C "$remote"
 docker cp "$here/导航路径.json" "$ctr:$remote/route.json"
 pkg="$root/pkgs/navigation2/nav2_behavior_tree"
-docker cp "$pkg/doc/demo.xml" "$ctr:$remote/inputs/template.xml"
+template="$pkg/doc/demo.xml"
+if [[ "${SWEEP_TEST_MK47:-0}" == 1 ]]; then
+  template="$root/deploy/mk47/navigate_through_poses_w_replanning_and_recovery_clean_garbage.xml"
+fi
+docker cp "$template" "$ctr:$remote/inputs/template.xml"
 tar -C "$pkg" --sort=name --mtime='@0' --owner=0 --group=0 -cf - \
   CMakeLists.txt package.xml include plugins src nav2_tree_nodes.xml |
   docker exec -i "$ctr" bash -c 'cat > "$1/inputs/source.tar"' bash "$remote"
@@ -71,6 +75,7 @@ stop_run() {
   exit 130
 }
 trap stop_run INT TERM
-setsid docker exec "$ctr" bash "$remote/容器启动.sh" "$remote" "$((10#$domain))" "$((10#$port))" &
+setsid docker exec -e SWEEP_TEST_CASE="${SWEEP_TEST_CASE:-}" -e SWEEP_TEST_HEADLESS="${SWEEP_TEST_HEADLESS:-0}" \
+  -e SWEEP_TEST_MK47="${SWEEP_TEST_MK47:-0}" "$ctr" bash "$remote/容器启动.sh" "$remote" "$((10#$domain))" "$((10#$port))" &
 runner=$!
 wait "$runner"
