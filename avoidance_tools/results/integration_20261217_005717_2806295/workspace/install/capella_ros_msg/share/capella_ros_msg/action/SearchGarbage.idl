@@ -1,0 +1,30 @@
+// generated from rosidl_adapter/resource/action.idl.em
+// with input from capella_ros_msg/action/SearchGarbage.action
+// generated code does not contain a copyright notice
+
+#include "geometry_msgs/msg/PoseStamped.idl"
+
+module capella_ros_msg {
+  module action {
+    @verbatim (language="comment", text=
+      "Request" "\n"
+      "垃圾相对机器人的位姿")
+    struct SearchGarbage_Goal {
+      geometry_msgs::msg::PoseStamped pose;
+
+      @verbatim (language="comment", text=
+        "垃圾类别")
+      int8 class_id;
+    };
+    @verbatim (language="comment", text=
+      "Result")
+    struct SearchGarbage_Result {
+      uint8 structure_needs_at_least_one_member;
+    };
+    @verbatim (language="comment", text=
+      "Feedback")
+    struct SearchGarbage_Feedback {
+      uint8 structure_needs_at_least_one_member;
+    };
+  };
+};

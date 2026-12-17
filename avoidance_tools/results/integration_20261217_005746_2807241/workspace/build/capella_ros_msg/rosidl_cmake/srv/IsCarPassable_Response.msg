@@ -1,0 +1,2 @@
+
+bool is_car_passable

@@ -1,0 +1,22 @@
+// generated from rosidl_adapter/resource/msg.idl.em
+// with input from capella_ros_msg/msg/HighlightZones.msg
+// generated code does not contain a copyright notice
+
+#include "geometry_msgs/msg/Polygon.idl"
+#include "std_msgs/msg/Header.idl"
+
+module capella_ros_msg {
+  module msg {
+    @verbatim (language="comment", text=
+      "此消息封装用于辅助定位的高亮区域信息")
+    struct HighlightZones {
+      @verbatim (language="comment", text=
+        "高亮区域的帧和时间戳信息")
+      std_msgs::msg::Header header;
+
+      @verbatim (language="comment", text=
+        "高亮区域的多边形")
+      sequence<geometry_msgs::msg::Polygon> zones;
+    };
+  };
+};

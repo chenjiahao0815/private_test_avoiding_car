@@ -1,0 +1,87 @@
+[INFO] [launch]: All log files can be found below /opt/avoidance_tools/runs/nodes_20261216_165845_440/ros/2026-12-16-16-58-45-904514-99d7a7757a70-498
+[INFO] [launch]: Default logging verbosity is set to INFO
+/opt/avoidance_tools/install/garage_navigator/share/garage_navigator/params/dsf_nav2_for_ad_4_exhibition.yaml
+[INFO] [bt_garage_navigator-1]: process started with pid [585]
+[INFO] [lifecycle_manager-2]: process started with pid [587]
+[lifecycle_manager-2] [INFO] [1797440325.967201301] [lifecycle_manager_garage_avoidance]: Creating
+[lifecycle_manager-2] [INFO] [1797440325.969268526] [lifecycle_manager_garage_avoidance]: [34m[1mCreating and initializing lifecycle service clients[0m[0m
+[bt_garage_navigator-1] [INFO] [1797440325.974325932] [bt_garage_navigator]: 
+[bt_garage_navigator-1] 	bt_garage_navigator lifecycle node launched. 
+[bt_garage_navigator-1] 	Waiting on external lifecycle transitions to activate
+[bt_garage_navigator-1] 	See https://design.ros2.org/articles/node_lifecycle.html for more information.
+[bt_garage_navigator-1] [INFO] [1797440325.974548253] [bt_garage_navigator]: Creating
+[lifecycle_manager-2] [INFO] [1797440326.004002625] [lifecycle_manager_garage_avoidance]: [34m[1mStarting managed nodes bringup...[0m[0m
+[lifecycle_manager-2] [INFO] [1797440326.004055017] [lifecycle_manager_garage_avoidance]: [34m[1mConfiguring bt_garage_navigator[0m[0m
+[bt_garage_navigator-1] [INFO] [1797440326.018216364] [bt_garage_navigator]: Configuring
+[bt_garage_navigator-1] [INFO] [1797440326.022218096] [bt_garage_navigator]: GARAGE_ENABLE_DUAL_SIDE_AVOIDANCE=true xml=/opt/avoidance_tools/install/garage_navigator/share/garage_navigator/behavior_trees/garage_vehicle_avoidance_dual_side.xml，计时参数以 XML 端口为准
+[bt_garage_navigator-1] [INFO] [1797440326.078101443] [bt_garage_navigator]: Action /find_car_avoidance_point_action is on line.
+[bt_garage_navigator-1] [INFO] [1797440326.078180114] [bt_garage_navigator]: Action /compute_right_edge_path_action_server is on line.
+[bt_garage_navigator-1] [INFO] [1797440326.078222734] [bt_garage_navigator]: Action  /welt_model_node is on line.
+[bt_garage_navigator-1] [INFO] [1797440326.078257410] [bt_garage_navigator]: Action /wait is on line.
+[lifecycle_manager-2] [INFO] [1797440326.112408656] [lifecycle_manager_garage_avoidance]: [34m[1mActivating bt_garage_navigator[0m[0m
+[bt_garage_navigator-1] [INFO] [1797440326.112558618] [bt_garage_navigator]: Activating
+[bt_garage_navigator-1] [INFO] [1797440326.114386165] [bt_garage_navigator_garage_vehicle_avoidance_rclcpp_node]: action name: welt_model_node
+[bt_garage_navigator-1] [INFO] [1797440326.116975983] [bt_garage_navigator_garage_vehicle_avoidance_rclcpp_node]: WaitForCarsGone: topic=/car_information, idle_timeout=15.0, max_wait=60.0
+[bt_garage_navigator-1] [INFO] [1797440326.117381504] [bt_garage_navigator_garage_vehicle_avoidance_rclcpp_node]: action name: find_car_avoidance_point_action
+[bt_garage_navigator-1] [INFO] [1797440326.119908503] [bt_garage_navigator_garage_vehicle_avoidance_rclcpp_node]: action name: find_car_avoidance_point_action
+[bt_garage_navigator-1] [INFO] [1797440326.122372571] [bt_garage_navigator_garage_vehicle_avoidance_rclcpp_node]: action name: compute_right_edge_path_action_server
+[bt_garage_navigator-1] [WARN] [1797440326.131485435] [bt_garage_navigator_garage_vehicle_avoidance_rclcpp_node]: Wait duration is negative or zero (0). Setting to positive.
+[bt_garage_navigator-1] [WARN] [1797440326.138711030] [bt_garage_navigator_garage_vehicle_avoidance_rclcpp_node]: Wait duration is negative or zero (0). Setting to positive.
+[bt_garage_navigator-1] [WARN] [1797440326.142273622] [bt_garage_navigator_garage_vehicle_avoidance_rclcpp_node]: Wait duration is negative or zero (0). Setting to positive.
+[bt_garage_navigator-1] [WARN] [1797440326.147942010] [bt_garage_navigator_garage_vehicle_avoidance_rclcpp_node]: Wait duration is negative or zero (0). Setting to positive.
+[bt_garage_navigator-1] [WARN] [1797440326.156415622] [bt_garage_navigator_garage_vehicle_avoidance_rclcpp_node]: Wait duration is negative or zero (0). Setting to positive.
+[bt_garage_navigator-1] [WARN] [1797440326.161712435] [bt_garage_navigator_garage_vehicle_avoidance_rclcpp_node]: Wait duration is negative or zero (0). Setting to positive.
+[bt_garage_navigator-1] [WARN] [1797440326.166051034] [bt_garage_navigator_garage_vehicle_avoidance_rclcpp_node]: Wait duration is negative or zero (0). Setting to positive.
+[bt_garage_navigator-1] [WARN] [1797440326.172613212] [bt_garage_navigator_garage_vehicle_avoidance_rclcpp_node]: Wait duration is negative or zero (0). Setting to positive.
+[bt_garage_navigator-1] [INFO] [1797440326.173282199] [bt_garage_navigator]: Creating bond (bt_garage_navigator) to lifecycle manager.
+[lifecycle_manager-2] [INFO] [1797440326.276231376] [lifecycle_manager_garage_avoidance]: Server bt_garage_navigator connected with bond.
+[lifecycle_manager-2] [INFO] [1797440326.276418338] [lifecycle_manager_garage_avoidance]: [34m[1mManaged nodes are active[0m[0m
+[lifecycle_manager-2] [INFO] [1797440326.276428501] [lifecycle_manager_garage_avoidance]: [34m[1mCreating bond timer...[0m[0m
+[bt_garage_navigator-1] [INFO] [1797440341.253716443] [bt_garage_navigator]: Loading BT from file: 
+[bt_garage_navigator-1] [INFO] [1797440341.253779546] [bt_garage_navigator]: Begin to execute garage_vehicle_avoidance program.
+[bt_garage_navigator-1] [INFO] [1797440341.535580944] [bt_garage_navigator_garage_vehicle_avoidance_rclcpp_node]: 找点返回 side=1 (10.86, -14.76) enable_far_side=1
+[bt_garage_navigator-1] [INFO] [1797440341.535668145] [bt_garage_navigator_garage_vehicle_avoidance_rclcpp_node]: 批准停靠点 (10.86, -14.76) side=1
+[bt_garage_navigator-1] [INFO] [1797440353.315562061] [bt_garage_navigator_garage_vehicle_avoidance_rclcpp_node]: 停车复查实际位姿 (10.690, -14.855, yaw=-1.816)
+[bt_garage_navigator-1] [INFO] [1797440353.485482815] [bt_garage_navigator_garage_vehicle_avoidance_rclcpp_node]: 实际停车位姿复查：未通过，重新找点
+[bt_garage_navigator-1] [INFO] [1797440353.485538569] [bt_garage_navigator_garage_vehicle_avoidance_rclcpp_node]: 撤销未通过停车复查的停靠点
+[bt_garage_navigator-1] [INFO] [1797440353.485559564] [bt_garage_navigator_garage_vehicle_avoidance_rclcpp_node]: 靠右车辆监测开始，连续 10.0 秒无车辆观测则结束
+[bt_garage_navigator-1] [INFO] [1797440353.485615679] [bt_garage_navigator_garage_vehicle_avoidance_rclcpp_node]: 进入靠右路径，先屏蔽远侧找点
+[bt_garage_navigator-1] [INFO] [1797440353.705425100] [bt_garage_navigator_garage_vehicle_avoidance_rclcpp_node]: 找点返回 side=1 (11.45, -11.95) enable_far_side=0
+[bt_garage_navigator-1] [INFO] [1797440353.705479916] [bt_garage_navigator_garage_vehicle_avoidance_rclcpp_node]: 批准停靠点 (11.45, -11.95) side=1
+[bt_garage_navigator-1] [INFO] [1797440361.395541548] [bt_garage_navigator_garage_vehicle_avoidance_rclcpp_node]: 停车复查实际位姿 (11.376, -12.104, yaw=-1.815)
+[bt_garage_navigator-1] [INFO] [1797440361.485482656] [bt_garage_navigator_garage_vehicle_avoidance_rclcpp_node]: 实际停车位姿复查：未通过，重新找点
+[bt_garage_navigator-1] [INFO] [1797440361.485535796] [bt_garage_navigator_garage_vehicle_avoidance_rclcpp_node]: 撤销未通过停车复查的停靠点
+[bt_garage_navigator-1] [INFO] [1797440361.485554403] [bt_garage_navigator_garage_vehicle_avoidance_rclcpp_node]: 靠右车辆监测开始，连续 10.0 秒无车辆观测则结束
+[bt_garage_navigator-1] [INFO] [1797440361.485565944] [bt_garage_navigator_garage_vehicle_avoidance_rclcpp_node]: 进入靠右路径，先屏蔽远侧找点
+[bt_garage_navigator-1] [INFO] [1797440361.705431653] [bt_garage_navigator_garage_vehicle_avoidance_rclcpp_node]: 找点返回 side=1 (12.03, -9.17) enable_far_side=0
+[bt_garage_navigator-1] [INFO] [1797440361.705489302] [bt_garage_navigator_garage_vehicle_avoidance_rclcpp_node]: 批准停靠点 (12.03, -9.17) side=1
+[bt_garage_navigator-1] [INFO] [1797440369.395519599] [bt_garage_navigator_garage_vehicle_avoidance_rclcpp_node]: 停车复查实际位姿 (12.062, -9.353, yaw=-1.815)
+[bt_garage_navigator-1] [INFO] [1797440369.485403434] [bt_garage_navigator_garage_vehicle_avoidance_rclcpp_node]: 实际停车位姿复查：可通行，进入等车
+[bt_garage_navigator-1] [INFO] [1797440369.485467396] [bt_garage_navigator_garage_vehicle_avoidance_rclcpp_node]: 避车等待期间仍检测到 1 辆车，重置计时
+[bt_garage_navigator-1] [INFO] [1797440370.505398844] [bt_garage_navigator_garage_vehicle_avoidance_rclcpp_node]: 避车等待期间仍检测到 1 辆车，重置计时
+[bt_garage_navigator-1] [INFO] [1797440386.105513384] [bt_garage_navigator_garage_vehicle_avoidance_rclcpp_node]: 连续 15.0 秒没有检测到车，避车等待结束
+[bt_garage_navigator-1] [INFO] [1797440386.115889054] [bt_garage_navigator]: goalCompleted callback
+[bt_garage_navigator-1] [INFO] [1797440386.116019297] [bt_garage_navigator]: Goal succeeded
+[WARNING] [launch]: user interrupted with ctrl-c (SIGINT)
+[lifecycle_manager-2] [INFO] [1797440524.111219894] [rclcpp]: signal_handler(signum=2)
+[lifecycle_manager-2] [INFO] [1797440524.111326668] [lifecycle_manager_garage_avoidance]: Running Nav2 LifecycleManager rcl preshutdown (lifecycle_manager_garage_avoidance)
+[lifecycle_manager-2] [INFO] [1797440524.111364103] [lifecycle_manager_garage_avoidance]: [34m[1mTerminating bond timer...[0m[0m
+[bt_garage_navigator-1] [INFO] [1797440524.111825711] [rclcpp]: signal_handler(signum=2)
+[INFO] [lifecycle_manager-2]: sending signal 'SIGINT' to process[lifecycle_manager-2]
+[INFO] [bt_garage_navigator-1]: sending signal 'SIGINT' to process[bt_garage_navigator-1]
+[bt_garage_navigator-1] [INFO] [1797440524.113799744] [bt_garage_navigator]: Running Nav2 LifecycleNode rcl preshutdown (bt_garage_navigator)
+[bt_garage_navigator-1] [INFO] [1797440524.113856112] [bt_garage_navigator]: Deactivating
+[bt_garage_navigator-1] [INFO] [1797440524.113875502] [bt_garage_navigator]: Destroying bond (bt_garage_navigator) to lifecycle manager.
+[lifecycle_manager-2] [INFO] [1797440524.115271150] [rclcpp]: signal_handler(signum=2)
+[bt_garage_navigator-1] [INFO] [1797440524.115382662] [rclcpp]: signal_handler(signum=2)
+[bt_garage_navigator-1] [INFO] [1797440524.124440923] [bt_garage_navigator]: Cleaning up
+[bt_garage_navigator-1] [INFO] [1797440524.125194707] [bt_garage_navigator_garage_vehicle_avoidance_rclcpp_node]: 已中断 Action: welt_model_node
+[bt_garage_navigator-1] [INFO] [1797440524.125250514] [bt_garage_navigator_garage_vehicle_avoidance_rclcpp_node]: 已中断 Action: find_car_avoidance_point_action
+[bt_garage_navigator-1] [INFO] [1797440524.125268375] [bt_garage_navigator_garage_vehicle_avoidance_rclcpp_node]: 已中断 Action: find_car_avoidance_point_action
+[bt_garage_navigator-1] [INFO] [1797440524.125292200] [bt_garage_navigator_garage_vehicle_avoidance_rclcpp_node]: 已中断 Action: compute_right_edge_path_action_server
+[lifecycle_manager-2] [INFO] [1797440524.279741790] [lifecycle_manager_garage_avoidance]: Destroying lifecycle_manager_garage_avoidance
+[bt_garage_navigator-1] [INFO] [1797440524.331300729] [bt_garage_navigator]: Completed Cleaning up
+[bt_garage_navigator-1] [INFO] [1797440524.331367316] [bt_garage_navigator]: Destroying bond (bt_garage_navigator) to lifecycle manager.
+[bt_garage_navigator-1] [INFO] [1797440524.335713851] [bt_garage_navigator]: Destroying
+[INFO] [lifecycle_manager-2]: process has finished cleanly [pid 587]
+[INFO] [bt_garage_navigator-1]: process has finished cleanly [pid 585]

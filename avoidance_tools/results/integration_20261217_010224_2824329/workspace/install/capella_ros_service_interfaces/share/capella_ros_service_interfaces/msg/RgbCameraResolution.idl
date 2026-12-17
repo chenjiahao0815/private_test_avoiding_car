@@ -1,0 +1,17 @@
+// generated from rosidl_adapter/resource/msg.idl.em
+// with input from capella_ros_service_interfaces/msg/RgbCameraResolution.msg
+// generated code does not contain a copyright notice
+
+
+module capella_ros_service_interfaces {
+  module msg {
+    module RgbCameraResolution_Constants {
+      const uint8 RESOLUTION_IDLE = 0;
+      const uint8 RESOLUTION_LOW = 1;
+      const uint8 RESOLUTION_HIGH = 2;
+    };
+    struct RgbCameraResolution {
+      uint8 resolution_mode;
+    };
+  };
+};

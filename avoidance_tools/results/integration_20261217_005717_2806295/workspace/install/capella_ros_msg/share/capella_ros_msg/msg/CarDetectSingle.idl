@@ -1,0 +1,27 @@
+// generated from rosidl_adapter/resource/msg.idl.em
+// with input from capella_ros_msg/msg/CarDetectSingle.msg
+// generated code does not contain a copyright notice
+
+#include "geometry_msgs/msg/PoseStamped.idl"
+#include "geometry_msgs/msg/TwistStamped.idl"
+#include "geometry_msgs/msg/Vector3.idl"
+
+module capella_ros_msg {
+  module msg {
+    @verbatim (language="comment", text=
+      "汽车相对map坐标系的位姿")
+    struct CarDetectSingle {
+      @verbatim (language="comment", text=
+        "pose.pose.position.z的值: 100.0表示前摄像头看见车， 200.0表示后摄像头看见车")
+      geometry_msgs::msg::PoseStamped pose;
+
+      @verbatim (language="comment", text=
+        "汽车的长,宽")
+      geometry_msgs::msg::Vector3 size;
+
+      @verbatim (language="comment", text=
+        "汽车相对base_link的速度")
+      geometry_msgs::msg::TwistStamped speed;
+    };
+  };
+};

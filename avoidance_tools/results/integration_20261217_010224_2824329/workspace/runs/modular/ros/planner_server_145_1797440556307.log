@@ -1,0 +1,826 @@
+[INFO] [1797440556.315608960] [planner_server]: 
+	planner_server lifecycle node launched. 
+	Waiting on external lifecycle transitions to activate
+	See https://design.ros2.org/articles/node_lifecycle.html for more information.
+[INFO] [1797440556.317670860] [planner_server]: Creating
+[INFO] [1797440556.325763488] [global_costmap.global_costmap]: 
+	global_costmap lifecycle node launched. 
+	Waiting on external lifecycle transitions to activate
+	See https://design.ros2.org/articles/node_lifecycle.html for more information.
+[INFO] [1797440556.326231411] [global_costmap.global_costmap]: Creating Costmap
+[INFO] [1797440556.690101251] [planner_server]: Configuring
+[INFO] [1797440556.722913112] [ignore_polygon_manager]: ignore_width=50, ignore_range=5.20, debug_mode=1, ignore_height_above=0.25
+[INFO] [1797440556.723913928] [ignore_polygon_manager]: Subscribed to edge_reference_paths_no_collision_check
+[INFO] [1797440556.724367760] [ignore_polygon_manager]: Debug mode enabled: publishing collision points to 'global_costmap/spatio_temporal_voxel_layer/collision_points' topic
+[INFO] [1797440556.786292556] [planner_server]: Created global planner plugin GridBased of type nav2_smac_planner/SmacPlannerHybrid
+[INFO] [1797440556.786350010] [planner_server]: Configuring GridBased of type SmacPlannerHybrid
+[INFO] [1797440556.791617941] [planner_server]: Even sized heuristic lookup table size set 200.000000, increasing size by 1 to make odd
+[INFO] [1797440558.809223912] [planner_server]: 狭窄通道: 已预计算 DUBIN / REEDS_SHEPP 两套距离启发式缓存 (lookup_dim=201, angle_bins=72)
+[INFO] [1797440558.811658509] [planner_server]: 狭窄通道: 已订阅 /narrow_passages，默认非窄通道模式(DUBIN)
+[INFO] [1797440558.811682344] [planner_server]: 已订阅 /enable_backward，true 时强制 REEDS_SHEPP 倒车规划
+[INFO] [1797440558.811686198] [planner_server]: Configured plugin GridBased of type SmacPlannerHybrid with maximum iterations 5000000, max on approach iterations 1000, and allowing unknown traversal. Tolerance 0.50.Using motion model: Dubin.
+[INFO] [1797440558.812251935] [planner_server]: [FastPath] configured: goal_occupied_tolerance=1.00 goal_search_resolution=0.20 footprint_extend=(back=-0.50, front=0.20, y=0.00) straight_check_length_ratio=0.50 straight_path_resolution=0.10 planner_ids=1
+[INFO] [1797440558.812271944] [planner_server]: Planner Server has GridBased  planners available. enable_straight_expand=true
+[INFO] [1797440559.317556365] [planner_server]: Activating
+[INFO] [1797440559.570342564] [planner_server]: Activating plugin GridBased of type SmacPlannerHybrid
+[INFO] [1797440559.570934092] [planner_server]: Creating bond (planner_server) to lifecycle manager.
+[INFO] [1797440573.535333872] [planner_server]: /enable_backward: false（回退窄通道判断）
+[INFO] [1797440573.535370189] [planner_server]: [FastPath] /enable_backward=false（允许倒车=false，前进直线失败后可试后退直线）
+[INFO] [1797440575.035085266] [planner_server]: Robot footprint cost at current pose (10.69, -9.24) is 0.000000
+[INFO] [1797440575.035373623] [planner_server]: [FastPath] compute start=(10.687, -9.237, yaw=-1.775) goal=(10.284, -11.180, yaw=-1.775) allow_straight=true allow_reverse=false
+[INFO] [1797440575.035436677] [planner_server]: [FastPath] try forward straight-line dist=1.985 m line_yaw=-1.775 heading=-1.775 start_yaw=-1.775 check_step=0.925 path_step=0.100 ratio=0.50
+[INFO] [1797440575.035464588] [planner_server]: [FastPath] forward straight-line clear, poses=20 dist=1.985 m check_step=0.925 path_step=0.100
+[INFO] [1797440575.035472562] [planner_server]: [FastPath] StraightOk forward poses=20 snapped_goal=(10.284, -11.180)
+[INFO] [1797440575.035477370] [planner_server]: FastPathPlanner returned a straight-line path with 20 poses.
+[INFO] [1797440575.035483327] [planner_server]: Totally poses: 67, planned poses: 0, successfully generate path to goal (10.28, -11.18)!
+[INFO] [1797440575.035490562] [planner_server]: [FastPath] compute start=(10.284, -11.180, yaw=-1.775) goal=(9.881, -13.124, yaw=-1.775) allow_straight=true allow_reverse=false
+[INFO] [1797440575.035568740] [planner_server]: [FastPath] try forward straight-line dist=1.985 m line_yaw=-1.775 heading=-1.775 start_yaw=-1.775 check_step=0.925 path_step=0.100 ratio=0.50
+[INFO] [1797440575.035581837] [planner_server]: [FastPath] forward straight-line clear, poses=20 dist=1.985 m check_step=0.925 path_step=0.100
+[INFO] [1797440575.035587430] [planner_server]: [FastPath] StraightOk forward poses=20 snapped_goal=(9.881, -13.124)
+[INFO] [1797440575.035592323] [planner_server]: FastPathPlanner returned a straight-line path with 20 poses.
+[INFO] [1797440575.035596051] [planner_server]: Totally poses: 67, planned poses: 1, successfully generate path to goal (9.88, -13.12)!
+[INFO] [1797440575.035603114] [planner_server]: [FastPath] compute start=(9.881, -13.124, yaw=-1.775) goal=(9.477, -15.067, yaw=-1.775) allow_straight=true allow_reverse=false
+[INFO] [1797440575.035608566] [planner_server]: [FastPath] try forward straight-line dist=1.985 m line_yaw=-1.775 heading=-1.775 start_yaw=-1.775 check_step=0.925 path_step=0.100 ratio=0.50
+[INFO] [1797440575.035614505] [planner_server]: [FastPath] forward straight-line clear, poses=20 dist=1.985 m check_step=0.925 path_step=0.100
+[INFO] [1797440575.035618109] [planner_server]: [FastPath] StraightOk forward poses=20 snapped_goal=(9.477, -15.067)
+[INFO] [1797440575.035621406] [planner_server]: FastPathPlanner returned a straight-line path with 20 poses.
+[INFO] [1797440575.035624569] [planner_server]: Totally poses: 67, planned poses: 2, successfully generate path to goal (9.48, -15.07)!
+[INFO] [1797440575.035631161] [planner_server]: [FastPath] compute start=(9.477, -15.067, yaw=-1.775) goal=(9.074, -17.010, yaw=-1.775) allow_straight=true allow_reverse=false
+[INFO] [1797440575.035636341] [planner_server]: [FastPath] try forward straight-line dist=1.985 m line_yaw=-1.775 heading=-1.775 start_yaw=-1.775 check_step=0.925 path_step=0.100 ratio=0.50
+[INFO] [1797440575.035641945] [planner_server]: [FastPath] forward straight-line clear, poses=20 dist=1.985 m check_step=0.925 path_step=0.100
+[INFO] [1797440575.035645364] [planner_server]: [FastPath] StraightOk forward poses=20 snapped_goal=(9.074, -17.010)
+[INFO] [1797440575.035648698] [planner_server]: FastPathPlanner returned a straight-line path with 20 poses.
+[INFO] [1797440575.035651698] [planner_server]: Totally poses: 67, planned poses: 3, successfully generate path to goal (9.07, -17.01)!
+[INFO] [1797440575.035655763] [planner_server]: [FastPath] compute start=(9.074, -17.010, yaw=-1.775) goal=(8.671, -18.954, yaw=-1.775) allow_straight=true allow_reverse=false
+[INFO] [1797440575.035660910] [planner_server]: [FastPath] try forward straight-line dist=1.985 m line_yaw=-1.775 heading=-1.775 start_yaw=-1.775 check_step=0.925 path_step=0.100 ratio=0.50
+[INFO] [1797440575.035666539] [planner_server]: [FastPath] forward straight-line clear, poses=20 dist=1.985 m check_step=0.925 path_step=0.100
+[INFO] [1797440575.035669914] [planner_server]: [FastPath] StraightOk forward poses=20 snapped_goal=(8.671, -18.954)
+[INFO] [1797440575.035673155] [planner_server]: FastPathPlanner returned a straight-line path with 20 poses.
+[INFO] [1797440575.035677258] [planner_server]: Totally poses: 67, planned poses: 4, successfully generate path to goal (8.67, -18.95)!
+[INFO] [1797440575.035685024] [planner_server]: [FastPath] compute start=(8.671, -18.954, yaw=-1.775) goal=(8.267, -20.897, yaw=-1.775) allow_straight=true allow_reverse=false
+[INFO] [1797440575.035690085] [planner_server]: [FastPath] try forward straight-line dist=1.985 m line_yaw=-1.775 heading=-1.775 start_yaw=-1.775 check_step=0.925 path_step=0.100 ratio=0.50
+[INFO] [1797440575.035695812] [planner_server]: [FastPath] forward straight-line clear, poses=20 dist=1.985 m check_step=0.925 path_step=0.100
+[INFO] [1797440575.035699228] [planner_server]: [FastPath] StraightOk forward poses=20 snapped_goal=(8.267, -20.897)
+[INFO] [1797440575.035702474] [planner_server]: FastPathPlanner returned a straight-line path with 20 poses.
+[INFO] [1797440575.035705463] [planner_server]: Totally poses: 67, planned poses: 5, successfully generate path to goal (8.27, -20.90)!
+[INFO] [1797440575.035715095] [planner_server]: [FastPath] compute start=(8.267, -20.897, yaw=-1.775) goal=(7.864, -22.840, yaw=-1.775) allow_straight=true allow_reverse=false
+[INFO] [1797440575.035720103] [planner_server]: [FastPath] try forward straight-line dist=1.985 m line_yaw=-1.775 heading=-1.775 start_yaw=-1.775 check_step=0.925 path_step=0.100 ratio=0.50
+[INFO] [1797440575.035725830] [planner_server]: [FastPath] forward straight-line clear, poses=20 dist=1.985 m check_step=0.925 path_step=0.100
+[INFO] [1797440575.035729375] [planner_server]: [FastPath] StraightOk forward poses=20 snapped_goal=(7.864, -22.840)
+[INFO] [1797440575.035732625] [planner_server]: FastPathPlanner returned a straight-line path with 20 poses.
+[INFO] [1797440575.035735536] [planner_server]: Totally poses: 67, planned poses: 6, successfully generate path to goal (7.86, -22.84)!
+[INFO] [1797440575.035739286] [planner_server]: [FastPath] compute start=(7.864, -22.840, yaw=-1.775) goal=(7.461, -24.784, yaw=-1.775) allow_straight=true allow_reverse=false
+[INFO] [1797440575.035744137] [planner_server]: [FastPath] try forward straight-line dist=1.985 m line_yaw=-1.775 heading=-1.775 start_yaw=-1.775 check_step=0.925 path_step=0.100 ratio=0.50
+[INFO] [1797440575.035749881] [planner_server]: [FastPath] forward straight-line clear, poses=20 dist=1.985 m check_step=0.925 path_step=0.100
+[INFO] [1797440575.035753349] [planner_server]: [FastPath] StraightOk forward poses=20 snapped_goal=(7.461, -24.784)
+[INFO] [1797440575.035756605] [planner_server]: FastPathPlanner returned a straight-line path with 20 poses.
+[INFO] [1797440575.035759515] [planner_server]: Totally poses: 67, planned poses: 7, successfully generate path to goal (7.46, -24.78)!
+[INFO] [1797440575.035763229] [planner_server]: [FastPath] compute start=(7.461, -24.784, yaw=-1.775) goal=(7.057, -26.727, yaw=-1.775) allow_straight=true allow_reverse=false
+[INFO] [1797440575.035768248] [planner_server]: [FastPath] try forward straight-line dist=1.985 m line_yaw=-1.775 heading=-1.775 start_yaw=-1.775 check_step=0.925 path_step=0.100 ratio=0.50
+[INFO] [1797440575.035773909] [planner_server]: [FastPath] forward straight-line clear, poses=20 dist=1.985 m check_step=0.925 path_step=0.100
+[INFO] [1797440575.035777371] [planner_server]: [FastPath] StraightOk forward poses=20 snapped_goal=(7.057, -26.727)
+[INFO] [1797440575.035780694] [planner_server]: FastPathPlanner returned a straight-line path with 20 poses.
+[INFO] [1797440575.035784884] [planner_server]: Totally poses: 67, planned poses: 8, successfully generate path to goal (7.06, -26.73)!
+[INFO] [1797440575.035794819] [planner_server]: [FastPath] compute start=(7.057, -26.727, yaw=-1.775) goal=(6.654, -28.671, yaw=-1.770) allow_straight=true allow_reverse=false
+[INFO] [1797440575.035799963] [planner_server]: [FastPath] try forward straight-line dist=1.985 m line_yaw=-1.775 heading=-1.775 start_yaw=-1.775 check_step=0.925 path_step=0.100 ratio=0.50
+[INFO] [1797440575.035805649] [planner_server]: [FastPath] forward straight-line clear, poses=20 dist=1.985 m check_step=0.925 path_step=0.100
+[INFO] [1797440575.035809142] [planner_server]: [FastPath] StraightOk forward poses=20 snapped_goal=(6.654, -28.671)
+[INFO] [1797440575.035812498] [planner_server]: FastPathPlanner returned a straight-line path with 20 poses.
+[INFO] [1797440575.035815375] [planner_server]: Totally poses: 67, planned poses: 9, successfully generate path to goal (6.65, -28.67)!
+[INFO] [1797440575.035819280] [planner_server]: [FastPath] compute start=(6.654, -28.671, yaw=-1.775) goal=(6.274, -30.619, yaw=-1.752) allow_straight=true allow_reverse=false
+[INFO] [1797440575.035823924] [planner_server]: [FastPath] try forward straight-line dist=1.985 m line_yaw=-1.764 heading=-1.764 start_yaw=-1.775 check_step=0.925 path_step=0.100 ratio=0.50
+[INFO] [1797440575.035832107] [planner_server]: [FastPath] forward straight-line clear, poses=20 dist=1.985 m check_step=0.925 path_step=0.100
+[INFO] [1797440575.035847042] [planner_server]: [FastPath] StraightOk forward poses=20 snapped_goal=(6.274, -30.619)
+[INFO] [1797440575.035854297] [planner_server]: FastPathPlanner returned a straight-line path with 20 poses.
+[INFO] [1797440575.035858601] [planner_server]: Totally poses: 67, planned poses: 10, successfully generate path to goal (6.27, -30.62)!
+[INFO] [1797440575.035865289] [planner_server]: [FastPath] compute start=(6.274, -30.619, yaw=-1.764) goal=(5.938, -32.575, yaw=-1.730) allow_straight=true allow_reverse=false
+[INFO] [1797440575.035870993] [planner_server]: [FastPath] try forward straight-line dist=1.985 m line_yaw=-1.741 heading=-1.741 start_yaw=-1.764 check_step=0.925 path_step=0.100 ratio=0.50
+[INFO] [1797440575.035878196] [planner_server]: [FastPath] forward straight-line clear, poses=20 dist=1.985 m check_step=0.925 path_step=0.100
+[INFO] [1797440575.035882288] [planner_server]: [FastPath] StraightOk forward poses=20 snapped_goal=(5.938, -32.575)
+[INFO] [1797440575.035885534] [planner_server]: FastPathPlanner returned a straight-line path with 20 poses.
+[INFO] [1797440575.035888492] [planner_server]: Totally poses: 67, planned poses: 11, successfully generate path to goal (5.94, -32.57)!
+[INFO] [1797440575.035892347] [planner_server]: [FastPath] compute start=(5.938, -32.575, yaw=-1.741) goal=(5.643, -34.537, yaw=-1.719) allow_straight=true allow_reverse=false
+[INFO] [1797440575.035897287] [planner_server]: [FastPath] try forward straight-line dist=1.985 m line_yaw=-1.720 heading=-1.720 start_yaw=-1.741 check_step=0.925 path_step=0.100 ratio=0.50
+[INFO] [1797440575.035903328] [planner_server]: [FastPath] forward straight-line clear, poses=20 dist=1.985 m check_step=0.925 path_step=0.100
+[INFO] [1797440575.035906871] [planner_server]: [FastPath] StraightOk forward poses=20 snapped_goal=(5.643, -34.537)
+[INFO] [1797440575.035910143] [planner_server]: FastPathPlanner returned a straight-line path with 20 poses.
+[INFO] [1797440575.035913047] [planner_server]: Totally poses: 67, planned poses: 12, successfully generate path to goal (5.64, -34.54)!
+[INFO] [1797440575.035917792] [planner_server]: [FastPath] compute start=(5.643, -34.537, yaw=-1.720) goal=(5.353, -36.501, yaw=-1.717) allow_straight=true allow_reverse=false
+[INFO] [1797440575.035923008] [planner_server]: [FastPath] try forward straight-line dist=1.985 m line_yaw=-1.717 heading=-1.717 start_yaw=-1.720 check_step=0.925 path_step=0.100 ratio=0.50
+[INFO] [1797440575.035928668] [planner_server]: [FastPath] forward straight-line clear, poses=20 dist=1.985 m check_step=0.925 path_step=0.100
+[INFO] [1797440575.035932079] [planner_server]: [FastPath] StraightOk forward poses=20 snapped_goal=(5.353, -36.501)
+[INFO] [1797440575.035935270] [planner_server]: FastPathPlanner returned a straight-line path with 20 poses.
+[INFO] [1797440575.035938196] [planner_server]: Totally poses: 67, planned poses: 13, successfully generate path to goal (5.35, -36.50)!
+[INFO] [1797440575.035942004] [planner_server]: [FastPath] compute start=(5.353, -36.501, yaw=-1.717) goal=(5.063, -38.464, yaw=-1.720) allow_straight=true allow_reverse=false
+[INFO] [1797440575.035946652] [planner_server]: [FastPath] try forward straight-line dist=1.985 m line_yaw=-1.718 heading=-1.718 start_yaw=-1.717 check_step=0.925 path_step=0.100 ratio=0.50
+[INFO] [1797440575.035952341] [planner_server]: [FastPath] forward straight-line clear, poses=20 dist=1.985 m check_step=0.925 path_step=0.100
+[INFO] [1797440575.035955749] [planner_server]: [FastPath] StraightOk forward poses=20 snapped_goal=(5.063, -38.464)
+[INFO] [1797440575.035958929] [planner_server]: FastPathPlanner returned a straight-line path with 20 poses.
+[INFO] [1797440575.035961811] [planner_server]: Totally poses: 67, planned poses: 14, successfully generate path to goal (5.06, -38.46)!
+[INFO] [1797440575.035965399] [planner_server]: [FastPath] compute start=(5.063, -38.464, yaw=-1.718) goal=(4.764, -40.427, yaw=-1.725) allow_straight=true allow_reverse=false
+[INFO] [1797440575.035970169] [planner_server]: [FastPath] try forward straight-line dist=1.985 m line_yaw=-1.722 heading=-1.722 start_yaw=-1.718 check_step=0.925 path_step=0.100 ratio=0.50
+[INFO] [1797440575.035978202] [planner_server]: [FastPath] forward straight-line clear, poses=20 dist=1.985 m check_step=0.925 path_step=0.100
+[INFO] [1797440575.035981831] [planner_server]: [FastPath] StraightOk forward poses=20 snapped_goal=(4.764, -40.427)
+[INFO] [1797440575.035985013] [planner_server]: FastPathPlanner returned a straight-line path with 20 poses.
+[INFO] [1797440575.035988923] [planner_server]: Totally poses: 67, planned poses: 15, successfully generate path to goal (4.76, -40.43)!
+[INFO] [1797440575.035992753] [planner_server]: [FastPath] compute start=(4.764, -40.427, yaw=-1.722) goal=(4.455, -42.387, yaw=-1.729) allow_straight=true allow_reverse=false
+[INFO] [1797440575.035998147] [planner_server]: [FastPath] try forward straight-line dist=1.985 m line_yaw=-1.727 heading=-1.727 start_yaw=-1.722 check_step=0.925 path_step=0.100 ratio=0.50
+[INFO] [1797440575.036003833] [planner_server]: [FastPath] forward straight-line clear, poses=20 dist=1.985 m check_step=0.925 path_step=0.100
+[INFO] [1797440575.036007316] [planner_server]: [FastPath] StraightOk forward poses=20 snapped_goal=(4.455, -42.387)
+[INFO] [1797440575.036010460] [planner_server]: FastPathPlanner returned a straight-line path with 20 poses.
+[INFO] [1797440575.036013368] [planner_server]: Totally poses: 67, planned poses: 16, successfully generate path to goal (4.45, -42.39)!
+[INFO] [1797440575.036028460] [planner_server]: [FastPath] compute start=(4.455, -42.387, yaw=-1.727) goal=(4.139, -44.347, yaw=-1.731) allow_straight=true allow_reverse=false
+[INFO] [1797440575.036033475] [planner_server]: [FastPath] try forward straight-line dist=1.985 m line_yaw=-1.731 heading=-1.731 start_yaw=-1.727 check_step=0.925 path_step=0.100 ratio=0.50
+[INFO] [1797440575.036039362] [planner_server]: [FastPath] forward straight-line clear, poses=20 dist=1.985 m check_step=0.925 path_step=0.100
+[INFO] [1797440575.036042795] [planner_server]: [FastPath] StraightOk forward poses=20 snapped_goal=(4.139, -44.347)
+[INFO] [1797440575.036046041] [planner_server]: FastPathPlanner returned a straight-line path with 20 poses.
+[INFO] [1797440575.036049021] [planner_server]: Totally poses: 67, planned poses: 17, successfully generate path to goal (4.14, -44.35)!
+[INFO] [1797440575.036053726] [planner_server]: [FastPath] compute start=(4.139, -44.347, yaw=-1.731) goal=(3.822, -46.306, yaw=-1.731) allow_straight=true allow_reverse=false
+[INFO] [1797440575.036058422] [planner_server]: [FastPath] try forward straight-line dist=1.985 m line_yaw=-1.731 heading=-1.731 start_yaw=-1.731 check_step=0.925 path_step=0.100 ratio=0.50
+[INFO] [1797440575.036064125] [planner_server]: [FastPath] forward straight-line clear, poses=20 dist=1.985 m check_step=0.925 path_step=0.100
+[INFO] [1797440575.036067586] [planner_server]: [FastPath] StraightOk forward poses=20 snapped_goal=(3.822, -46.306)
+[INFO] [1797440575.036070802] [planner_server]: FastPathPlanner returned a straight-line path with 20 poses.
+[INFO] [1797440575.036073822] [planner_server]: Totally poses: 67, planned poses: 18, successfully generate path to goal (3.82, -46.31)!
+[INFO] [1797440575.036077589] [planner_server]: [FastPath] compute start=(3.822, -46.306, yaw=-1.731) goal=(3.506, -48.266, yaw=-1.731) allow_straight=true allow_reverse=false
+[INFO] [1797440575.036082433] [planner_server]: [FastPath] try forward straight-line dist=1.985 m line_yaw=-1.731 heading=-1.731 start_yaw=-1.731 check_step=0.925 path_step=0.100 ratio=0.50
+[INFO] [1797440575.036088212] [planner_server]: [FastPath] forward straight-line clear, poses=20 dist=1.985 m check_step=0.925 path_step=0.100
+[INFO] [1797440575.036091756] [planner_server]: [FastPath] StraightOk forward poses=20 snapped_goal=(3.506, -48.266)
+[INFO] [1797440575.036094962] [planner_server]: FastPathPlanner returned a straight-line path with 20 poses.
+[INFO] [1797440575.036097914] [planner_server]: Totally poses: 67, planned poses: 19, successfully generate path to goal (3.51, -48.27)!
+[INFO] [1797440575.036105518] [planner_server]: [FastPath] compute start=(3.506, -48.266, yaw=-1.731) goal=(3.190, -50.225, yaw=-1.731) allow_straight=true allow_reverse=false
+[INFO] [1797440575.036110325] [planner_server]: [FastPath] try forward straight-line dist=1.985 m line_yaw=-1.731 heading=-1.731 start_yaw=-1.731 check_step=0.925 path_step=0.100 ratio=0.50
+[INFO] [1797440575.036115979] [planner_server]: [FastPath] forward straight-line clear, poses=20 dist=1.985 m check_step=0.925 path_step=0.100
+[INFO] [1797440575.036119673] [planner_server]: [FastPath] StraightOk forward poses=20 snapped_goal=(3.190, -50.225)
+[INFO] [1797440575.036123477] [planner_server]: FastPathPlanner returned a straight-line path with 20 poses.
+[INFO] [1797440575.036127179] [planner_server]: Totally poses: 67, planned poses: 20, successfully generate path to goal (3.19, -50.22)!
+[INFO] [1797440575.036130995] [planner_server]: [FastPath] compute start=(3.190, -50.225, yaw=-1.731) goal=(2.873, -52.184, yaw=-1.731) allow_straight=true allow_reverse=false
+[INFO] [1797440575.036188728] [planner_server]: [FastPath] try forward straight-line dist=1.985 m line_yaw=-1.731 heading=-1.731 start_yaw=-1.731 check_step=0.925 path_step=0.100 ratio=0.50
+[INFO] [1797440575.036212006] [planner_server]: [FastPath] forward straight-line clear, poses=20 dist=1.985 m check_step=0.925 path_step=0.100
+[INFO] [1797440575.036219692] [planner_server]: [FastPath] StraightOk forward poses=20 snapped_goal=(2.873, -52.184)
+[INFO] [1797440575.036224669] [planner_server]: FastPathPlanner returned a straight-line path with 20 poses.
+[INFO] [1797440575.036228874] [planner_server]: Totally poses: 67, planned poses: 21, successfully generate path to goal (2.87, -52.18)!
+[INFO] [1797440575.036239593] [planner_server]: [FastPath] compute start=(2.873, -52.184, yaw=-1.731) goal=(2.557, -54.144, yaw=-1.731) allow_straight=true allow_reverse=false
+[INFO] [1797440575.036245425] [planner_server]: [FastPath] try forward straight-line dist=1.985 m line_yaw=-1.731 heading=-1.731 start_yaw=-1.731 check_step=0.925 path_step=0.100 ratio=0.50
+[INFO] [1797440575.036251703] [planner_server]: [FastPath] forward straight-line clear, poses=20 dist=1.985 m check_step=0.925 path_step=0.100
+[INFO] [1797440575.036255280] [planner_server]: [FastPath] StraightOk forward poses=20 snapped_goal=(2.557, -54.144)
+[INFO] [1797440575.036258569] [planner_server]: FastPathPlanner returned a straight-line path with 20 poses.
+[INFO] [1797440575.036261745] [planner_server]: Totally poses: 67, planned poses: 22, successfully generate path to goal (2.56, -54.14)!
+[INFO] [1797440575.036265760] [planner_server]: [FastPath] compute start=(2.557, -54.144, yaw=-1.731) goal=(2.241, -56.103, yaw=-1.731) allow_straight=true allow_reverse=false
+[INFO] [1797440575.036270992] [planner_server]: [FastPath] try forward straight-line dist=1.985 m line_yaw=-1.731 heading=-1.731 start_yaw=-1.731 check_step=0.925 path_step=0.100 ratio=0.50
+[INFO] [1797440575.036277023] [planner_server]: [FastPath] forward straight-line clear, poses=20 dist=1.985 m check_step=0.925 path_step=0.100
+[INFO] [1797440575.036280587] [planner_server]: [FastPath] StraightOk forward poses=20 snapped_goal=(2.241, -56.103)
+[INFO] [1797440575.036283848] [planner_server]: FastPathPlanner returned a straight-line path with 20 poses.
+[INFO] [1797440575.036286986] [planner_server]: Totally poses: 67, planned poses: 23, successfully generate path to goal (2.24, -56.10)!
+[INFO] [1797440575.036290605] [planner_server]: [FastPath] compute start=(2.241, -56.103, yaw=-1.731) goal=(1.924, -58.063, yaw=-1.731) allow_straight=true allow_reverse=false
+[INFO] [1797440575.036295315] [planner_server]: [FastPath] try forward straight-line dist=1.985 m line_yaw=-1.731 heading=-1.731 start_yaw=-1.731 check_step=0.925 path_step=0.100 ratio=0.50
+[INFO] [1797440575.036301049] [planner_server]: [FastPath] forward straight-line clear, poses=20 dist=1.985 m check_step=0.925 path_step=0.100
+[INFO] [1797440575.036304740] [planner_server]: [FastPath] StraightOk forward poses=20 snapped_goal=(1.924, -58.063)
+[INFO] [1797440575.036314611] [planner_server]: FastPathPlanner returned a straight-line path with 20 poses.
+[INFO] [1797440575.036317742] [planner_server]: Totally poses: 67, planned poses: 24, successfully generate path to goal (1.92, -58.06)!
+[INFO] [1797440575.036322592] [planner_server]: [FastPath] compute start=(1.924, -58.063, yaw=-1.731) goal=(1.608, -60.022, yaw=-1.731) allow_straight=true allow_reverse=false
+[INFO] [1797440575.036327608] [planner_server]: [FastPath] try forward straight-line dist=1.985 m line_yaw=-1.731 heading=-1.731 start_yaw=-1.731 check_step=0.925 path_step=0.100 ratio=0.50
+[INFO] [1797440575.036334316] [planner_server]: [FastPath] forward straight-line clear, poses=20 dist=1.985 m check_step=0.925 path_step=0.100
+[INFO] [1797440575.036337769] [planner_server]: [FastPath] StraightOk forward poses=20 snapped_goal=(1.608, -60.022)
+[INFO] [1797440575.036341049] [planner_server]: FastPathPlanner returned a straight-line path with 20 poses.
+[INFO] [1797440575.036344104] [planner_server]: Totally poses: 67, planned poses: 25, successfully generate path to goal (1.61, -60.02)!
+[INFO] [1797440575.036347799] [planner_server]: [FastPath] compute start=(1.608, -60.022, yaw=-1.731) goal=(1.292, -61.982, yaw=-1.731) allow_straight=true allow_reverse=false
+[INFO] [1797440575.036352967] [planner_server]: [FastPath] try forward straight-line dist=1.985 m line_yaw=-1.731 heading=-1.731 start_yaw=-1.731 check_step=0.925 path_step=0.100 ratio=0.50
+[INFO] [1797440575.036358588] [planner_server]: [FastPath] forward straight-line clear, poses=20 dist=1.985 m check_step=0.925 path_step=0.100
+[INFO] [1797440575.036361941] [planner_server]: [FastPath] StraightOk forward poses=20 snapped_goal=(1.292, -61.982)
+[INFO] [1797440575.036365166] [planner_server]: FastPathPlanner returned a straight-line path with 20 poses.
+[INFO] [1797440575.036367984] [planner_server]: Totally poses: 67, planned poses: 26, successfully generate path to goal (1.29, -61.98)!
+[INFO] [1797440575.036372754] [planner_server]: [FastPath] compute start=(1.292, -61.982, yaw=-1.731) goal=(0.975, -63.941, yaw=-1.731) allow_straight=true allow_reverse=false
+[INFO] [1797440575.036377723] [planner_server]: [FastPath] try forward straight-line dist=1.985 m line_yaw=-1.731 heading=-1.731 start_yaw=-1.731 check_step=0.925 path_step=0.100 ratio=0.50
+[INFO] [1797440575.036383271] [planner_server]: [FastPath] forward straight-line clear, poses=20 dist=1.985 m check_step=0.925 path_step=0.100
+[INFO] [1797440575.036386681] [planner_server]: [FastPath] StraightOk forward poses=20 snapped_goal=(0.975, -63.941)
+[INFO] [1797440575.036389952] [planner_server]: FastPathPlanner returned a straight-line path with 20 poses.
+[INFO] [1797440575.036392934] [planner_server]: Totally poses: 67, planned poses: 27, successfully generate path to goal (0.98, -63.94)!
+[INFO] [1797440575.036396717] [planner_server]: [FastPath] compute start=(0.975, -63.941, yaw=-1.731) goal=(0.659, -65.900, yaw=-1.731) allow_straight=true allow_reverse=false
+[INFO] [1797440575.036401702] [planner_server]: [FastPath] try forward straight-line dist=1.985 m line_yaw=-1.731 heading=-1.731 start_yaw=-1.731 check_step=0.925 path_step=0.100 ratio=0.50
+[INFO] [1797440575.036407377] [planner_server]: [FastPath] forward straight-line clear, poses=20 dist=1.985 m check_step=0.925 path_step=0.100
+[INFO] [1797440575.036410810] [planner_server]: [FastPath] StraightOk forward poses=20 snapped_goal=(0.659, -65.900)
+[INFO] [1797440575.036413955] [planner_server]: FastPathPlanner returned a straight-line path with 20 poses.
+[INFO] [1797440575.036416907] [planner_server]: Totally poses: 67, planned poses: 28, successfully generate path to goal (0.66, -65.90)!
+[INFO] [1797440575.036421754] [planner_server]: [FastPath] compute start=(0.659, -65.900, yaw=-1.731) goal=(0.343, -67.860, yaw=-1.731) allow_straight=true allow_reverse=false
+[INFO] [1797440575.036426567] [planner_server]: [FastPath] try forward straight-line dist=1.985 m line_yaw=-1.731 heading=-1.731 start_yaw=-1.731 check_step=0.925 path_step=0.100 ratio=0.50
+[INFO] [1797440575.036434465] [planner_server]: [FastPath] forward straight-line clear, poses=20 dist=1.985 m check_step=0.925 path_step=0.100
+[INFO] [1797440575.036437975] [planner_server]: [FastPath] StraightOk forward poses=20 snapped_goal=(0.343, -67.860)
+[INFO] [1797440575.036441169] [planner_server]: FastPathPlanner returned a straight-line path with 20 poses.
+[INFO] [1797440575.036447793] [planner_server]: Totally poses: 67, planned poses: 29, successfully generate path to goal (0.34, -67.86)!
+[INFO] [1797440575.036452286] [planner_server]: [FastPath] compute start=(0.343, -67.860, yaw=-1.731) goal=(0.026, -69.819, yaw=-1.731) allow_straight=true allow_reverse=false
+[INFO] [1797440575.036457067] [planner_server]: [FastPath] try forward straight-line dist=1.985 m line_yaw=-1.731 heading=-1.731 start_yaw=-1.731 check_step=0.925 path_step=0.100 ratio=0.50
+[INFO] [1797440575.036462752] [planner_server]: [FastPath] forward straight-line clear, poses=20 dist=1.985 m check_step=0.925 path_step=0.100
+[INFO] [1797440575.036466130] [planner_server]: [FastPath] StraightOk forward poses=20 snapped_goal=(0.026, -69.819)
+[INFO] [1797440575.036469380] [planner_server]: FastPathPlanner returned a straight-line path with 20 poses.
+[INFO] [1797440575.036472255] [planner_server]: Totally poses: 67, planned poses: 30, successfully generate path to goal (0.03, -69.82)!
+[INFO] [1797440575.036476089] [planner_server]: [FastPath] compute start=(0.026, -69.819, yaw=-1.731) goal=(-0.290, -71.779, yaw=-1.731) allow_straight=true allow_reverse=false
+[INFO] [1797440575.036481083] [planner_server]: [FastPath] try forward straight-line dist=1.985 m line_yaw=-1.731 heading=-1.731 start_yaw=-1.731 check_step=0.925 path_step=0.100 ratio=0.50
+[INFO] [1797440575.036486579] [planner_server]: [FastPath] forward straight-line clear, poses=20 dist=1.985 m check_step=0.925 path_step=0.100
+[INFO] [1797440575.036490033] [planner_server]: [FastPath] StraightOk forward poses=20 snapped_goal=(-0.290, -71.779)
+[INFO] [1797440575.036493409] [planner_server]: FastPathPlanner returned a straight-line path with 20 poses.
+[INFO] [1797440575.036497981] [planner_server]: Totally poses: 67, planned poses: 31, successfully generate path to goal (-0.29, -71.78)!
+[INFO] [1797440575.036501724] [planner_server]: [FastPath] compute start=(-0.290, -71.779, yaw=-1.731) goal=(-0.607, -73.738, yaw=-1.731) allow_straight=true allow_reverse=false
+[INFO] [1797440575.036506781] [planner_server]: [FastPath] try forward straight-line dist=1.985 m line_yaw=-1.731 heading=-1.731 start_yaw=-1.731 check_step=0.925 path_step=0.100 ratio=0.50
+[INFO] [1797440575.036512276] [planner_server]: [FastPath] forward straight-line clear, poses=20 dist=1.985 m check_step=0.925 path_step=0.100
+[INFO] [1797440575.036515706] [planner_server]: [FastPath] StraightOk forward poses=20 snapped_goal=(-0.607, -73.738)
+[INFO] [1797440575.036518926] [planner_server]: FastPathPlanner returned a straight-line path with 20 poses.
+[INFO] [1797440575.036523064] [planner_server]: Totally poses: 67, planned poses: 32, successfully generate path to goal (-0.61, -73.74)!
+[INFO] [1797440575.036550429] [planner_server]: [FastPath] compute start=(-0.607, -73.738, yaw=-1.731) goal=(-0.923, -75.697, yaw=-1.731) allow_straight=true allow_reverse=false
+[INFO] [1797440575.036555448] [planner_server]: [FastPath] try forward straight-line dist=1.985 m line_yaw=-1.731 heading=-1.731 start_yaw=-1.731 check_step=0.925 path_step=0.100 ratio=0.50
+[INFO] [1797440575.036561042] [planner_server]: [FastPath] forward straight-line clear, poses=20 dist=1.985 m check_step=0.925 path_step=0.100
+[INFO] [1797440575.036564487] [planner_server]: [FastPath] StraightOk forward poses=20 snapped_goal=(-0.923, -75.697)
+[INFO] [1797440575.036567751] [planner_server]: FastPathPlanner returned a straight-line path with 20 poses.
+[INFO] [1797440575.036570684] [planner_server]: Totally poses: 67, planned poses: 33, successfully generate path to goal (-0.92, -75.70)!
+[INFO] [1797440575.036574521] [planner_server]: [FastPath] compute start=(-0.923, -75.697, yaw=-1.731) goal=(-1.239, -77.657, yaw=-1.734) allow_straight=true allow_reverse=false
+[INFO] [1797440575.036581276] [planner_server]: [FastPath] try forward straight-line dist=1.985 m line_yaw=-1.731 heading=-1.731 start_yaw=-1.731 check_step=0.925 path_step=0.100 ratio=0.50
+[INFO] [1797440575.036586927] [planner_server]: [FastPath] forward straight-line clear, poses=20 dist=1.985 m check_step=0.925 path_step=0.100
+[INFO] [1797440575.036591042] [planner_server]: [FastPath] StraightOk forward poses=20 snapped_goal=(-1.239, -77.657)
+[INFO] [1797440575.036594441] [planner_server]: FastPathPlanner returned a straight-line path with 20 poses.
+[INFO] [1797440575.036597372] [planner_server]: Totally poses: 67, planned poses: 34, successfully generate path to goal (-1.24, -77.66)!
+[INFO] [1797440575.036602205] [planner_server]: [FastPath] compute start=(-1.239, -77.657, yaw=-1.731) goal=(-1.568, -79.614, yaw=-1.956) allow_straight=true allow_reverse=false
+[INFO] [1797440575.036607341] [planner_server]: [FastPath] try forward straight-line dist=1.985 m line_yaw=-1.737 heading=-1.737 start_yaw=-1.731 check_step=0.925 path_step=0.100 ratio=0.50
+[INFO] [1797440575.036612917] [planner_server]: [FastPath] forward straight-line clear, poses=20 dist=1.985 m check_step=0.925 path_step=0.100
+[INFO] [1797440575.036616311] [planner_server]: [FastPath] StraightOk forward poses=20 snapped_goal=(-1.568, -79.614)
+[INFO] [1797440575.036619516] [planner_server]: FastPathPlanner returned a straight-line path with 20 poses.
+[INFO] [1797440575.036622407] [planner_server]: Totally poses: 67, planned poses: 35, successfully generate path to goal (-1.57, -79.61)!
+[INFO] [1797440575.036626319] [planner_server]: [FastPath] compute start=(-1.568, -79.614, yaw=-1.737) goal=(-2.669, -81.186, yaw=-2.632) allow_straight=true allow_reverse=false
+[INFO] [1797440575.036631298] [planner_server]: [FastPath] try forward straight-line dist=1.919 m line_yaw=-2.182 heading=-2.182 start_yaw=-1.737 check_step=0.925 path_step=0.100 ratio=0.50
+[INFO] [1797440575.036638528] [planner_server]: [FastPath] forward straight-line clear, poses=20 dist=1.919 m check_step=0.925 path_step=0.100
+[INFO] [1797440575.036641883] [planner_server]: [FastPath] StraightOk forward poses=20 snapped_goal=(-2.669, -81.186)
+[INFO] [1797440575.036645085] [planner_server]: FastPathPlanner returned a straight-line path with 20 poses.
+[INFO] [1797440575.036647973] [planner_server]: Totally poses: 67, planned poses: 36, successfully generate path to goal (-2.67, -81.19)!
+[INFO] [1797440575.036652569] [planner_server]: [FastPath] compute start=(-2.669, -81.186, yaw=-2.182) goal=(-4.614, -81.316, yaw=3.095) allow_straight=true allow_reverse=false
+[INFO] [1797440575.036657501] [planner_server]: [FastPath] try forward straight-line dist=1.950 m line_yaw=-3.075 heading=-3.075 start_yaw=-2.182 check_step=0.925 path_step=0.100 ratio=0.50
+[INFO] [1797440575.036666160] [planner_server]: [FastPath] forward straight-line clear, poses=20 dist=1.950 m check_step=0.925 path_step=0.100
+[INFO] [1797440575.036669568] [planner_server]: [FastPath] StraightOk forward poses=20 snapped_goal=(-4.614, -81.316)
+[INFO] [1797440575.036672792] [planner_server]: FastPathPlanner returned a straight-line path with 20 poses.
+[INFO] [1797440575.036675641] [planner_server]: Totally poses: 67, planned poses: 37, successfully generate path to goal (-4.61, -81.32)!
+[INFO] [1797440575.036679311] [planner_server]: [FastPath] compute start=(-4.614, -81.316, yaw=-3.075) goal=(-6.574, -81.003, yaw=2.983) allow_straight=true allow_reverse=false
+[INFO] [1797440575.036683881] [planner_server]: [FastPath] try forward straight-line dist=1.985 m line_yaw=2.983 heading=2.983 start_yaw=-3.075 check_step=0.925 path_step=0.100 ratio=0.50
+[INFO] [1797440575.036689762] [planner_server]: [FastPath] forward straight-line clear, poses=20 dist=1.985 m check_step=0.925 path_step=0.100
+[INFO] [1797440575.036693192] [planner_server]: [FastPath] StraightOk forward poses=20 snapped_goal=(-6.574, -81.003)
+[INFO] [1797440575.036711602] [planner_server]: FastPathPlanner returned a straight-line path with 20 poses.
+[INFO] [1797440575.036718169] [planner_server]: Totally poses: 67, planned poses: 38, successfully generate path to goal (-6.57, -81.00)!
+[INFO] [1797440575.036724933] [planner_server]: [FastPath] compute start=(-6.574, -81.003, yaw=2.983) goal=(-8.534, -80.689, yaw=2.983) allow_straight=true allow_reverse=false
+[INFO] [1797440575.036731168] [planner_server]: [FastPath] try forward straight-line dist=1.985 m line_yaw=2.983 heading=2.983 start_yaw=2.983 check_step=0.925 path_step=0.100 ratio=0.50
+[INFO] [1797440575.036737650] [planner_server]: [FastPath] forward straight-line clear, poses=20 dist=1.985 m check_step=0.925 path_step=0.100
+[INFO] [1797440575.036742491] [planner_server]: [FastPath] StraightOk forward poses=20 snapped_goal=(-8.534, -80.689)
+[INFO] [1797440575.036747524] [planner_server]: FastPathPlanner returned a straight-line path with 20 poses.
+[INFO] [1797440575.036752479] [planner_server]: Totally poses: 67, planned poses: 39, successfully generate path to goal (-8.53, -80.69)!
+[INFO] [1797440575.036758505] [planner_server]: [FastPath] compute start=(-8.534, -80.689, yaw=2.983) goal=(-10.494, -80.376, yaw=2.983) allow_straight=true allow_reverse=false
+[INFO] [1797440575.036764922] [planner_server]: [FastPath] try forward straight-line dist=1.985 m line_yaw=2.983 heading=2.983 start_yaw=2.983 check_step=0.925 path_step=0.100 ratio=0.50
+[INFO] [1797440575.036773245] [planner_server]: [FastPath] forward straight-line clear, poses=20 dist=1.985 m check_step=0.925 path_step=0.100
+[INFO] [1797440575.036778286] [planner_server]: [FastPath] StraightOk forward poses=20 snapped_goal=(-10.494, -80.376)
+[INFO] [1797440575.036782729] [planner_server]: FastPathPlanner returned a straight-line path with 20 poses.
+[INFO] [1797440575.036786950] [planner_server]: Totally poses: 67, planned poses: 40, successfully generate path to goal (-10.49, -80.38)!
+[INFO] [1797440575.036793970] [planner_server]: [FastPath] compute start=(-10.494, -80.376, yaw=2.983) goal=(-12.454, -80.062, yaw=2.983) allow_straight=true allow_reverse=false
+[INFO] [1797440575.036800910] [planner_server]: [FastPath] try forward straight-line dist=1.985 m line_yaw=2.983 heading=2.983 start_yaw=2.983 check_step=0.925 path_step=0.100 ratio=0.50
+[INFO] [1797440575.036808680] [planner_server]: [FastPath] forward straight-line clear, poses=20 dist=1.985 m check_step=0.925 path_step=0.100
+[INFO] [1797440575.036817038] [planner_server]: [FastPath] StraightOk forward poses=20 snapped_goal=(-12.454, -80.062)
+[INFO] [1797440575.036822005] [planner_server]: FastPathPlanner returned a straight-line path with 20 poses.
+[INFO] [1797440575.036825931] [planner_server]: Totally poses: 67, planned poses: 41, successfully generate path to goal (-12.45, -80.06)!
+[INFO] [1797440575.036831687] [planner_server]: [FastPath] compute start=(-12.454, -80.062, yaw=2.983) goal=(-14.414, -79.749, yaw=2.983) allow_straight=true allow_reverse=false
+[INFO] [1797440575.036838434] [planner_server]: [FastPath] try forward straight-line dist=1.985 m line_yaw=2.983 heading=2.983 start_yaw=2.983 check_step=0.925 path_step=0.100 ratio=0.50
+[INFO] [1797440575.036846278] [planner_server]: [FastPath] forward straight-line clear, poses=20 dist=1.985 m check_step=0.925 path_step=0.100
+[INFO] [1797440575.036851001] [planner_server]: [FastPath] StraightOk forward poses=20 snapped_goal=(-14.414, -79.749)
+[INFO] [1797440575.036855810] [planner_server]: FastPathPlanner returned a straight-line path with 20 poses.
+[INFO] [1797440575.036860316] [planner_server]: Totally poses: 67, planned poses: 42, successfully generate path to goal (-14.41, -79.75)!
+[INFO] [1797440575.036867392] [planner_server]: [FastPath] compute start=(-14.414, -79.749, yaw=2.983) goal=(-16.374, -79.435, yaw=2.983) allow_straight=true allow_reverse=false
+[INFO] [1797440575.036874052] [planner_server]: [FastPath] try forward straight-line dist=1.985 m line_yaw=2.983 heading=2.983 start_yaw=2.983 check_step=0.925 path_step=0.100 ratio=0.50
+[INFO] [1797440575.036886464] [planner_server]: [FastPath] forward straight-line clear, poses=20 dist=1.985 m check_step=0.925 path_step=0.100
+[INFO] [1797440575.036891071] [planner_server]: [FastPath] StraightOk forward poses=20 snapped_goal=(-16.374, -79.435)
+[INFO] [1797440575.036896418] [planner_server]: FastPathPlanner returned a straight-line path with 20 poses.
+[INFO] [1797440575.036900937] [planner_server]: Totally poses: 67, planned poses: 43, successfully generate path to goal (-16.37, -79.44)!
+[INFO] [1797440575.036907281] [planner_server]: [FastPath] compute start=(-16.374, -79.435, yaw=2.983) goal=(-18.333, -79.122, yaw=2.983) allow_straight=true allow_reverse=false
+[INFO] [1797440575.036914555] [planner_server]: [FastPath] try forward straight-line dist=1.985 m line_yaw=2.983 heading=2.983 start_yaw=2.983 check_step=0.925 path_step=0.100 ratio=0.50
+[INFO] [1797440575.036922870] [planner_server]: [FastPath] forward straight-line clear, poses=20 dist=1.985 m check_step=0.925 path_step=0.100
+[INFO] [1797440575.036927806] [planner_server]: [FastPath] StraightOk forward poses=20 snapped_goal=(-18.333, -79.122)
+[INFO] [1797440575.036932623] [planner_server]: FastPathPlanner returned a straight-line path with 20 poses.
+[INFO] [1797440575.036936885] [planner_server]: Totally poses: 67, planned poses: 44, successfully generate path to goal (-18.33, -79.12)!
+[INFO] [1797440575.036944527] [planner_server]: [FastPath] compute start=(-18.333, -79.122, yaw=2.983) goal=(-20.293, -78.809, yaw=2.983) allow_straight=true allow_reverse=false
+[INFO] [1797440575.036952000] [planner_server]: [FastPath] try forward straight-line dist=1.985 m line_yaw=2.983 heading=2.983 start_yaw=2.983 check_step=0.925 path_step=0.100 ratio=0.50
+[INFO] [1797440575.036959926] [planner_server]: [FastPath] forward straight-line clear, poses=20 dist=1.985 m check_step=0.925 path_step=0.100
+[INFO] [1797440575.036965165] [planner_server]: [FastPath] StraightOk forward poses=20 snapped_goal=(-20.293, -78.809)
+[INFO] [1797440575.036970225] [planner_server]: FastPathPlanner returned a straight-line path with 20 poses.
+[INFO] [1797440575.036974430] [planner_server]: Totally poses: 67, planned poses: 45, successfully generate path to goal (-20.29, -78.81)!
+[INFO] [1797440575.036980418] [planner_server]: [FastPath] compute start=(-20.293, -78.809, yaw=2.983) goal=(-22.253, -78.495, yaw=2.921) allow_straight=true allow_reverse=false
+[INFO] [1797440575.036987838] [planner_server]: [FastPath] try forward straight-line dist=1.985 m line_yaw=2.983 heading=2.983 start_yaw=2.983 check_step=0.925 path_step=0.100 ratio=0.50
+[INFO] [1797440575.036996677] [planner_server]: [FastPath] forward straight-line clear, poses=20 dist=1.985 m check_step=0.925 path_step=0.100
+[INFO] [1797440575.037001875] [planner_server]: [FastPath] StraightOk forward poses=20 snapped_goal=(-22.253, -78.495)
+[INFO] [1797440575.037007536] [planner_server]: FastPathPlanner returned a straight-line path with 20 poses.
+[INFO] [1797440575.037012162] [planner_server]: Totally poses: 67, planned poses: 46, successfully generate path to goal (-22.25, -78.50)!
+[INFO] [1797440575.037020491] [planner_server]: [FastPath] compute start=(-22.253, -78.495, yaw=2.983) goal=(-24.143, -77.947, yaw=2.459) allow_straight=true allow_reverse=false
+[INFO] [1797440575.037027820] [planner_server]: [FastPath] try forward straight-line dist=1.968 m line_yaw=2.859 heading=2.859 start_yaw=2.983 check_step=0.925 path_step=0.100 ratio=0.50
+[INFO] [1797440575.037037198] [planner_server]: [FastPath] forward straight-line clear, poses=20 dist=1.968 m check_step=0.925 path_step=0.100
+[INFO] [1797440575.037042390] [planner_server]: [FastPath] StraightOk forward poses=20 snapped_goal=(-24.143, -77.947)
+[INFO] [1797440575.037048356] [planner_server]: FastPathPlanner returned a straight-line path with 20 poses.
+[INFO] [1797440575.037052952] [planner_server]: Totally poses: 67, planned poses: 47, successfully generate path to goal (-24.14, -77.95)!
+[INFO] [1797440575.037059242] [planner_server]: [FastPath] compute start=(-24.143, -77.947, yaw=2.859) goal=(-25.010, -76.254, yaw=1.738) allow_straight=true allow_reverse=false
+[INFO] [1797440575.037073655] [planner_server]: [FastPath] try forward straight-line dist=1.902 m line_yaw=2.044 heading=2.044 start_yaw=2.859 check_step=0.925 path_step=0.100 ratio=0.50
+[INFO] [1797440575.037087025] [planner_server]: [FastPath] forward straight-line clear, poses=20 dist=1.902 m check_step=0.925 path_step=0.100
+[INFO] [1797440575.037093010] [planner_server]: [FastPath] StraightOk forward poses=20 snapped_goal=(-25.010, -76.254)
+[INFO] [1797440575.037098671] [planner_server]: FastPathPlanner returned a straight-line path with 20 poses.
+[INFO] [1797440575.037103602] [planner_server]: Totally poses: 67, planned poses: 48, successfully generate path to goal (-25.01, -76.25)!
+[INFO] [1797440575.037112663] [planner_server]: [FastPath] compute start=(-25.010, -76.254, yaw=2.044) goal=(-24.759, -74.287, yaw=1.429) allow_straight=true allow_reverse=false
+[INFO] [1797440575.037120415] [planner_server]: [FastPath] try forward straight-line dist=1.982 m line_yaw=1.444 heading=1.444 start_yaw=2.044 check_step=0.925 path_step=0.100 ratio=0.50
+[INFO] [1797440575.037131095] [planner_server]: [FastPath] forward straight-line clear, poses=20 dist=1.982 m check_step=0.925 path_step=0.100
+[INFO] [1797440575.037136754] [planner_server]: [FastPath] StraightOk forward poses=20 snapped_goal=(-24.759, -74.287)
+[INFO] [1797440575.037142836] [planner_server]: FastPathPlanner returned a straight-line path with 20 poses.
+[INFO] [1797440575.037147883] [planner_server]: Totally poses: 67, planned poses: 49, successfully generate path to goal (-24.76, -74.29)!
+[INFO] [1797440575.037154314] [planner_server]: [FastPath] compute start=(-24.759, -74.287, yaw=1.444) goal=(-24.448, -72.327, yaw=1.413) allow_straight=true allow_reverse=false
+[INFO] [1797440575.037160519] [planner_server]: [FastPath] try forward straight-line dist=1.985 m line_yaw=1.413 heading=1.413 start_yaw=1.444 check_step=0.925 path_step=0.100 ratio=0.50
+[INFO] [1797440575.037166291] [planner_server]: [FastPath] forward straight-line clear, poses=20 dist=1.985 m check_step=0.925 path_step=0.100
+[INFO] [1797440575.037169867] [planner_server]: [FastPath] StraightOk forward poses=20 snapped_goal=(-24.448, -72.327)
+[INFO] [1797440575.037173555] [planner_server]: FastPathPlanner returned a straight-line path with 20 poses.
+[INFO] [1797440575.037176739] [planner_server]: Totally poses: 67, planned poses: 50, successfully generate path to goal (-24.45, -72.33)!
+[INFO] [1797440575.037181286] [planner_server]: [FastPath] compute start=(-24.448, -72.327, yaw=1.413) goal=(-24.136, -70.367, yaw=1.413) allow_straight=true allow_reverse=false
+[INFO] [1797440575.037186783] [planner_server]: [FastPath] try forward straight-line dist=1.985 m line_yaw=1.413 heading=1.413 start_yaw=1.413 check_step=0.925 path_step=0.100 ratio=0.50
+[INFO] [1797440575.037193261] [planner_server]: [FastPath] forward straight-line clear, poses=20 dist=1.985 m check_step=0.925 path_step=0.100
+[INFO] [1797440575.037196763] [planner_server]: [FastPath] StraightOk forward poses=20 snapped_goal=(-24.136, -70.367)
+[INFO] [1797440575.037200464] [planner_server]: FastPathPlanner returned a straight-line path with 20 poses.
+[INFO] [1797440575.037203512] [planner_server]: Totally poses: 67, planned poses: 51, successfully generate path to goal (-24.14, -70.37)!
+[INFO] [1797440575.037208941] [planner_server]: [FastPath] compute start=(-24.136, -70.367, yaw=1.413) goal=(-23.824, -68.407, yaw=1.413) allow_straight=true allow_reverse=false
+[INFO] [1797440575.037214004] [planner_server]: [FastPath] try forward straight-line dist=1.985 m line_yaw=1.413 heading=1.413 start_yaw=1.413 check_step=0.925 path_step=0.100 ratio=0.50
+[INFO] [1797440575.037219714] [planner_server]: [FastPath] forward straight-line clear, poses=20 dist=1.985 m check_step=0.925 path_step=0.100
+[INFO] [1797440575.037223104] [planner_server]: [FastPath] StraightOk forward poses=20 snapped_goal=(-23.824, -68.407)
+[INFO] [1797440575.037226557] [planner_server]: FastPathPlanner returned a straight-line path with 20 poses.
+[INFO] [1797440575.037247269] [planner_server]: Totally poses: 67, planned poses: 52, successfully generate path to goal (-23.82, -68.41)!
+[INFO] [1797440575.037256265] [planner_server]: [FastPath] compute start=(-23.824, -68.407, yaw=1.413) goal=(-23.512, -66.447, yaw=1.413) allow_straight=true allow_reverse=false
+[INFO] [1797440575.037263106] [planner_server]: [FastPath] try forward straight-line dist=1.985 m line_yaw=1.413 heading=1.413 start_yaw=1.413 check_step=0.925 path_step=0.100 ratio=0.50
+[INFO] [1797440575.037274506] [planner_server]: [FastPath] forward straight-line clear, poses=20 dist=1.985 m check_step=0.925 path_step=0.100
+[INFO] [1797440575.037279343] [planner_server]: [FastPath] StraightOk forward poses=20 snapped_goal=(-23.512, -66.447)
+[INFO] [1797440575.037283274] [planner_server]: FastPathPlanner returned a straight-line path with 20 poses.
+[INFO] [1797440575.037286562] [planner_server]: Totally poses: 67, planned poses: 53, successfully generate path to goal (-23.51, -66.45)!
+[INFO] [1797440575.037291997] [planner_server]: [FastPath] compute start=(-23.512, -66.447, yaw=1.413) goal=(-23.201, -64.487, yaw=1.413) allow_straight=true allow_reverse=false
+[INFO] [1797440575.037297707] [planner_server]: [FastPath] try forward straight-line dist=1.985 m line_yaw=1.413 heading=1.413 start_yaw=1.413 check_step=0.925 path_step=0.100 ratio=0.50
+[INFO] [1797440575.037303460] [planner_server]: [FastPath] forward straight-line clear, poses=20 dist=1.985 m check_step=0.925 path_step=0.100
+[INFO] [1797440575.037307020] [planner_server]: [FastPath] StraightOk forward poses=20 snapped_goal=(-23.201, -64.487)
+[INFO] [1797440575.037310587] [planner_server]: FastPathPlanner returned a straight-line path with 20 poses.
+[INFO] [1797440575.037315290] [planner_server]: Totally poses: 67, planned poses: 54, successfully generate path to goal (-23.20, -64.49)!
+[INFO] [1797440575.037319396] [planner_server]: [FastPath] compute start=(-23.201, -64.487, yaw=1.413) goal=(-22.889, -62.526, yaw=1.413) allow_straight=true allow_reverse=false
+[INFO] [1797440575.037324804] [planner_server]: [FastPath] try forward straight-line dist=1.985 m line_yaw=1.413 heading=1.413 start_yaw=1.413 check_step=0.925 path_step=0.100 ratio=0.50
+[INFO] [1797440575.037330823] [planner_server]: [FastPath] forward straight-line clear, poses=20 dist=1.985 m check_step=0.925 path_step=0.100
+[INFO] [1797440575.037334657] [planner_server]: [FastPath] StraightOk forward poses=20 snapped_goal=(-22.889, -62.526)
+[INFO] [1797440575.037338150] [planner_server]: FastPathPlanner returned a straight-line path with 20 poses.
+[INFO] [1797440575.037341141] [planner_server]: Totally poses: 67, planned poses: 55, successfully generate path to goal (-22.89, -62.53)!
+[INFO] [1797440575.037347156] [planner_server]: [FastPath] compute start=(-22.889, -62.526, yaw=1.413) goal=(-22.577, -60.566, yaw=1.413) allow_straight=true allow_reverse=false
+[INFO] [1797440575.037352471] [planner_server]: [FastPath] try forward straight-line dist=1.985 m line_yaw=1.413 heading=1.413 start_yaw=1.413 check_step=0.925 path_step=0.100 ratio=0.50
+[INFO] [1797440575.037361907] [planner_server]: [FastPath] forward straight-line clear, poses=20 dist=1.985 m check_step=0.925 path_step=0.100
+[INFO] [1797440575.037366964] [planner_server]: [FastPath] StraightOk forward poses=20 snapped_goal=(-22.577, -60.566)
+[INFO] [1797440575.037372160] [planner_server]: FastPathPlanner returned a straight-line path with 20 poses.
+[INFO] [1797440575.037377274] [planner_server]: Totally poses: 67, planned poses: 56, successfully generate path to goal (-22.58, -60.57)!
+[INFO] [1797440575.037384090] [planner_server]: [FastPath] compute start=(-22.577, -60.566, yaw=1.413) goal=(-22.265, -58.606, yaw=1.413) allow_straight=true allow_reverse=false
+[INFO] [1797440575.037390232] [planner_server]: [FastPath] try forward straight-line dist=1.985 m line_yaw=1.413 heading=1.413 start_yaw=1.413 check_step=0.925 path_step=0.100 ratio=0.50
+[INFO] [1797440575.037396214] [planner_server]: [FastPath] forward straight-line clear, poses=20 dist=1.985 m check_step=0.925 path_step=0.100
+[INFO] [1797440575.037413311] [planner_server]: [FastPath] StraightOk forward poses=20 snapped_goal=(-22.265, -58.606)
+[INFO] [1797440575.037421962] [planner_server]: FastPathPlanner returned a straight-line path with 20 poses.
+[INFO] [1797440575.037429645] [planner_server]: Totally poses: 67, planned poses: 57, successfully generate path to goal (-22.27, -58.61)!
+[INFO] [1797440575.037437843] [planner_server]: [FastPath] compute start=(-22.265, -58.606, yaw=1.413) goal=(-21.954, -56.646, yaw=1.413) allow_straight=true allow_reverse=false
+[INFO] [1797440575.037444575] [planner_server]: [FastPath] try forward straight-line dist=1.985 m line_yaw=1.413 heading=1.413 start_yaw=1.413 check_step=0.925 path_step=0.100 ratio=0.50
+[INFO] [1797440575.037452353] [planner_server]: [FastPath] forward straight-line clear, poses=20 dist=1.985 m check_step=0.925 path_step=0.100
+[INFO] [1797440575.037456442] [planner_server]: [FastPath] StraightOk forward poses=20 snapped_goal=(-21.954, -56.646)
+[INFO] [1797440575.037460061] [planner_server]: FastPathPlanner returned a straight-line path with 20 poses.
+[INFO] [1797440575.037464576] [planner_server]: Totally poses: 67, planned poses: 58, successfully generate path to goal (-21.95, -56.65)!
+[INFO] [1797440575.037469045] [planner_server]: [FastPath] compute start=(-21.954, -56.646, yaw=1.413) goal=(-21.642, -54.686, yaw=1.413) allow_straight=true allow_reverse=false
+[INFO] [1797440575.037474599] [planner_server]: [FastPath] try forward straight-line dist=1.985 m line_yaw=1.413 heading=1.413 start_yaw=1.413 check_step=0.925 path_step=0.100 ratio=0.50
+[INFO] [1797440575.037480353] [planner_server]: [FastPath] forward straight-line clear, poses=20 dist=1.985 m check_step=0.925 path_step=0.100
+[INFO] [1797440575.037483987] [planner_server]: [FastPath] StraightOk forward poses=20 snapped_goal=(-21.642, -54.686)
+[INFO] [1797440575.037487323] [planner_server]: FastPathPlanner returned a straight-line path with 20 poses.
+[INFO] [1797440575.037490374] [planner_server]: Totally poses: 67, planned poses: 59, successfully generate path to goal (-21.64, -54.69)!
+[INFO] [1797440575.037495723] [planner_server]: [FastPath] compute start=(-21.642, -54.686, yaw=1.413) goal=(-21.330, -52.726, yaw=1.413) allow_straight=true allow_reverse=false
+[INFO] [1797440575.037501233] [planner_server]: [FastPath] try forward straight-line dist=1.985 m line_yaw=1.413 heading=1.413 start_yaw=1.413 check_step=0.925 path_step=0.100 ratio=0.50
+[INFO] [1797440575.037509064] [planner_server]: [FastPath] forward straight-line clear, poses=20 dist=1.985 m check_step=0.925 path_step=0.100
+[INFO] [1797440575.037513850] [planner_server]: [FastPath] StraightOk forward poses=20 snapped_goal=(-21.330, -52.726)
+[INFO] [1797440575.037517576] [planner_server]: FastPathPlanner returned a straight-line path with 20 poses.
+[INFO] [1797440575.037520640] [planner_server]: Totally poses: 67, planned poses: 60, successfully generate path to goal (-21.33, -52.73)!
+[INFO] [1797440575.037524843] [planner_server]: [FastPath] compute start=(-21.330, -52.726, yaw=1.413) goal=(-21.018, -50.765, yaw=1.413) allow_straight=true allow_reverse=false
+[INFO] [1797440575.037529966] [planner_server]: [FastPath] try forward straight-line dist=1.985 m line_yaw=1.413 heading=1.413 start_yaw=1.413 check_step=0.925 path_step=0.100 ratio=0.50
+[INFO] [1797440575.037536140] [planner_server]: [FastPath] forward straight-line clear, poses=20 dist=1.985 m check_step=0.925 path_step=0.100
+[INFO] [1797440575.037539881] [planner_server]: [FastPath] StraightOk forward poses=20 snapped_goal=(-21.018, -50.765)
+[INFO] [1797440575.037543568] [planner_server]: FastPathPlanner returned a straight-line path with 20 poses.
+[INFO] [1797440575.037548048] [planner_server]: Totally poses: 67, planned poses: 61, successfully generate path to goal (-21.02, -50.77)!
+[INFO] [1797440575.037553087] [planner_server]: [FastPath] compute start=(-21.018, -50.765, yaw=1.413) goal=(-20.707, -48.805, yaw=1.413) allow_straight=true allow_reverse=false
+[INFO] [1797440575.037562137] [planner_server]: [FastPath] try forward straight-line dist=1.985 m line_yaw=1.413 heading=1.413 start_yaw=1.413 check_step=0.925 path_step=0.100 ratio=0.50
+[INFO] [1797440575.037568213] [planner_server]: [FastPath] forward straight-line clear, poses=20 dist=1.985 m check_step=0.925 path_step=0.100
+[INFO] [1797440575.037571923] [planner_server]: [FastPath] StraightOk forward poses=20 snapped_goal=(-20.707, -48.805)
+[INFO] [1797440575.037575293] [planner_server]: FastPathPlanner returned a straight-line path with 20 poses.
+[INFO] [1797440575.037579805] [planner_server]: Totally poses: 67, planned poses: 62, successfully generate path to goal (-20.71, -48.81)!
+[INFO] [1797440575.037583688] [planner_server]: [FastPath] compute start=(-20.707, -48.805, yaw=1.413) goal=(-20.395, -46.845, yaw=1.413) allow_straight=true allow_reverse=false
+[INFO] [1797440575.037589124] [planner_server]: [FastPath] try forward straight-line dist=1.985 m line_yaw=1.413 heading=1.413 start_yaw=1.413 check_step=0.925 path_step=0.100 ratio=0.50
+[INFO] [1797440575.037595299] [planner_server]: [FastPath] forward straight-line clear, poses=20 dist=1.985 m check_step=0.925 path_step=0.100
+[INFO] [1797440575.037598968] [planner_server]: [FastPath] StraightOk forward poses=20 snapped_goal=(-20.395, -46.845)
+[INFO] [1797440575.037602421] [planner_server]: FastPathPlanner returned a straight-line path with 20 poses.
+[INFO] [1797440575.037605747] [planner_server]: Totally poses: 67, planned poses: 63, successfully generate path to goal (-20.39, -46.85)!
+[INFO] [1797440575.037609997] [planner_server]: [FastPath] compute start=(-20.395, -46.845, yaw=1.413) goal=(-20.083, -44.885, yaw=1.413) allow_straight=true allow_reverse=false
+[INFO] [1797440575.037615094] [planner_server]: [FastPath] try forward straight-line dist=1.985 m line_yaw=1.413 heading=1.413 start_yaw=1.413 check_step=0.925 path_step=0.100 ratio=0.50
+[INFO] [1797440575.037622561] [planner_server]: [FastPath] forward straight-line clear, poses=20 dist=1.985 m check_step=0.925 path_step=0.100
+[INFO] [1797440575.037626126] [planner_server]: [FastPath] StraightOk forward poses=20 snapped_goal=(-20.083, -44.885)
+[INFO] [1797440575.037629483] [planner_server]: FastPathPlanner returned a straight-line path with 20 poses.
+[INFO] [1797440575.037632367] [planner_server]: Totally poses: 67, planned poses: 64, successfully generate path to goal (-20.08, -44.88)!
+[INFO] [1797440575.037678231] [planner_server]: [FastPath] compute start=(-20.083, -44.885, yaw=1.413) goal=(-19.771, -42.925, yaw=1.413) allow_straight=true allow_reverse=false
+[INFO] [1797440575.037686031] [planner_server]: [FastPath] try forward straight-line dist=1.985 m line_yaw=1.413 heading=1.413 start_yaw=1.413 check_step=0.925 path_step=0.100 ratio=0.50
+[INFO] [1797440575.037692518] [planner_server]: [FastPath] forward straight-line clear, poses=20 dist=1.985 m check_step=0.925 path_step=0.100
+[INFO] [1797440575.037696433] [planner_server]: [FastPath] StraightOk forward poses=20 snapped_goal=(-19.771, -42.925)
+[INFO] [1797440575.037699772] [planner_server]: FastPathPlanner returned a straight-line path with 20 poses.
+[INFO] [1797440575.037703188] [planner_server]: Totally poses: 67, planned poses: 65, successfully generate path to goal (-19.77, -42.92)!
+[INFO] [1797440575.037707268] [planner_server]: [FastPath] compute start=(-19.771, -42.925, yaw=1.413) goal=(-19.460, -40.965, yaw=1.413) allow_straight=true allow_reverse=false
+[INFO] [1797440575.037712628] [planner_server]: [FastPath] try forward straight-line dist=1.985 m line_yaw=1.413 heading=1.413 start_yaw=1.413 check_step=0.925 path_step=0.100 ratio=0.50
+[INFO] [1797440575.037718550] [planner_server]: [FastPath] forward straight-line clear, poses=20 dist=1.985 m check_step=0.925 path_step=0.100
+[INFO] [1797440575.037722248] [planner_server]: [FastPath] StraightOk forward poses=20 snapped_goal=(-19.460, -40.965)
+[INFO] [1797440575.037725961] [planner_server]: FastPathPlanner returned a straight-line path with 20 poses.
+[INFO] [1797440575.037731304] [planner_server]: Totally poses: 67, planned poses: 66, successfully generate path to goal (-19.46, -40.96)!
+[INFO] [1797440575.037735100] [planner_server]: Total path size through 67 poses is 1340
+[INFO] [1797440575.037738848] [planner_server]: PlanThroughPoses summary: success=67, failed=0, total=67
+[INFO] [1797440575.038946905] [planner_server]: Total path size through 67 poses is 1340
+[INFO] [1797440631.114049926] [planner_server]: Robot footprint cost at current pose (12.07, -9.34) is 0.000000
+[INFO] [1797440631.114273596] [planner_server]: [FastPath] compute start=(12.067, -9.335, yaw=-1.816) goal=(8.671, -18.954, yaw=-1.775) allow_straight=true allow_reverse=false
+[INFO] [1797440631.114325934] [planner_server]: [FastPath] try forward straight-line dist=10.200 m line_yaw=-1.910 heading=-1.910 start_yaw=-1.816 check_step=0.925 path_step=0.100 ratio=0.50
+[INFO] [1797440631.114361167] [planner_server]: [FastPath] forward straight-line clear, poses=103 dist=10.200 m check_step=0.925 path_step=0.100
+[INFO] [1797440631.114369375] [planner_server]: [FastPath] StraightOk forward poses=103 snapped_goal=(8.671, -18.954)
+[INFO] [1797440631.114374133] [planner_server]: FastPathPlanner returned a straight-line path with 103 poses.
+[INFO] [1797440631.114400029] [planner_server]: Totally poses: 63, planned poses: 0, successfully generate path to goal (8.67, -18.95)!
+[INFO] [1797440631.114410283] [planner_server]: [FastPath] compute start=(8.671, -18.954, yaw=-1.910) goal=(8.267, -20.897, yaw=-1.775) allow_straight=true allow_reverse=false
+[INFO] [1797440631.114417652] [planner_server]: [FastPath] try forward straight-line dist=1.985 m line_yaw=-1.775 heading=-1.775 start_yaw=-1.910 check_step=0.925 path_step=0.100 ratio=0.50
+[INFO] [1797440631.114425371] [planner_server]: [FastPath] forward straight-line clear, poses=20 dist=1.985 m check_step=0.925 path_step=0.100
+[INFO] [1797440631.114429438] [planner_server]: [FastPath] StraightOk forward poses=20 snapped_goal=(8.267, -20.897)
+[INFO] [1797440631.114433002] [planner_server]: FastPathPlanner returned a straight-line path with 20 poses.
+[INFO] [1797440631.114436595] [planner_server]: Totally poses: 63, planned poses: 1, successfully generate path to goal (8.27, -20.90)!
+[INFO] [1797440631.114449318] [planner_server]: [FastPath] compute start=(8.267, -20.897, yaw=-1.775) goal=(7.864, -22.840, yaw=-1.775) allow_straight=true allow_reverse=false
+[INFO] [1797440631.114458527] [planner_server]: [FastPath] try forward straight-line dist=1.985 m line_yaw=-1.775 heading=-1.775 start_yaw=-1.775 check_step=0.925 path_step=0.100 ratio=0.50
+[INFO] [1797440631.114467205] [planner_server]: [FastPath] forward straight-line clear, poses=20 dist=1.985 m check_step=0.925 path_step=0.100
+[INFO] [1797440631.114472269] [planner_server]: [FastPath] StraightOk forward poses=20 snapped_goal=(7.864, -22.840)
+[INFO] [1797440631.114476397] [planner_server]: FastPathPlanner returned a straight-line path with 20 poses.
+[INFO] [1797440631.114480226] [planner_server]: Totally poses: 63, planned poses: 2, successfully generate path to goal (7.86, -22.84)!
+[INFO] [1797440631.114485203] [planner_server]: [FastPath] compute start=(7.864, -22.840, yaw=-1.775) goal=(7.461, -24.784, yaw=-1.775) allow_straight=true allow_reverse=false
+[INFO] [1797440631.114490309] [planner_server]: [FastPath] try forward straight-line dist=1.985 m line_yaw=-1.775 heading=-1.775 start_yaw=-1.775 check_step=0.925 path_step=0.100 ratio=0.50
+[INFO] [1797440631.114496126] [planner_server]: [FastPath] forward straight-line clear, poses=20 dist=1.985 m check_step=0.925 path_step=0.100
+[INFO] [1797440631.114499875] [planner_server]: [FastPath] StraightOk forward poses=20 snapped_goal=(7.461, -24.784)
+[INFO] [1797440631.114503257] [planner_server]: FastPathPlanner returned a straight-line path with 20 poses.
+[INFO] [1797440631.114506407] [planner_server]: Totally poses: 63, planned poses: 3, successfully generate path to goal (7.46, -24.78)!
+[INFO] [1797440631.114517904] [planner_server]: [FastPath] compute start=(7.461, -24.784, yaw=-1.775) goal=(7.057, -26.727, yaw=-1.775) allow_straight=true allow_reverse=false
+[INFO] [1797440631.114559020] [planner_server]: [FastPath] try forward straight-line dist=1.985 m line_yaw=-1.775 heading=-1.775 start_yaw=-1.775 check_step=0.925 path_step=0.100 ratio=0.50
+[INFO] [1797440631.114569338] [planner_server]: [FastPath] forward straight-line clear, poses=20 dist=1.985 m check_step=0.925 path_step=0.100
+[INFO] [1797440631.114573431] [planner_server]: [FastPath] StraightOk forward poses=20 snapped_goal=(7.057, -26.727)
+[INFO] [1797440631.114577509] [planner_server]: FastPathPlanner returned a straight-line path with 20 poses.
+[INFO] [1797440631.114581082] [planner_server]: Totally poses: 63, planned poses: 4, successfully generate path to goal (7.06, -26.73)!
+[INFO] [1797440631.114586411] [planner_server]: [FastPath] compute start=(7.057, -26.727, yaw=-1.775) goal=(6.654, -28.671, yaw=-1.770) allow_straight=true allow_reverse=false
+[INFO] [1797440631.114592078] [planner_server]: [FastPath] try forward straight-line dist=1.985 m line_yaw=-1.775 heading=-1.775 start_yaw=-1.775 check_step=0.925 path_step=0.100 ratio=0.50
+[INFO] [1797440631.114597697] [planner_server]: [FastPath] forward straight-line clear, poses=20 dist=1.985 m check_step=0.925 path_step=0.100
+[INFO] [1797440631.114601552] [planner_server]: [FastPath] StraightOk forward poses=20 snapped_goal=(6.654, -28.671)
+[INFO] [1797440631.114604940] [planner_server]: FastPathPlanner returned a straight-line path with 20 poses.
+[INFO] [1797440631.114608179] [planner_server]: Totally poses: 63, planned poses: 5, successfully generate path to goal (6.65, -28.67)!
+[INFO] [1797440631.114612243] [planner_server]: [FastPath] compute start=(6.654, -28.671, yaw=-1.775) goal=(6.274, -30.619, yaw=-1.752) allow_straight=true allow_reverse=false
+[INFO] [1797440631.114617458] [planner_server]: [FastPath] try forward straight-line dist=1.985 m line_yaw=-1.764 heading=-1.764 start_yaw=-1.775 check_step=0.925 path_step=0.100 ratio=0.50
+[INFO] [1797440631.114623262] [planner_server]: [FastPath] forward straight-line clear, poses=20 dist=1.985 m check_step=0.925 path_step=0.100
+[INFO] [1797440631.114626758] [planner_server]: [FastPath] StraightOk forward poses=20 snapped_goal=(6.274, -30.619)
+[INFO] [1797440631.114630123] [planner_server]: FastPathPlanner returned a straight-line path with 20 poses.
+[INFO] [1797440631.114633108] [planner_server]: Totally poses: 63, planned poses: 6, successfully generate path to goal (6.27, -30.62)!
+[INFO] [1797440631.114793839] [planner_server]: [FastPath] compute start=(6.274, -30.619, yaw=-1.764) goal=(5.938, -32.575, yaw=-1.730) allow_straight=true allow_reverse=false
+[INFO] [1797440631.114811045] [planner_server]: [FastPath] try forward straight-line dist=1.985 m line_yaw=-1.741 heading=-1.741 start_yaw=-1.764 check_step=0.925 path_step=0.100 ratio=0.50
+[INFO] [1797440631.114821742] [planner_server]: [FastPath] forward straight-line clear, poses=20 dist=1.985 m check_step=0.925 path_step=0.100
+[INFO] [1797440631.114826775] [planner_server]: [FastPath] StraightOk forward poses=20 snapped_goal=(5.938, -32.575)
+[INFO] [1797440631.114830858] [planner_server]: FastPathPlanner returned a straight-line path with 20 poses.
+[INFO] [1797440631.114834507] [planner_server]: Totally poses: 63, planned poses: 7, successfully generate path to goal (5.94, -32.57)!
+[INFO] [1797440631.114851228] [planner_server]: [FastPath] compute start=(5.938, -32.575, yaw=-1.741) goal=(5.643, -34.537, yaw=-1.719) allow_straight=true allow_reverse=false
+[INFO] [1797440631.114860660] [planner_server]: [FastPath] try forward straight-line dist=1.985 m line_yaw=-1.720 heading=-1.720 start_yaw=-1.741 check_step=0.925 path_step=0.100 ratio=0.50
+[INFO] [1797440631.114869697] [planner_server]: [FastPath] forward straight-line clear, poses=20 dist=1.985 m check_step=0.925 path_step=0.100
+[INFO] [1797440631.114874818] [planner_server]: [FastPath] StraightOk forward poses=20 snapped_goal=(5.643, -34.537)
+[INFO] [1797440631.114879178] [planner_server]: FastPathPlanner returned a straight-line path with 20 poses.
+[INFO] [1797440631.114889816] [planner_server]: Totally poses: 63, planned poses: 8, successfully generate path to goal (5.64, -34.54)!
+[INFO] [1797440631.114895369] [planner_server]: [FastPath] compute start=(5.643, -34.537, yaw=-1.720) goal=(5.353, -36.501, yaw=-1.717) allow_straight=true allow_reverse=false
+[INFO] [1797440631.114900925] [planner_server]: [FastPath] try forward straight-line dist=1.985 m line_yaw=-1.717 heading=-1.717 start_yaw=-1.720 check_step=0.925 path_step=0.100 ratio=0.50
+[INFO] [1797440631.114907064] [planner_server]: [FastPath] forward straight-line clear, poses=20 dist=1.985 m check_step=0.925 path_step=0.100
+[INFO] [1797440631.114910722] [planner_server]: [FastPath] StraightOk forward poses=20 snapped_goal=(5.353, -36.501)
+[INFO] [1797440631.114914007] [planner_server]: FastPathPlanner returned a straight-line path with 20 poses.
+[INFO] [1797440631.114917107] [planner_server]: Totally poses: 63, planned poses: 9, successfully generate path to goal (5.35, -36.50)!
+[INFO] [1797440631.114921077] [planner_server]: [FastPath] compute start=(5.353, -36.501, yaw=-1.717) goal=(5.063, -38.464, yaw=-1.720) allow_straight=true allow_reverse=false
+[INFO] [1797440631.114925658] [planner_server]: [FastPath] try forward straight-line dist=1.985 m line_yaw=-1.718 heading=-1.718 start_yaw=-1.717 check_step=0.925 path_step=0.100 ratio=0.50
+[INFO] [1797440631.114931713] [planner_server]: [FastPath] forward straight-line clear, poses=20 dist=1.985 m check_step=0.925 path_step=0.100
+[INFO] [1797440631.114935476] [planner_server]: [FastPath] StraightOk forward poses=20 snapped_goal=(5.063, -38.464)
+[INFO] [1797440631.114939196] [planner_server]: FastPathPlanner returned a straight-line path with 20 poses.
+[INFO] [1797440631.114942223] [planner_server]: Totally poses: 63, planned poses: 10, successfully generate path to goal (5.06, -38.46)!
+[INFO] [1797440631.114946357] [planner_server]: [FastPath] compute start=(5.063, -38.464, yaw=-1.718) goal=(4.764, -40.427, yaw=-1.725) allow_straight=true allow_reverse=false
+[INFO] [1797440631.114951233] [planner_server]: [FastPath] try forward straight-line dist=1.985 m line_yaw=-1.722 heading=-1.722 start_yaw=-1.718 check_step=0.925 path_step=0.100 ratio=0.50
+[INFO] [1797440631.114956724] [planner_server]: [FastPath] forward straight-line clear, poses=20 dist=1.985 m check_step=0.925 path_step=0.100
+[INFO] [1797440631.114960326] [planner_server]: [FastPath] StraightOk forward poses=20 snapped_goal=(4.764, -40.427)
+[INFO] [1797440631.114963606] [planner_server]: FastPathPlanner returned a straight-line path with 20 poses.
+[INFO] [1797440631.114966650] [planner_server]: Totally poses: 63, planned poses: 11, successfully generate path to goal (4.76, -40.43)!
+[INFO] [1797440631.114970788] [planner_server]: [FastPath] compute start=(4.764, -40.427, yaw=-1.722) goal=(4.455, -42.387, yaw=-1.729) allow_straight=true allow_reverse=false
+[INFO] [1797440631.114975569] [planner_server]: [FastPath] try forward straight-line dist=1.985 m line_yaw=-1.727 heading=-1.727 start_yaw=-1.722 check_step=0.925 path_step=0.100 ratio=0.50
+[INFO] [1797440631.114981454] [planner_server]: [FastPath] forward straight-line clear, poses=20 dist=1.985 m check_step=0.925 path_step=0.100
+[INFO] [1797440631.114984962] [planner_server]: [FastPath] StraightOk forward poses=20 snapped_goal=(4.455, -42.387)
+[INFO] [1797440631.114988116] [planner_server]: FastPathPlanner returned a straight-line path with 20 poses.
+[INFO] [1797440631.114991077] [planner_server]: Totally poses: 63, planned poses: 12, successfully generate path to goal (4.45, -42.39)!
+[INFO] [1797440631.114994915] [planner_server]: [FastPath] compute start=(4.455, -42.387, yaw=-1.727) goal=(4.139, -44.347, yaw=-1.731) allow_straight=true allow_reverse=false
+[INFO] [1797440631.114999603] [planner_server]: [FastPath] try forward straight-line dist=1.985 m line_yaw=-1.731 heading=-1.731 start_yaw=-1.727 check_step=0.925 path_step=0.100 ratio=0.50
+[INFO] [1797440631.115005420] [planner_server]: [FastPath] forward straight-line clear, poses=20 dist=1.985 m check_step=0.925 path_step=0.100
+[INFO] [1797440631.115010934] [planner_server]: [FastPath] StraightOk forward poses=20 snapped_goal=(4.139, -44.347)
+[INFO] [1797440631.115015354] [planner_server]: FastPathPlanner returned a straight-line path with 20 poses.
+[INFO] [1797440631.115018489] [planner_server]: Totally poses: 63, planned poses: 13, successfully generate path to goal (4.14, -44.35)!
+[INFO] [1797440631.115022384] [planner_server]: [FastPath] compute start=(4.139, -44.347, yaw=-1.731) goal=(3.822, -46.306, yaw=-1.731) allow_straight=true allow_reverse=false
+[INFO] [1797440631.115027175] [planner_server]: [FastPath] try forward straight-line dist=1.985 m line_yaw=-1.731 heading=-1.731 start_yaw=-1.731 check_step=0.925 path_step=0.100 ratio=0.50
+[INFO] [1797440631.115032806] [planner_server]: [FastPath] forward straight-line clear, poses=20 dist=1.985 m check_step=0.925 path_step=0.100
+[INFO] [1797440631.115036220] [planner_server]: [FastPath] StraightOk forward poses=20 snapped_goal=(3.822, -46.306)
+[INFO] [1797440631.115039480] [planner_server]: FastPathPlanner returned a straight-line path with 20 poses.
+[INFO] [1797440631.115042936] [planner_server]: Totally poses: 63, planned poses: 14, successfully generate path to goal (3.82, -46.31)!
+[INFO] [1797440631.115046925] [planner_server]: [FastPath] compute start=(3.822, -46.306, yaw=-1.731) goal=(3.506, -48.266, yaw=-1.731) allow_straight=true allow_reverse=false
+[INFO] [1797440631.115051824] [planner_server]: [FastPath] try forward straight-line dist=1.985 m line_yaw=-1.731 heading=-1.731 start_yaw=-1.731 check_step=0.925 path_step=0.100 ratio=0.50
+[INFO] [1797440631.115057761] [planner_server]: [FastPath] forward straight-line clear, poses=20 dist=1.985 m check_step=0.925 path_step=0.100
+[INFO] [1797440631.115061169] [planner_server]: [FastPath] StraightOk forward poses=20 snapped_goal=(3.506, -48.266)
+[INFO] [1797440631.115064411] [planner_server]: FastPathPlanner returned a straight-line path with 20 poses.
+[INFO] [1797440631.115067392] [planner_server]: Totally poses: 63, planned poses: 15, successfully generate path to goal (3.51, -48.27)!
+[INFO] [1797440631.115071085] [planner_server]: [FastPath] compute start=(3.506, -48.266, yaw=-1.731) goal=(3.190, -50.225, yaw=-1.731) allow_straight=true allow_reverse=false
+[INFO] [1797440631.115096072] [planner_server]: [FastPath] try forward straight-line dist=1.985 m line_yaw=-1.731 heading=-1.731 start_yaw=-1.731 check_step=0.925 path_step=0.100 ratio=0.50
+[INFO] [1797440631.115101897] [planner_server]: [FastPath] forward straight-line clear, poses=20 dist=1.985 m check_step=0.925 path_step=0.100
+[INFO] [1797440631.115105452] [planner_server]: [FastPath] StraightOk forward poses=20 snapped_goal=(3.190, -50.225)
+[INFO] [1797440631.115108828] [planner_server]: FastPathPlanner returned a straight-line path with 20 poses.
+[INFO] [1797440631.115111817] [planner_server]: Totally poses: 63, planned poses: 16, successfully generate path to goal (3.19, -50.22)!
+[INFO] [1797440631.115134661] [planner_server]: [FastPath] compute start=(3.190, -50.225, yaw=-1.731) goal=(2.873, -52.184, yaw=-1.731) allow_straight=true allow_reverse=false
+[INFO] [1797440631.115144113] [planner_server]: [FastPath] try forward straight-line dist=1.985 m line_yaw=-1.731 heading=-1.731 start_yaw=-1.731 check_step=0.925 path_step=0.100 ratio=0.50
+[INFO] [1797440631.115152055] [planner_server]: [FastPath] forward straight-line clear, poses=20 dist=1.985 m check_step=0.925 path_step=0.100
+[INFO] [1797440631.115156145] [planner_server]: [FastPath] StraightOk forward poses=20 snapped_goal=(2.873, -52.184)
+[INFO] [1797440631.115159907] [planner_server]: FastPathPlanner returned a straight-line path with 20 poses.
+[INFO] [1797440631.115163242] [planner_server]: Totally poses: 63, planned poses: 17, successfully generate path to goal (2.87, -52.18)!
+[INFO] [1797440631.115167377] [planner_server]: [FastPath] compute start=(2.873, -52.184, yaw=-1.731) goal=(2.557, -54.144, yaw=-1.731) allow_straight=true allow_reverse=false
+[INFO] [1797440631.115185783] [planner_server]: [FastPath] try forward straight-line dist=1.985 m line_yaw=-1.731 heading=-1.731 start_yaw=-1.731 check_step=0.925 path_step=0.100 ratio=0.50
+[INFO] [1797440631.115195948] [planner_server]: [FastPath] forward straight-line clear, poses=20 dist=1.985 m check_step=0.925 path_step=0.100
+[INFO] [1797440631.115201747] [planner_server]: [FastPath] StraightOk forward poses=20 snapped_goal=(2.557, -54.144)
+[INFO] [1797440631.115206813] [planner_server]: FastPathPlanner returned a straight-line path with 20 poses.
+[INFO] [1797440631.115211258] [planner_server]: Totally poses: 63, planned poses: 18, successfully generate path to goal (2.56, -54.14)!
+[INFO] [1797440631.115216791] [planner_server]: [FastPath] compute start=(2.557, -54.144, yaw=-1.731) goal=(2.241, -56.103, yaw=-1.731) allow_straight=true allow_reverse=false
+[INFO] [1797440631.115222816] [planner_server]: [FastPath] try forward straight-line dist=1.985 m line_yaw=-1.731 heading=-1.731 start_yaw=-1.731 check_step=0.925 path_step=0.100 ratio=0.50
+[INFO] [1797440631.115228692] [planner_server]: [FastPath] forward straight-line clear, poses=20 dist=1.985 m check_step=0.925 path_step=0.100
+[INFO] [1797440631.115232187] [planner_server]: [FastPath] StraightOk forward poses=20 snapped_goal=(2.241, -56.103)
+[INFO] [1797440631.115235546] [planner_server]: FastPathPlanner returned a straight-line path with 20 poses.
+[INFO] [1797440631.115238490] [planner_server]: Totally poses: 63, planned poses: 19, successfully generate path to goal (2.24, -56.10)!
+[INFO] [1797440631.115242434] [planner_server]: [FastPath] compute start=(2.241, -56.103, yaw=-1.731) goal=(1.924, -58.063, yaw=-1.731) allow_straight=true allow_reverse=false
+[INFO] [1797440631.115247536] [planner_server]: [FastPath] try forward straight-line dist=1.985 m line_yaw=-1.731 heading=-1.731 start_yaw=-1.731 check_step=0.925 path_step=0.100 ratio=0.50
+[INFO] [1797440631.115253145] [planner_server]: [FastPath] forward straight-line clear, poses=20 dist=1.985 m check_step=0.925 path_step=0.100
+[INFO] [1797440631.115256600] [planner_server]: [FastPath] StraightOk forward poses=20 snapped_goal=(1.924, -58.063)
+[INFO] [1797440631.115259842] [planner_server]: FastPathPlanner returned a straight-line path with 20 poses.
+[INFO] [1797440631.115262761] [planner_server]: Totally poses: 63, planned poses: 20, successfully generate path to goal (1.92, -58.06)!
+[INFO] [1797440631.115274258] [planner_server]: [FastPath] compute start=(1.924, -58.063, yaw=-1.731) goal=(1.608, -60.022, yaw=-1.731) allow_straight=true allow_reverse=false
+[INFO] [1797440631.115283329] [planner_server]: [FastPath] try forward straight-line dist=1.985 m line_yaw=-1.731 heading=-1.731 start_yaw=-1.731 check_step=0.925 path_step=0.100 ratio=0.50
+[INFO] [1797440631.115290344] [planner_server]: [FastPath] forward straight-line clear, poses=20 dist=1.985 m check_step=0.925 path_step=0.100
+[INFO] [1797440631.115294259] [planner_server]: [FastPath] StraightOk forward poses=20 snapped_goal=(1.608, -60.022)
+[INFO] [1797440631.115298205] [planner_server]: FastPathPlanner returned a straight-line path with 20 poses.
+[INFO] [1797440631.115301446] [planner_server]: Totally poses: 63, planned poses: 21, successfully generate path to goal (1.61, -60.02)!
+[INFO] [1797440631.115306621] [planner_server]: [FastPath] compute start=(1.608, -60.022, yaw=-1.731) goal=(1.292, -61.982, yaw=-1.731) allow_straight=true allow_reverse=false
+[INFO] [1797440631.115311785] [planner_server]: [FastPath] try forward straight-line dist=1.985 m line_yaw=-1.731 heading=-1.731 start_yaw=-1.731 check_step=0.925 path_step=0.100 ratio=0.50
+[INFO] [1797440631.115317359] [planner_server]: [FastPath] forward straight-line clear, poses=20 dist=1.985 m check_step=0.925 path_step=0.100
+[INFO] [1797440631.115320850] [planner_server]: [FastPath] StraightOk forward poses=20 snapped_goal=(1.292, -61.982)
+[INFO] [1797440631.115324067] [planner_server]: FastPathPlanner returned a straight-line path with 20 poses.
+[INFO] [1797440631.115327062] [planner_server]: Totally poses: 63, planned poses: 22, successfully generate path to goal (1.29, -61.98)!
+[INFO] [1797440631.115337019] [planner_server]: [FastPath] compute start=(1.292, -61.982, yaw=-1.731) goal=(0.975, -63.941, yaw=-1.731) allow_straight=true allow_reverse=false
+[INFO] [1797440631.115342103] [planner_server]: [FastPath] try forward straight-line dist=1.985 m line_yaw=-1.731 heading=-1.731 start_yaw=-1.731 check_step=0.925 path_step=0.100 ratio=0.50
+[INFO] [1797440631.115347626] [planner_server]: [FastPath] forward straight-line clear, poses=20 dist=1.985 m check_step=0.925 path_step=0.100
+[INFO] [1797440631.115351252] [planner_server]: [FastPath] StraightOk forward poses=20 snapped_goal=(0.975, -63.941)
+[INFO] [1797440631.115354506] [planner_server]: FastPathPlanner returned a straight-line path with 20 poses.
+[INFO] [1797440631.115357578] [planner_server]: Totally poses: 63, planned poses: 23, successfully generate path to goal (0.98, -63.94)!
+[INFO] [1797440631.115361360] [planner_server]: [FastPath] compute start=(0.975, -63.941, yaw=-1.731) goal=(0.659, -65.900, yaw=-1.731) allow_straight=true allow_reverse=false
+[INFO] [1797440631.115366540] [planner_server]: [FastPath] try forward straight-line dist=1.985 m line_yaw=-1.731 heading=-1.731 start_yaw=-1.731 check_step=0.925 path_step=0.100 ratio=0.50
+[INFO] [1797440631.115372217] [planner_server]: [FastPath] forward straight-line clear, poses=20 dist=1.985 m check_step=0.925 path_step=0.100
+[INFO] [1797440631.115375643] [planner_server]: [FastPath] StraightOk forward poses=20 snapped_goal=(0.659, -65.900)
+[INFO] [1797440631.115378866] [planner_server]: FastPathPlanner returned a straight-line path with 20 poses.
+[INFO] [1797440631.115381861] [planner_server]: Totally poses: 63, planned poses: 24, successfully generate path to goal (0.66, -65.90)!
+[INFO] [1797440631.115386037] [planner_server]: [FastPath] compute start=(0.659, -65.900, yaw=-1.731) goal=(0.343, -67.860, yaw=-1.731) allow_straight=true allow_reverse=false
+[INFO] [1797440631.115390945] [planner_server]: [FastPath] try forward straight-line dist=1.985 m line_yaw=-1.731 heading=-1.731 start_yaw=-1.731 check_step=0.925 path_step=0.100 ratio=0.50
+[INFO] [1797440631.115396658] [planner_server]: [FastPath] forward straight-line clear, poses=20 dist=1.985 m check_step=0.925 path_step=0.100
+[INFO] [1797440631.115400129] [planner_server]: [FastPath] StraightOk forward poses=20 snapped_goal=(0.343, -67.860)
+[INFO] [1797440631.115403369] [planner_server]: FastPathPlanner returned a straight-line path with 20 poses.
+[INFO] [1797440631.115406193] [planner_server]: Totally poses: 63, planned poses: 25, successfully generate path to goal (0.34, -67.86)!
+[INFO] [1797440631.115410042] [planner_server]: [FastPath] compute start=(0.343, -67.860, yaw=-1.731) goal=(0.026, -69.819, yaw=-1.731) allow_straight=true allow_reverse=false
+[INFO] [1797440631.115414997] [planner_server]: [FastPath] try forward straight-line dist=1.985 m line_yaw=-1.731 heading=-1.731 start_yaw=-1.731 check_step=0.925 path_step=0.100 ratio=0.50
+[INFO] [1797440631.115420448] [planner_server]: [FastPath] forward straight-line clear, poses=20 dist=1.985 m check_step=0.925 path_step=0.100
+[INFO] [1797440631.115424444] [planner_server]: [FastPath] StraightOk forward poses=20 snapped_goal=(0.026, -69.819)
+[INFO] [1797440631.115427808] [planner_server]: FastPathPlanner returned a straight-line path with 20 poses.
+[INFO] [1797440631.115430776] [planner_server]: Totally poses: 63, planned poses: 26, successfully generate path to goal (0.03, -69.82)!
+[INFO] [1797440631.115434673] [planner_server]: [FastPath] compute start=(0.026, -69.819, yaw=-1.731) goal=(-0.290, -71.779, yaw=-1.731) allow_straight=true allow_reverse=false
+[INFO] [1797440631.115439788] [planner_server]: [FastPath] try forward straight-line dist=1.985 m line_yaw=-1.731 heading=-1.731 start_yaw=-1.731 check_step=0.925 path_step=0.100 ratio=0.50
+[INFO] [1797440631.115445454] [planner_server]: [FastPath] forward straight-line clear, poses=20 dist=1.985 m check_step=0.925 path_step=0.100
+[INFO] [1797440631.115460438] [planner_server]: [FastPath] StraightOk forward poses=20 snapped_goal=(-0.290, -71.779)
+[INFO] [1797440631.115475024] [planner_server]: FastPathPlanner returned a straight-line path with 20 poses.
+[INFO] [1797440631.115478659] [planner_server]: Totally poses: 63, planned poses: 27, successfully generate path to goal (-0.29, -71.78)!
+[INFO] [1797440631.115483918] [planner_server]: [FastPath] compute start=(-0.290, -71.779, yaw=-1.731) goal=(-0.607, -73.738, yaw=-1.731) allow_straight=true allow_reverse=false
+[INFO] [1797440631.115489952] [planner_server]: [FastPath] try forward straight-line dist=1.985 m line_yaw=-1.731 heading=-1.731 start_yaw=-1.731 check_step=0.925 path_step=0.100 ratio=0.50
+[INFO] [1797440631.115496278] [planner_server]: [FastPath] forward straight-line clear, poses=20 dist=1.985 m check_step=0.925 path_step=0.100
+[INFO] [1797440631.115500153] [planner_server]: [FastPath] StraightOk forward poses=20 snapped_goal=(-0.607, -73.738)
+[INFO] [1797440631.115503720] [planner_server]: FastPathPlanner returned a straight-line path with 20 poses.
+[INFO] [1797440631.115507052] [planner_server]: Totally poses: 63, planned poses: 28, successfully generate path to goal (-0.61, -73.74)!
+[INFO] [1797440631.115511332] [planner_server]: [FastPath] compute start=(-0.607, -73.738, yaw=-1.731) goal=(-0.923, -75.697, yaw=-1.731) allow_straight=true allow_reverse=false
+[INFO] [1797440631.115516724] [planner_server]: [FastPath] try forward straight-line dist=1.985 m line_yaw=-1.731 heading=-1.731 start_yaw=-1.731 check_step=0.925 path_step=0.100 ratio=0.50
+[INFO] [1797440631.115522620] [planner_server]: [FastPath] forward straight-line clear, poses=20 dist=1.985 m check_step=0.925 path_step=0.100
+[INFO] [1797440631.115526491] [planner_server]: [FastPath] StraightOk forward poses=20 snapped_goal=(-0.923, -75.697)
+[INFO] [1797440631.115596156] [planner_server]: FastPathPlanner returned a straight-line path with 20 poses.
+[INFO] [1797440631.115634329] [planner_server]: Totally poses: 63, planned poses: 29, successfully generate path to goal (-0.92, -75.70)!
+[INFO] [1797440631.115645184] [planner_server]: [FastPath] compute start=(-0.923, -75.697, yaw=-1.731) goal=(-1.239, -77.657, yaw=-1.734) allow_straight=true allow_reverse=false
+[INFO] [1797440631.115652488] [planner_server]: [FastPath] try forward straight-line dist=1.985 m line_yaw=-1.731 heading=-1.731 start_yaw=-1.731 check_step=0.925 path_step=0.100 ratio=0.50
+[INFO] [1797440631.115661432] [planner_server]: [FastPath] forward straight-line clear, poses=20 dist=1.985 m check_step=0.925 path_step=0.100
+[INFO] [1797440631.115665337] [planner_server]: [FastPath] StraightOk forward poses=20 snapped_goal=(-1.239, -77.657)
+[INFO] [1797440631.115669067] [planner_server]: FastPathPlanner returned a straight-line path with 20 poses.
+[INFO] [1797440631.115672450] [planner_server]: Totally poses: 63, planned poses: 30, successfully generate path to goal (-1.24, -77.66)!
+[INFO] [1797440631.115676716] [planner_server]: [FastPath] compute start=(-1.239, -77.657, yaw=-1.731) goal=(-1.568, -79.614, yaw=-1.956) allow_straight=true allow_reverse=false
+[INFO] [1797440631.115682045] [planner_server]: [FastPath] try forward straight-line dist=1.985 m line_yaw=-1.737 heading=-1.737 start_yaw=-1.731 check_step=0.925 path_step=0.100 ratio=0.50
+[INFO] [1797440631.115688149] [planner_server]: [FastPath] forward straight-line clear, poses=20 dist=1.985 m check_step=0.925 path_step=0.100
+[INFO] [1797440631.115691647] [planner_server]: [FastPath] StraightOk forward poses=20 snapped_goal=(-1.568, -79.614)
+[INFO] [1797440631.115694985] [planner_server]: FastPathPlanner returned a straight-line path with 20 poses.
+[INFO] [1797440631.115698083] [planner_server]: Totally poses: 63, planned poses: 31, successfully generate path to goal (-1.57, -79.61)!
+[INFO] [1797440631.115702061] [planner_server]: [FastPath] compute start=(-1.568, -79.614, yaw=-1.737) goal=(-2.669, -81.186, yaw=-2.632) allow_straight=true allow_reverse=false
+[INFO] [1797440631.115707158] [planner_server]: [FastPath] try forward straight-line dist=1.919 m line_yaw=-2.182 heading=-2.182 start_yaw=-1.737 check_step=0.925 path_step=0.100 ratio=0.50
+[INFO] [1797440631.115723155] [planner_server]: [FastPath] forward straight-line clear, poses=20 dist=1.919 m check_step=0.925 path_step=0.100
+[INFO] [1797440631.115726821] [planner_server]: [FastPath] StraightOk forward poses=20 snapped_goal=(-2.669, -81.186)
+[INFO] [1797440631.115729971] [planner_server]: FastPathPlanner returned a straight-line path with 20 poses.
+[INFO] [1797440631.115732837] [planner_server]: Totally poses: 63, planned poses: 32, successfully generate path to goal (-2.67, -81.19)!
+[INFO] [1797440631.115736517] [planner_server]: [FastPath] compute start=(-2.669, -81.186, yaw=-2.182) goal=(-4.614, -81.316, yaw=3.095) allow_straight=true allow_reverse=false
+[INFO] [1797440631.115741642] [planner_server]: [FastPath] try forward straight-line dist=1.950 m line_yaw=-3.075 heading=-3.075 start_yaw=-2.182 check_step=0.925 path_step=0.100 ratio=0.50
+[INFO] [1797440631.115750627] [planner_server]: [FastPath] forward straight-line clear, poses=20 dist=1.950 m check_step=0.925 path_step=0.100
+[INFO] [1797440631.115755355] [planner_server]: [FastPath] StraightOk forward poses=20 snapped_goal=(-4.614, -81.316)
+[INFO] [1797440631.115758671] [planner_server]: FastPathPlanner returned a straight-line path with 20 poses.
+[INFO] [1797440631.115761478] [planner_server]: Totally poses: 63, planned poses: 33, successfully generate path to goal (-4.61, -81.32)!
+[INFO] [1797440631.115765477] [planner_server]: [FastPath] compute start=(-4.614, -81.316, yaw=-3.075) goal=(-6.574, -81.003, yaw=2.983) allow_straight=true allow_reverse=false
+[INFO] [1797440631.115770280] [planner_server]: [FastPath] try forward straight-line dist=1.985 m line_yaw=2.983 heading=2.983 start_yaw=-3.075 check_step=0.925 path_step=0.100 ratio=0.50
+[INFO] [1797440631.115776478] [planner_server]: [FastPath] forward straight-line clear, poses=20 dist=1.985 m check_step=0.925 path_step=0.100
+[INFO] [1797440631.115779935] [planner_server]: [FastPath] StraightOk forward poses=20 snapped_goal=(-6.574, -81.003)
+[INFO] [1797440631.115783089] [planner_server]: FastPathPlanner returned a straight-line path with 20 poses.
+[INFO] [1797440631.115786096] [planner_server]: Totally poses: 63, planned poses: 34, successfully generate path to goal (-6.57, -81.00)!
+[INFO] [1797440631.115789690] [planner_server]: [FastPath] compute start=(-6.574, -81.003, yaw=2.983) goal=(-8.534, -80.689, yaw=2.983) allow_straight=true allow_reverse=false
+[INFO] [1797440631.115794524] [planner_server]: [FastPath] try forward straight-line dist=1.985 m line_yaw=2.983 heading=2.983 start_yaw=2.983 check_step=0.925 path_step=0.100 ratio=0.50
+[INFO] [1797440631.115800348] [planner_server]: [FastPath] forward straight-line clear, poses=20 dist=1.985 m check_step=0.925 path_step=0.100
+[INFO] [1797440631.115803770] [planner_server]: [FastPath] StraightOk forward poses=20 snapped_goal=(-8.534, -80.689)
+[INFO] [1797440631.115807092] [planner_server]: FastPathPlanner returned a straight-line path with 20 poses.
+[INFO] [1797440631.115809962] [planner_server]: Totally poses: 63, planned poses: 35, successfully generate path to goal (-8.53, -80.69)!
+[INFO] [1797440631.115813908] [planner_server]: [FastPath] compute start=(-8.534, -80.689, yaw=2.983) goal=(-10.494, -80.376, yaw=2.983) allow_straight=true allow_reverse=false
+[INFO] [1797440631.115818931] [planner_server]: [FastPath] try forward straight-line dist=1.985 m line_yaw=2.983 heading=2.983 start_yaw=2.983 check_step=0.925 path_step=0.100 ratio=0.50
+[INFO] [1797440631.115824623] [planner_server]: [FastPath] forward straight-line clear, poses=20 dist=1.985 m check_step=0.925 path_step=0.100
+[INFO] [1797440631.115827906] [planner_server]: [FastPath] StraightOk forward poses=20 snapped_goal=(-10.494, -80.376)
+[INFO] [1797440631.115831172] [planner_server]: FastPathPlanner returned a straight-line path with 20 poses.
+[INFO] [1797440631.115834083] [planner_server]: Totally poses: 63, planned poses: 36, successfully generate path to goal (-10.49, -80.38)!
+[INFO] [1797440631.115860171] [planner_server]: [FastPath] compute start=(-10.494, -80.376, yaw=2.983) goal=(-12.454, -80.062, yaw=2.983) allow_straight=true allow_reverse=false
+[INFO] [1797440631.115865440] [planner_server]: [FastPath] try forward straight-line dist=1.985 m line_yaw=2.983 heading=2.983 start_yaw=2.983 check_step=0.925 path_step=0.100 ratio=0.50
+[INFO] [1797440631.115871126] [planner_server]: [FastPath] forward straight-line clear, poses=20 dist=1.985 m check_step=0.925 path_step=0.100
+[INFO] [1797440631.115874514] [planner_server]: [FastPath] StraightOk forward poses=20 snapped_goal=(-12.454, -80.062)
+[INFO] [1797440631.115877892] [planner_server]: FastPathPlanner returned a straight-line path with 20 poses.
+[INFO] [1797440631.115880996] [planner_server]: Totally poses: 63, planned poses: 37, successfully generate path to goal (-12.45, -80.06)!
+[INFO] [1797440631.115885926] [planner_server]: [FastPath] compute start=(-12.454, -80.062, yaw=2.983) goal=(-14.414, -79.749, yaw=2.983) allow_straight=true allow_reverse=false
+[INFO] [1797440631.115891969] [planner_server]: [FastPath] try forward straight-line dist=1.985 m line_yaw=2.983 heading=2.983 start_yaw=2.983 check_step=0.925 path_step=0.100 ratio=0.50
+[INFO] [1797440631.115897599] [planner_server]: [FastPath] forward straight-line clear, poses=20 dist=1.985 m check_step=0.925 path_step=0.100
+[INFO] [1797440631.115901085] [planner_server]: [FastPath] StraightOk forward poses=20 snapped_goal=(-14.414, -79.749)
+[INFO] [1797440631.115904439] [planner_server]: FastPathPlanner returned a straight-line path with 20 poses.
+[INFO] [1797440631.115907500] [planner_server]: Totally poses: 63, planned poses: 38, successfully generate path to goal (-14.41, -79.75)!
+[INFO] [1797440631.115911595] [planner_server]: [FastPath] compute start=(-14.414, -79.749, yaw=2.983) goal=(-16.374, -79.435, yaw=2.983) allow_straight=true allow_reverse=false
+[INFO] [1797440631.115916397] [planner_server]: [FastPath] try forward straight-line dist=1.985 m line_yaw=2.983 heading=2.983 start_yaw=2.983 check_step=0.925 path_step=0.100 ratio=0.50
+[INFO] [1797440631.115922117] [planner_server]: [FastPath] forward straight-line clear, poses=20 dist=1.985 m check_step=0.925 path_step=0.100
+[INFO] [1797440631.115925487] [planner_server]: [FastPath] StraightOk forward poses=20 snapped_goal=(-16.374, -79.435)
+[INFO] [1797440631.115928729] [planner_server]: FastPathPlanner returned a straight-line path with 20 poses.
+[INFO] [1797440631.115931880] [planner_server]: Totally poses: 63, planned poses: 39, successfully generate path to goal (-16.37, -79.44)!
+[INFO] [1797440631.115936557] [planner_server]: [FastPath] compute start=(-16.374, -79.435, yaw=2.983) goal=(-18.333, -79.122, yaw=2.983) allow_straight=true allow_reverse=false
+[INFO] [1797440631.115941485] [planner_server]: [FastPath] try forward straight-line dist=1.985 m line_yaw=2.983 heading=2.983 start_yaw=2.983 check_step=0.925 path_step=0.100 ratio=0.50
+[INFO] [1797440631.115947105] [planner_server]: [FastPath] forward straight-line clear, poses=20 dist=1.985 m check_step=0.925 path_step=0.100
+[INFO] [1797440631.115950458] [planner_server]: [FastPath] StraightOk forward poses=20 snapped_goal=(-18.333, -79.122)
+[INFO] [1797440631.115953644] [planner_server]: FastPathPlanner returned a straight-line path with 20 poses.
+[INFO] [1797440631.115956445] [planner_server]: Totally poses: 63, planned poses: 40, successfully generate path to goal (-18.33, -79.12)!
+[INFO] [1797440631.115960192] [planner_server]: [FastPath] compute start=(-18.333, -79.122, yaw=2.983) goal=(-20.293, -78.809, yaw=2.983) allow_straight=true allow_reverse=false
+[INFO] [1797440631.115965015] [planner_server]: [FastPath] try forward straight-line dist=1.985 m line_yaw=2.983 heading=2.983 start_yaw=2.983 check_step=0.925 path_step=0.100 ratio=0.50
+[INFO] [1797440631.115970791] [planner_server]: [FastPath] forward straight-line clear, poses=20 dist=1.985 m check_step=0.925 path_step=0.100
+[INFO] [1797440631.115974135] [planner_server]: [FastPath] StraightOk forward poses=20 snapped_goal=(-20.293, -78.809)
+[INFO] [1797440631.115979327] [planner_server]: FastPathPlanner returned a straight-line path with 20 poses.
+[INFO] [1797440631.115982354] [planner_server]: Totally poses: 63, planned poses: 41, successfully generate path to goal (-20.29, -78.81)!
+[INFO] [1797440631.115987147] [planner_server]: [FastPath] compute start=(-20.293, -78.809, yaw=2.983) goal=(-22.253, -78.495, yaw=2.921) allow_straight=true allow_reverse=false
+[INFO] [1797440631.115992095] [planner_server]: [FastPath] try forward straight-line dist=1.985 m line_yaw=2.983 heading=2.983 start_yaw=2.983 check_step=0.925 path_step=0.100 ratio=0.50
+[INFO] [1797440631.115997814] [planner_server]: [FastPath] forward straight-line clear, poses=20 dist=1.985 m check_step=0.925 path_step=0.100
+[INFO] [1797440631.116001141] [planner_server]: [FastPath] StraightOk forward poses=20 snapped_goal=(-22.253, -78.495)
+[INFO] [1797440631.116004871] [planner_server]: FastPathPlanner returned a straight-line path with 20 poses.
+[INFO] [1797440631.116007670] [planner_server]: Totally poses: 63, planned poses: 42, successfully generate path to goal (-22.25, -78.50)!
+[INFO] [1797440631.116011603] [planner_server]: [FastPath] compute start=(-22.253, -78.495, yaw=2.983) goal=(-24.143, -77.947, yaw=2.459) allow_straight=true allow_reverse=false
+[INFO] [1797440631.116016409] [planner_server]: [FastPath] try forward straight-line dist=1.968 m line_yaw=2.859 heading=2.859 start_yaw=2.983 check_step=0.925 path_step=0.100 ratio=0.50
+[INFO] [1797440631.116022518] [planner_server]: [FastPath] forward straight-line clear, poses=20 dist=1.968 m check_step=0.925 path_step=0.100
+[INFO] [1797440631.116025945] [planner_server]: [FastPath] StraightOk forward poses=20 snapped_goal=(-24.143, -77.947)
+[INFO] [1797440631.116029183] [planner_server]: FastPathPlanner returned a straight-line path with 20 poses.
+[INFO] [1797440631.116032157] [planner_server]: Totally poses: 63, planned poses: 43, successfully generate path to goal (-24.14, -77.95)!
+[INFO] [1797440631.116037064] [planner_server]: [FastPath] compute start=(-24.143, -77.947, yaw=2.859) goal=(-25.010, -76.254, yaw=1.738) allow_straight=true allow_reverse=false
+[INFO] [1797440631.116042177] [planner_server]: [FastPath] try forward straight-line dist=1.902 m line_yaw=2.044 heading=2.044 start_yaw=2.859 check_step=0.925 path_step=0.100 ratio=0.50
+[INFO] [1797440631.116050516] [planner_server]: [FastPath] forward straight-line clear, poses=20 dist=1.902 m check_step=0.925 path_step=0.100
+[INFO] [1797440631.116054196] [planner_server]: [FastPath] StraightOk forward poses=20 snapped_goal=(-25.010, -76.254)
+[INFO] [1797440631.116057442] [planner_server]: FastPathPlanner returned a straight-line path with 20 poses.
+[INFO] [1797440631.116060261] [planner_server]: Totally poses: 63, planned poses: 44, successfully generate path to goal (-25.01, -76.25)!
+[INFO] [1797440631.116064162] [planner_server]: [FastPath] compute start=(-25.010, -76.254, yaw=2.044) goal=(-24.759, -74.287, yaw=1.429) allow_straight=true allow_reverse=false
+[INFO] [1797440631.116069225] [planner_server]: [FastPath] try forward straight-line dist=1.982 m line_yaw=1.444 heading=1.444 start_yaw=2.044 check_step=0.925 path_step=0.100 ratio=0.50
+[INFO] [1797440631.116076683] [planner_server]: [FastPath] forward straight-line clear, poses=20 dist=1.982 m check_step=0.925 path_step=0.100
+[INFO] [1797440631.116080115] [planner_server]: [FastPath] StraightOk forward poses=20 snapped_goal=(-24.759, -74.287)
+[INFO] [1797440631.116083351] [planner_server]: FastPathPlanner returned a straight-line path with 20 poses.
+[INFO] [1797440631.116086134] [planner_server]: Totally poses: 63, planned poses: 45, successfully generate path to goal (-24.76, -74.29)!
+[INFO] [1797440631.116089931] [planner_server]: [FastPath] compute start=(-24.759, -74.287, yaw=1.444) goal=(-24.448, -72.327, yaw=1.413) allow_straight=true allow_reverse=false
+[INFO] [1797440631.116094914] [planner_server]: [FastPath] try forward straight-line dist=1.985 m line_yaw=1.413 heading=1.413 start_yaw=1.444 check_step=0.925 path_step=0.100 ratio=0.50
+[INFO] [1797440631.116102615] [planner_server]: [FastPath] forward straight-line clear, poses=20 dist=1.985 m check_step=0.925 path_step=0.100
+[INFO] [1797440631.116106142] [planner_server]: [FastPath] StraightOk forward poses=20 snapped_goal=(-24.448, -72.327)
+[INFO] [1797440631.116127996] [planner_server]: FastPathPlanner returned a straight-line path with 20 poses.
+[INFO] [1797440631.116137004] [planner_server]: Totally poses: 63, planned poses: 46, successfully generate path to goal (-24.45, -72.33)!
+[INFO] [1797440631.116144267] [planner_server]: [FastPath] compute start=(-24.448, -72.327, yaw=1.413) goal=(-24.136, -70.367, yaw=1.413) allow_straight=true allow_reverse=false
+[INFO] [1797440631.116150468] [planner_server]: [FastPath] try forward straight-line dist=1.985 m line_yaw=1.413 heading=1.413 start_yaw=1.413 check_step=0.925 path_step=0.100 ratio=0.50
+[INFO] [1797440631.116156940] [planner_server]: [FastPath] forward straight-line clear, poses=20 dist=1.985 m check_step=0.925 path_step=0.100
+[INFO] [1797440631.116160837] [planner_server]: [FastPath] StraightOk forward poses=20 snapped_goal=(-24.136, -70.367)
+[INFO] [1797440631.116164426] [planner_server]: FastPathPlanner returned a straight-line path with 20 poses.
+[INFO] [1797440631.116167616] [planner_server]: Totally poses: 63, planned poses: 47, successfully generate path to goal (-24.14, -70.37)!
+[INFO] [1797440631.116171814] [planner_server]: [FastPath] compute start=(-24.136, -70.367, yaw=1.413) goal=(-23.824, -68.407, yaw=1.413) allow_straight=true allow_reverse=false
+[INFO] [1797440631.116177028] [planner_server]: [FastPath] try forward straight-line dist=1.985 m line_yaw=1.413 heading=1.413 start_yaw=1.413 check_step=0.925 path_step=0.100 ratio=0.50
+[INFO] [1797440631.116182826] [planner_server]: [FastPath] forward straight-line clear, poses=20 dist=1.985 m check_step=0.925 path_step=0.100
+[INFO] [1797440631.116186587] [planner_server]: [FastPath] StraightOk forward poses=20 snapped_goal=(-23.824, -68.407)
+[INFO] [1797440631.116189899] [planner_server]: FastPathPlanner returned a straight-line path with 20 poses.
+[INFO] [1797440631.116192947] [planner_server]: Totally poses: 63, planned poses: 48, successfully generate path to goal (-23.82, -68.41)!
+[INFO] [1797440631.116198595] [planner_server]: [FastPath] compute start=(-23.824, -68.407, yaw=1.413) goal=(-23.512, -66.447, yaw=1.413) allow_straight=true allow_reverse=false
+[INFO] [1797440631.116203556] [planner_server]: [FastPath] try forward straight-line dist=1.985 m line_yaw=1.413 heading=1.413 start_yaw=1.413 check_step=0.925 path_step=0.100 ratio=0.50
+[INFO] [1797440631.116209304] [planner_server]: [FastPath] forward straight-line clear, poses=20 dist=1.985 m check_step=0.925 path_step=0.100
+[INFO] [1797440631.116212678] [planner_server]: [FastPath] StraightOk forward poses=20 snapped_goal=(-23.512, -66.447)
+[INFO] [1797440631.116216009] [planner_server]: FastPathPlanner returned a straight-line path with 20 poses.
+[INFO] [1797440631.116219115] [planner_server]: Totally poses: 63, planned poses: 49, successfully generate path to goal (-23.51, -66.45)!
+[INFO] [1797440631.116222910] [planner_server]: [FastPath] compute start=(-23.512, -66.447, yaw=1.413) goal=(-23.201, -64.487, yaw=1.413) allow_straight=true allow_reverse=false
+[INFO] [1797440631.116228303] [planner_server]: [FastPath] try forward straight-line dist=1.985 m line_yaw=1.413 heading=1.413 start_yaw=1.413 check_step=0.925 path_step=0.100 ratio=0.50
+[INFO] [1797440631.116234072] [planner_server]: [FastPath] forward straight-line clear, poses=20 dist=1.985 m check_step=0.925 path_step=0.100
+[INFO] [1797440631.116237524] [planner_server]: [FastPath] StraightOk forward poses=20 snapped_goal=(-23.201, -64.487)
+[INFO] [1797440631.116240866] [planner_server]: FastPathPlanner returned a straight-line path with 20 poses.
+[INFO] [1797440631.116243741] [planner_server]: Totally poses: 63, planned poses: 50, successfully generate path to goal (-23.20, -64.49)!
+[INFO] [1797440631.116251563] [planner_server]: [FastPath] compute start=(-23.201, -64.487, yaw=1.413) goal=(-22.889, -62.526, yaw=1.413) allow_straight=true allow_reverse=false
+[INFO] [1797440631.116273640] [planner_server]: [FastPath] try forward straight-line dist=1.985 m line_yaw=1.413 heading=1.413 start_yaw=1.413 check_step=0.925 path_step=0.100 ratio=0.50
+[INFO] [1797440631.116282547] [planner_server]: [FastPath] forward straight-line clear, poses=20 dist=1.985 m check_step=0.925 path_step=0.100
+[INFO] [1797440631.116286976] [planner_server]: [FastPath] StraightOk forward poses=20 snapped_goal=(-22.889, -62.526)
+[INFO] [1797440631.116291080] [planner_server]: FastPathPlanner returned a straight-line path with 20 poses.
+[INFO] [1797440631.116294799] [planner_server]: Totally poses: 63, planned poses: 51, successfully generate path to goal (-22.89, -62.53)!
+[INFO] [1797440631.116299688] [planner_server]: [FastPath] compute start=(-22.889, -62.526, yaw=1.413) goal=(-22.577, -60.566, yaw=1.413) allow_straight=true allow_reverse=false
+[INFO] [1797440631.116305614] [planner_server]: [FastPath] try forward straight-line dist=1.985 m line_yaw=1.413 heading=1.413 start_yaw=1.413 check_step=0.925 path_step=0.100 ratio=0.50
+[INFO] [1797440631.116311282] [planner_server]: [FastPath] forward straight-line clear, poses=20 dist=1.985 m check_step=0.925 path_step=0.100
+[INFO] [1797440631.116314862] [planner_server]: [FastPath] StraightOk forward poses=20 snapped_goal=(-22.577, -60.566)
+[INFO] [1797440631.116318431] [planner_server]: FastPathPlanner returned a straight-line path with 20 poses.
+[INFO] [1797440631.116321646] [planner_server]: Totally poses: 63, planned poses: 52, successfully generate path to goal (-22.58, -60.57)!
+[INFO] [1797440631.116327012] [planner_server]: [FastPath] compute start=(-22.577, -60.566, yaw=1.413) goal=(-22.265, -58.606, yaw=1.413) allow_straight=true allow_reverse=false
+[INFO] [1797440631.116332132] [planner_server]: [FastPath] try forward straight-line dist=1.985 m line_yaw=1.413 heading=1.413 start_yaw=1.413 check_step=0.925 path_step=0.100 ratio=0.50
+[INFO] [1797440631.116337998] [planner_server]: [FastPath] forward straight-line clear, poses=20 dist=1.985 m check_step=0.925 path_step=0.100
+[INFO] [1797440631.116341474] [planner_server]: [FastPath] StraightOk forward poses=20 snapped_goal=(-22.265, -58.606)
+[INFO] [1797440631.116344815] [planner_server]: FastPathPlanner returned a straight-line path with 20 poses.
+[INFO] [1797440631.116347784] [planner_server]: Totally poses: 63, planned poses: 53, successfully generate path to goal (-22.27, -58.61)!
+[INFO] [1797440631.116351612] [planner_server]: [FastPath] compute start=(-22.265, -58.606, yaw=1.413) goal=(-21.954, -56.646, yaw=1.413) allow_straight=true allow_reverse=false
+[INFO] [1797440631.116356844] [planner_server]: [FastPath] try forward straight-line dist=1.985 m line_yaw=1.413 heading=1.413 start_yaw=1.413 check_step=0.925 path_step=0.100 ratio=0.50
+[INFO] [1797440631.116362525] [planner_server]: [FastPath] forward straight-line clear, poses=20 dist=1.985 m check_step=0.925 path_step=0.100
+[INFO] [1797440631.116366020] [planner_server]: [FastPath] StraightOk forward poses=20 snapped_goal=(-21.954, -56.646)
+[INFO] [1797440631.116369362] [planner_server]: FastPathPlanner returned a straight-line path with 20 poses.
+[INFO] [1797440631.116372301] [planner_server]: Totally poses: 63, planned poses: 54, successfully generate path to goal (-21.95, -56.65)!
+[INFO] [1797440631.116377108] [planner_server]: [FastPath] compute start=(-21.954, -56.646, yaw=1.413) goal=(-21.642, -54.686, yaw=1.413) allow_straight=true allow_reverse=false
+[INFO] [1797440631.116382062] [planner_server]: [FastPath] try forward straight-line dist=1.985 m line_yaw=1.413 heading=1.413 start_yaw=1.413 check_step=0.925 path_step=0.100 ratio=0.50
+[INFO] [1797440631.116387671] [planner_server]: [FastPath] forward straight-line clear, poses=20 dist=1.985 m check_step=0.925 path_step=0.100
+[INFO] [1797440631.116391061] [planner_server]: [FastPath] StraightOk forward poses=20 snapped_goal=(-21.642, -54.686)
+[INFO] [1797440631.116404087] [planner_server]: FastPathPlanner returned a straight-line path with 20 poses.
+[INFO] [1797440631.116407323] [planner_server]: Totally poses: 63, planned poses: 55, successfully generate path to goal (-21.64, -54.69)!
+[INFO] [1797440631.116411132] [planner_server]: [FastPath] compute start=(-21.642, -54.686, yaw=1.413) goal=(-21.330, -52.726, yaw=1.413) allow_straight=true allow_reverse=false
+[INFO] [1797440631.116416178] [planner_server]: [FastPath] try forward straight-line dist=1.985 m line_yaw=1.413 heading=1.413 start_yaw=1.413 check_step=0.925 path_step=0.100 ratio=0.50
+[INFO] [1797440631.116421735] [planner_server]: [FastPath] forward straight-line clear, poses=20 dist=1.985 m check_step=0.925 path_step=0.100
+[INFO] [1797440631.116425104] [planner_server]: [FastPath] StraightOk forward poses=20 snapped_goal=(-21.330, -52.726)
+[INFO] [1797440631.116428445] [planner_server]: FastPathPlanner returned a straight-line path with 20 poses.
+[INFO] [1797440631.116431386] [planner_server]: Totally poses: 63, planned poses: 56, successfully generate path to goal (-21.33, -52.73)!
+[INFO] [1797440631.116436453] [planner_server]: [FastPath] compute start=(-21.330, -52.726, yaw=1.413) goal=(-21.018, -50.765, yaw=1.413) allow_straight=true allow_reverse=false
+[INFO] [1797440631.116441669] [planner_server]: [FastPath] try forward straight-line dist=1.985 m line_yaw=1.413 heading=1.413 start_yaw=1.413 check_step=0.925 path_step=0.100 ratio=0.50
+[INFO] [1797440631.116453429] [planner_server]: [FastPath] forward straight-line clear, poses=20 dist=1.985 m check_step=0.925 path_step=0.100
+[INFO] [1797440631.116457056] [planner_server]: [FastPath] StraightOk forward poses=20 snapped_goal=(-21.018, -50.765)
+[INFO] [1797440631.116460438] [planner_server]: FastPathPlanner returned a straight-line path with 20 poses.
+[INFO] [1797440631.116463256] [planner_server]: Totally poses: 63, planned poses: 57, successfully generate path to goal (-21.02, -50.77)!
+[INFO] [1797440631.116467103] [planner_server]: [FastPath] compute start=(-21.018, -50.765, yaw=1.413) goal=(-20.707, -48.805, yaw=1.413) allow_straight=true allow_reverse=false
+[INFO] [1797440631.116472414] [planner_server]: [FastPath] try forward straight-line dist=1.985 m line_yaw=1.413 heading=1.413 start_yaw=1.413 check_step=0.925 path_step=0.100 ratio=0.50
+[INFO] [1797440631.116478205] [planner_server]: [FastPath] forward straight-line clear, poses=20 dist=1.985 m check_step=0.925 path_step=0.100
+[INFO] [1797440631.116490643] [planner_server]: [FastPath] StraightOk forward poses=20 snapped_goal=(-20.707, -48.805)
+[INFO] [1797440631.116495466] [planner_server]: FastPathPlanner returned a straight-line path with 20 poses.
+[INFO] [1797440631.116498565] [planner_server]: Totally poses: 63, planned poses: 58, successfully generate path to goal (-20.71, -48.81)!
+[INFO] [1797440631.116505054] [planner_server]: [FastPath] compute start=(-20.707, -48.805, yaw=1.413) goal=(-20.395, -46.845, yaw=1.413) allow_straight=true allow_reverse=false
+[INFO] [1797440631.116510245] [planner_server]: [FastPath] try forward straight-line dist=1.985 m line_yaw=1.413 heading=1.413 start_yaw=1.413 check_step=0.925 path_step=0.100 ratio=0.50
+[INFO] [1797440631.116516279] [planner_server]: [FastPath] forward straight-line clear, poses=20 dist=1.985 m check_step=0.925 path_step=0.100
+[INFO] [1797440631.116519641] [planner_server]: [FastPath] StraightOk forward poses=20 snapped_goal=(-20.395, -46.845)
+[INFO] [1797440631.116522992] [planner_server]: FastPathPlanner returned a straight-line path with 20 poses.
+[INFO] [1797440631.116525902] [planner_server]: Totally poses: 63, planned poses: 59, successfully generate path to goal (-20.39, -46.85)!
+[INFO] [1797440631.116529680] [planner_server]: [FastPath] compute start=(-20.395, -46.845, yaw=1.413) goal=(-20.083, -44.885, yaw=1.413) allow_straight=true allow_reverse=false
+[INFO] [1797440631.116534950] [planner_server]: [FastPath] try forward straight-line dist=1.985 m line_yaw=1.413 heading=1.413 start_yaw=1.413 check_step=0.925 path_step=0.100 ratio=0.50
+[INFO] [1797440631.116544395] [planner_server]: [FastPath] forward straight-line clear, poses=20 dist=1.985 m check_step=0.925 path_step=0.100
+[INFO] [1797440631.116547921] [planner_server]: [FastPath] StraightOk forward poses=20 snapped_goal=(-20.083, -44.885)
+[INFO] [1797440631.116551223] [planner_server]: FastPathPlanner returned a straight-line path with 20 poses.
+[INFO] [1797440631.116554210] [planner_server]: Totally poses: 63, planned poses: 60, successfully generate path to goal (-20.08, -44.88)!
+[INFO] [1797440631.116558017] [planner_server]: [FastPath] compute start=(-20.083, -44.885, yaw=1.413) goal=(-19.771, -42.925, yaw=1.413) allow_straight=true allow_reverse=false
+[INFO] [1797440631.116563032] [planner_server]: [FastPath] try forward straight-line dist=1.985 m line_yaw=1.413 heading=1.413 start_yaw=1.413 check_step=0.925 path_step=0.100 ratio=0.50
+[INFO] [1797440631.116568582] [planner_server]: [FastPath] forward straight-line clear, poses=20 dist=1.985 m check_step=0.925 path_step=0.100
+[INFO] [1797440631.116572055] [planner_server]: [FastPath] StraightOk forward poses=20 snapped_goal=(-19.771, -42.925)
+[INFO] [1797440631.116575345] [planner_server]: FastPathPlanner returned a straight-line path with 20 poses.
+[INFO] [1797440631.116578218] [planner_server]: Totally poses: 63, planned poses: 61, successfully generate path to goal (-19.77, -42.92)!
+[INFO] [1797440631.116583010] [planner_server]: [FastPath] compute start=(-19.771, -42.925, yaw=1.413) goal=(-19.460, -40.965, yaw=1.413) allow_straight=true allow_reverse=false
+[INFO] [1797440631.116588039] [planner_server]: [FastPath] try forward straight-line dist=1.985 m line_yaw=1.413 heading=1.413 start_yaw=1.413 check_step=0.925 path_step=0.100 ratio=0.50
+[INFO] [1797440631.116593745] [planner_server]: [FastPath] forward straight-line clear, poses=20 dist=1.985 m check_step=0.925 path_step=0.100
+[INFO] [1797440631.116597066] [planner_server]: [FastPath] StraightOk forward poses=20 snapped_goal=(-19.460, -40.965)
+[INFO] [1797440631.116600357] [planner_server]: FastPathPlanner returned a straight-line path with 20 poses.
+[INFO] [1797440631.116603329] [planner_server]: Totally poses: 63, planned poses: 62, successfully generate path to goal (-19.46, -40.96)!
+[INFO] [1797440631.116607083] [planner_server]: Total path size through 63 poses is 1343
+[INFO] [1797440631.116610402] [planner_server]: PlanThroughPoses summary: success=63, failed=0, total=63
+[INFO] [1797440631.117776816] [planner_server]: Total path size through 63 poses is 1343
+[INFO] [1797440768.789503907] [rclcpp]: signal_handler(signum=2)
+[INFO] [1797440768.789595493] [planner_server]: Running Nav2 LifecycleNode rcl preshutdown (planner_server)
+[INFO] [1797440768.789689036] [planner_server]: Deactivating
+[INFO] [1797440768.917891821] [planner_server]: Deactivating plugin GridBased of type SmacPlannerHybrid
+[INFO] [1797440768.917952452] [planner_server]: Destroying bond (planner_server) to lifecycle manager.
+[INFO] [1797440768.928182081] [planner_server]: Cleaning up
+[INFO] [1797440768.984470474] [planner_server]: Cleaning up plugin GridBased of type SmacPlannerHybrid
+[INFO] [1797440768.991644013] [planner_server]: Destroying plugin GridBased of type SmacPlannerHybrid
+[INFO] [1797440768.992621990] [planner_server]: [FastPath] cleanup
+[INFO] [1797440769.015504599] [planner_server]: Destroying bond (planner_server) to lifecycle manager.

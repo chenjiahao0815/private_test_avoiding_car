@@ -1,0 +1,11 @@
+from capella_ros_msg.action._drive_into_elevator import DriveIntoElevator  # noqa: F401
+from capella_ros_msg.action._drive_outof_elevator import DriveOutofElevator  # noqa: F401
+from capella_ros_msg.action._empty import Empty  # noqa: F401
+from capella_ros_msg.action._find_car_avoidance_point import FindCarAvoidancePoint  # noqa: F401
+from capella_ros_msg.action._follow_person import FollowPerson  # noqa: F401
+from capella_ros_msg.action._intelligent_clean_garbage import IntelligentCleanGarbage  # noqa: F401
+from capella_ros_msg.action._move_to_goal import MoveToGoal  # noqa: F401
+from capella_ros_msg.action._path_check import PathCheck  # noqa: F401
+from capella_ros_msg.action._relocalization_spin import RelocalizationSpin  # noqa: F401
+from capella_ros_msg.action._search_garbage import SearchGarbage  # noqa: F401
+from capella_ros_msg.action._welt import Welt  # noqa: F401

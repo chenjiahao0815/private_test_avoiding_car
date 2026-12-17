@@ -1,0 +1,2 @@
+# Empty dependencies file for garage_road_model__rosidl_typesupport_c.
+# This may be replaced when dependencies are built.

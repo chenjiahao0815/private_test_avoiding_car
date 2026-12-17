@@ -1,0 +1,36 @@
+<?xml version="1.0"?>
+<!--
+  For instructions on using Groot and description of the following BehaviorTree nodes,
+  please refer to the groot_instructions.md and REAMDE.md respectively located in the
+  nav2_behavior_tree package.
+-->
+<root>
+  <TreeNodesModel>
+    <Decorator ID="StopWhenCarsGone">
+      <input_port name="idle_timeout" default="3.0">连续未收到非空动车消息的退出时间（秒）</input_port>
+      <input_port name="topic_name" default="/car_information">车辆信息话题</input_port>
+      <input_port name="use_shared_traffic" default="false">使用整轮避车的全量车辆观测</input_port>
+    </Decorator>
+    <Decorator ID="ObserveGarageTraffic">
+      <input_port name="moving_topic" default="/car_information">动车观测话题</input_port>
+      <input_port name="vehicle_topic" default="/car_information_all">全量车辆观测话题</input_port>
+    </Decorator>
+    <!-- ############################### ACTION NODES ################################# -->  
+
+    <Action ID="CheckParkedPassability">
+      <input_port name="car_pose">目标车位姿</input_port>
+      <input_port name="car_size">目标车尺寸</input_port>
+    </Action>
+    <Action ID="UseFittedEdgePath">
+      <input_port name="polygons">Requested corridors</input_port>
+      <input_port name="edge_path">Collision-checked fitted path</input_port>
+      <output_port name="path">Path for the controller</output_port>
+    </Action>
+    <Action ID="ComputeRightEdgePath">
+      <input_port name="goal">The goal to send</input_port>
+      <input_port name="server_name">Server name</input_port>
+      <input_port name="server_timeout">Server timeout</input_port>
+      <output_port name="path">Path created by ComputeRightEdgePath node</output_port>
+    </Action>
+  </TreeNodesModel>
+</root>

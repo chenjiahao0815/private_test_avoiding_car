@@ -1,0 +1,43 @@
+{
+  "result": "RUNNING",
+  "mode": "auto",
+  "map": "mk38",
+  "map_sha256": "5b3460c070a0664c59df43f3b25f036c81d62ce335cd4800b5a6936689e82a42",
+  "source_sha256": "cb0f95c9df2c36610548b86dacb817547242d51c336214271b069e2aa7268674",
+  "length_m": 132.98148977010274,
+  "roads": [
+    "中段主路",
+    "南口连接段",
+    "南向主路",
+    "西南回接段",
+    "西侧纵向支路"
+  ],
+  "goals": 67,
+  "events": [
+    {
+      "step": "道路模型与插件就绪",
+      "seconds": 1.532,
+      "pose": [
+        10.687213846711526,
+        -9.236748734627788,
+        -1.7754187515113924
+      ],
+      "models": 12,
+      "publishers": {
+        "/car_information": [
+          "garage_vehicle_rviz"
+        ],
+        "/car_information_all": [
+          "garage_vehicle_rviz"
+        ],
+        "/garage_vehicle_rviz/markers": [
+          "garage_vehicle_rviz"
+        ]
+      },
+      "route_m": 132.98,
+      "simulator": "nav2_opt + fake"
+    }
+  ],
+  "encounters": 0,
+  "external_parking_points": 0
+}

@@ -1,0 +1,124 @@
+-- The C compiler identification is GNU 11.4.0
+-- The CXX compiler identification is GNU 11.4.0
+-- Detecting C compiler ABI info
+-- Detecting C compiler ABI info - done
+-- Check for working C compiler: /usr/bin/cc - skipped
+-- Detecting C compile features
+-- Detecting C compile features - done
+-- Detecting CXX compiler ABI info
+-- Detecting CXX compiler ABI info - done
+-- Check for working CXX compiler: /usr/bin/c++ - skipped
+-- Detecting CXX compile features
+-- Detecting CXX compile features - done
+-- Found ament_cmake: 1.3.10 (/opt/ros/humble/share/ament_cmake/cmake)
+-- Found Python3: /usr/bin/python3 (found version "3.10.12") found components: Interpreter 
+-- Found nav2_common: 1.1.20 (/opt/ros/humble/share/nav2_common/cmake)
+-- Found rclcpp: 16.0.10 (/opt/ros/humble/share/rclcpp/cmake)
+-- Found rosidl_generator_c: 3.1.5 (/opt/ros/humble/share/rosidl_generator_c/cmake)
+-- Found rosidl_adapter: 3.1.5 (/opt/ros/humble/share/rosidl_adapter/cmake)
+-- Found rosidl_generator_cpp: 3.1.5 (/opt/ros/humble/share/rosidl_generator_cpp/cmake)
+-- Using all available rosidl_typesupport_c: rosidl_typesupport_fastrtps_c;rosidl_typesupport_introspection_c
+-- Using all available rosidl_typesupport_cpp: rosidl_typesupport_fastrtps_cpp;rosidl_typesupport_introspection_cpp
+-- Found rmw_implementation_cmake: 6.1.2 (/opt/ros/humble/share/rmw_implementation_cmake/cmake)
+-- Found rmw_cyclonedds_cpp: 1.3.4 (/opt/ros/humble/share/rmw_cyclonedds_cpp/cmake)
+-- Using RMW implementation 'rmw_cyclonedds_cpp' as default
+-- Looking for pthread.h
+-- Looking for pthread.h - found
+-- Performing Test CMAKE_HAVE_LIBC_PTHREAD
+-- Performing Test CMAKE_HAVE_LIBC_PTHREAD - Success
+-- Found Threads: TRUE  
+-- Found rclcpp_action: 16.0.10 (/opt/ros/humble/share/rclcpp_action/cmake)
+-- Found rclcpp_lifecycle: 16.0.10 (/opt/ros/humble/share/rclcpp_lifecycle/cmake)
+-- Found geometry_msgs: 4.2.4 (/opt/ros/humble/share/geometry_msgs/cmake)
+-- Found nav2_msgs: 1.1.20 (/opt/ros/humble/share/nav2_msgs/cmake)
+-- Found tf2: 0.25.8 (/opt/ros/humble/share/tf2/cmake)
+-- Found tf2_ros: 0.25.8 (/opt/ros/humble/share/tf2_ros/cmake)
+-- Found tf2_geometry_msgs: 0.25.8 (/opt/ros/humble/share/tf2_geometry_msgs/cmake)
+-- Found eigen3_cmake_module: 0.1.1 (/opt/ros/humble/share/eigen3_cmake_module/cmake)
+-- Found Eigen3: TRUE (found version "3.4.0") 
+-- Ensuring Eigen3 include directory is part of orocos-kdl CMake target
+-- Found nav2_util: 1.1.20 (/opt/ros/humble/share/nav2_util/cmake)
+-- Found garage_utils_msgs: 0.0.0 (/opt/avoidance_tools/install/garage_utils_msgs/share/garage_utils_msgs/cmake)
+-- Configuring done
+-- Generating done
+-- Build files have been written to: /opt/avoidance_tools/build/garage_behavior_tree
+[ 11%] Building CXX object CMakeFiles/find_car_avoidance_point_action.dir/src/find_car_avoidance_point_action.cpp.o
+[ 11%] Building CXX object CMakeFiles/compute_right_edge_path_action.dir/src/compute_right_edge_path_action.cpp.o
+[ 16%] Linking CXX shared library libfind_car_avoidance_point_action.so
+[ 22%] Linking CXX shared library libcompute_right_edge_path_action.so
+[ 22%] Built target find_car_avoidance_point_action
+[ 27%] Building CXX object CMakeFiles/check_parked_passability.dir/src/check_parked_passability.cpp.o
+[ 27%] Built target compute_right_edge_path_action
+[ 33%] Building CXX object CMakeFiles/welt_model_node.dir/src/welt_model_node.cpp.o
+[ 38%] Linking CXX shared library libcheck_parked_passability.so
+[ 38%] Built target check_parked_passability
+[ 44%] Building CXX object CMakeFiles/is_car_moving.dir/src/is_car_moving.cpp.o
+[ 50%] Linking CXX shared library libwelt_model_node.so
+[ 50%] Built target welt_model_node
+[ 55%] Building CXX object CMakeFiles/wait_for_cars_gone.dir/src/wait_for_cars_gone.cpp.o
+[ 61%] Linking CXX shared library libis_car_moving.so
+[ 61%] Built target is_car_moving
+[ 66%] Building CXX object CMakeFiles/stop_when_cars_gone.dir/src/stop_when_cars_gone.cpp.o
+[ 72%] Linking CXX shared library libwait_for_cars_gone.so
+[ 72%] Built target wait_for_cars_gone
+[ 77%] Building CXX object CMakeFiles/wait_for_far_side.dir/src/wait_for_far_side.cpp.o
+[ 83%] Linking CXX shared library libstop_when_cars_gone.so
+[ 83%] Built target stop_when_cars_gone
+[ 88%] Building CXX object CMakeFiles/far_side_guard.dir/src/far_side_guard.cpp.o
+[ 94%] Linking CXX shared library libfar_side_guard.so
+[ 94%] Built target far_side_guard
+[100%] Linking CXX shared library libwait_for_far_side.so
+[100%] Built target wait_for_far_side
+-- Install configuration: "Release"
+-- Installing: /opt/avoidance_tools/install/garage_behavior_tree/lib/libcompute_right_edge_path_action.so
+-- Set runtime path of "/opt/avoidance_tools/install/garage_behavior_tree/lib/libcompute_right_edge_path_action.so" to ""
+-- Installing: /opt/avoidance_tools/install/garage_behavior_tree/lib/libfind_car_avoidance_point_action.so
+-- Set runtime path of "/opt/avoidance_tools/install/garage_behavior_tree/lib/libfind_car_avoidance_point_action.so" to ""
+-- Installing: /opt/avoidance_tools/install/garage_behavior_tree/lib/libcheck_parked_passability.so
+-- Set runtime path of "/opt/avoidance_tools/install/garage_behavior_tree/lib/libcheck_parked_passability.so" to ""
+-- Installing: /opt/avoidance_tools/install/garage_behavior_tree/lib/libwelt_model_node.so
+-- Set runtime path of "/opt/avoidance_tools/install/garage_behavior_tree/lib/libwelt_model_node.so" to ""
+-- Installing: /opt/avoidance_tools/install/garage_behavior_tree/lib/libis_car_moving.so
+-- Set runtime path of "/opt/avoidance_tools/install/garage_behavior_tree/lib/libis_car_moving.so" to ""
+-- Installing: /opt/avoidance_tools/install/garage_behavior_tree/lib/libwait_for_cars_gone.so
+-- Set runtime path of "/opt/avoidance_tools/install/garage_behavior_tree/lib/libwait_for_cars_gone.so" to ""
+-- Installing: /opt/avoidance_tools/install/garage_behavior_tree/lib/libstop_when_cars_gone.so
+-- Set runtime path of "/opt/avoidance_tools/install/garage_behavior_tree/lib/libstop_when_cars_gone.so" to ""
+-- Installing: /opt/avoidance_tools/install/garage_behavior_tree/lib/libwait_for_far_side.so
+-- Set runtime path of "/opt/avoidance_tools/install/garage_behavior_tree/lib/libwait_for_far_side.so" to ""
+-- Installing: /opt/avoidance_tools/install/garage_behavior_tree/lib/libfar_side_guard.so
+-- Set runtime path of "/opt/avoidance_tools/install/garage_behavior_tree/lib/libfar_side_guard.so" to ""
+-- Installing: /opt/avoidance_tools/install/garage_behavior_tree/include/
+-- Installing: /opt/avoidance_tools/install/garage_behavior_tree/include//garage_behavior_tree
+-- Installing: /opt/avoidance_tools/install/garage_behavior_tree/include//garage_behavior_tree/far_side_guard.hpp
+-- Installing: /opt/avoidance_tools/install/garage_behavior_tree/include//garage_behavior_tree/compute_right_edge_path_action.hpp
+-- Installing: /opt/avoidance_tools/install/garage_behavior_tree/include//garage_behavior_tree/find_car_avoidance_point_action.hpp
+-- Installing: /opt/avoidance_tools/install/garage_behavior_tree/include//garage_behavior_tree/check_parked_passability.hpp
+-- Installing: /opt/avoidance_tools/install/garage_behavior_tree/include//garage_behavior_tree/wait_for_cars_gone.hpp
+-- Installing: /opt/avoidance_tools/install/garage_behavior_tree/include//garage_behavior_tree/wait_for_far_side.hpp
+-- Installing: /opt/avoidance_tools/install/garage_behavior_tree/include//garage_behavior_tree/is_car_moving.hpp
+-- Installing: /opt/avoidance_tools/install/garage_behavior_tree/include//garage_behavior_tree/bt_action_node.hpp
+-- Installing: /opt/avoidance_tools/install/garage_behavior_tree/include//garage_behavior_tree/bt_conversions.hpp
+-- Installing: /opt/avoidance_tools/install/garage_behavior_tree/include//garage_behavior_tree/stop_when_cars_gone.hpp
+-- Installing: /opt/avoidance_tools/install/garage_behavior_tree/include//garage_behavior_tree/welt_model_node.hpp
+-- Installing: /opt/avoidance_tools/install/garage_behavior_tree/share/garage_behavior_tree/nav2_tree_nodes.xml
+-- Installing: /opt/avoidance_tools/install/garage_behavior_tree/share/garage_behavior_tree/environment/library_path.sh
+-- Installing: /opt/avoidance_tools/install/garage_behavior_tree/share/garage_behavior_tree/environment/library_path.dsv
+-- Installing: /opt/avoidance_tools/install/garage_behavior_tree/share/ament_index/resource_index/package_run_dependencies/garage_behavior_tree
+-- Installing: /opt/avoidance_tools/install/garage_behavior_tree/share/ament_index/resource_index/parent_prefix_path/garage_behavior_tree
+-- Installing: /opt/avoidance_tools/install/garage_behavior_tree/share/garage_behavior_tree/environment/ament_prefix_path.sh
+-- Installing: /opt/avoidance_tools/install/garage_behavior_tree/share/garage_behavior_tree/environment/ament_prefix_path.dsv
+-- Installing: /opt/avoidance_tools/install/garage_behavior_tree/share/garage_behavior_tree/environment/path.sh
+-- Installing: /opt/avoidance_tools/install/garage_behavior_tree/share/garage_behavior_tree/environment/path.dsv
+-- Installing: /opt/avoidance_tools/install/garage_behavior_tree/share/garage_behavior_tree/local_setup.bash
+-- Installing: /opt/avoidance_tools/install/garage_behavior_tree/share/garage_behavior_tree/local_setup.sh
+-- Installing: /opt/avoidance_tools/install/garage_behavior_tree/share/garage_behavior_tree/local_setup.zsh
+-- Installing: /opt/avoidance_tools/install/garage_behavior_tree/share/garage_behavior_tree/local_setup.dsv
+-- Installing: /opt/avoidance_tools/install/garage_behavior_tree/share/garage_behavior_tree/package.dsv
+-- Installing: /opt/avoidance_tools/install/garage_behavior_tree/share/ament_index/resource_index/packages/garage_behavior_tree
+-- Installing: /opt/avoidance_tools/install/garage_behavior_tree/share/garage_behavior_tree/cmake/ament_cmake_export_include_directories-extras.cmake
+-- Installing: /opt/avoidance_tools/install/garage_behavior_tree/share/garage_behavior_tree/cmake/ament_cmake_export_libraries-extras.cmake
+-- Installing: /opt/avoidance_tools/install/garage_behavior_tree/share/garage_behavior_tree/cmake/ament_cmake_export_dependencies-extras.cmake
+-- Installing: /opt/avoidance_tools/install/garage_behavior_tree/share/garage_behavior_tree/cmake/garage_behavior_treeConfig.cmake
+-- Installing: /opt/avoidance_tools/install/garage_behavior_tree/share/garage_behavior_tree/cmake/garage_behavior_treeConfig-version.cmake
+-- Installing: /opt/avoidance_tools/install/garage_behavior_tree/share/garage_behavior_tree/package.xml

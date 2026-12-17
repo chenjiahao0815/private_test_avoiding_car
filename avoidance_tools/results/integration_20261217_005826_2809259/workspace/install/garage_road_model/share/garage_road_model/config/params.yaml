@@ -1,0 +1,11 @@
+/**:
+  ros__parameters:
+    # 用于向内选取定向参考点和判断中心线交汇（米），不限制向外寻找端边的距离。
+    centerline_end_tolerance: 0.5
+    collinear_tolerance: 0.05
+    corner_angle_rad: 0.9
+    piece_angle_rad: 0.5
+    # 发布点沿整条侧边的累计距离间隔（米）；额外保留所有原始侧边顶点。
+    output_sample_spacing: 0.5
+    generate_missing_centerlines: true  # 仅对没有已有中心线的通道拟合骨架
+    frame_id: map

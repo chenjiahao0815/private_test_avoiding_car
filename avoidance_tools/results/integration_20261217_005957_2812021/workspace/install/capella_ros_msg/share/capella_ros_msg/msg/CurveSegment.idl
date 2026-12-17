@@ -1,0 +1,30 @@
+// generated from rosidl_adapter/resource/msg.idl.em
+// with input from capella_ros_msg/msg/CurveSegment.msg
+// generated code does not contain a copyright notice
+
+#include "capella_ros_msg/msg/BSplineSegment.idl"
+#include "capella_ros_msg/msg/EllipseArcSegment.idl"
+#include "capella_ros_msg/msg/LineSegment.idl"
+
+module capella_ros_msg {
+  module msg {
+    module CurveSegment_Constants {
+      const uint8 LINE = 0;
+      const uint8 ELLIPSE_ARC = 1;
+      const uint8 B_SPLINE = 2;
+    };
+    struct CurveSegment {
+      uint8 type;
+
+      @verbatim (language="comment", text=
+        "是否为延伸段（true=预测/延伸部分，非实际点云检测结果）")
+      boolean is_virtual;
+
+      capella_ros_msg::msg::LineSegment line_segment;
+
+      capella_ros_msg::msg::EllipseArcSegment ellipse_arc_segment;
+
+      capella_ros_msg::msg::BSplineSegment bspline_segment;
+    };
+  };
+};

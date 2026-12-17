@@ -1,0 +1,22 @@
+// generated from rosidl_adapter/resource/msg.idl.em
+// with input from capella_ros_msg/msg/CrowdStatistics.msg
+// generated code does not contain a copyright notice
+
+
+module capella_ros_msg {
+  module msg {
+    struct CrowdStatistics {
+      @verbatim (language="comment", text=
+        "0表示前置摄像头，1表示后置摄像头")
+      int8 camera_id;
+
+      @verbatim (language="comment", text=
+        "人脸编号")
+      string face_uuid;
+
+      @verbatim (language="comment", text=
+        "True表示开始观看，False表示结束观看")
+      boolean start_end;
+    };
+  };
+};

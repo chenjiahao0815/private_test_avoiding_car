@@ -1,0 +1,982 @@
+[0.007s] Invoking command in '/opt/avoidance_tools/build/capella_ros_service_interfaces': CMAKE_PREFIX_PATH=/opt/ros/humble:${CMAKE_PREFIX_PATH} /usr/bin/cmake /opt/avoidance_tools/src/capella_msgs/capella_ros_service_interfaces -DBUILD_TESTING=OFF -DCMAKE_BUILD_TYPE=Release -DCMAKE_INSTALL_PREFIX=/opt/avoidance_tools/install/capella_ros_service_interfaces
+[0.154s] -- The C compiler identification is GNU 11.4.0
+[0.242s] -- The CXX compiler identification is GNU 11.4.0
+[0.251s] -- Detecting C compiler ABI info
+[0.307s] -- Detecting C compiler ABI info - done
+[0.311s] -- Check for working C compiler: /usr/bin/cc - skipped
+[0.311s] -- Detecting C compile features
+[0.312s] -- Detecting C compile features - done
+[0.314s] -- Detecting CXX compiler ABI info
+[0.366s] -- Detecting CXX compiler ABI info - done
+[0.370s] -- Check for working CXX compiler: /usr/bin/c++ - skipped
+[0.370s] -- Detecting CXX compile features
+[0.370s] -- Detecting CXX compile features - done
+[0.381s] -- Found ament_cmake: 1.3.10 (/opt/ros/humble/share/ament_cmake/cmake)
+[0.472s] -- Found Python3: /usr/bin/python3 (found version "3.10.12") found components: Interpreter 
+[0.547s] -- Found rosidl_default_generators: 1.2.0 (/opt/ros/humble/share/rosidl_default_generators/cmake)
+[0.551s] -- Using all available rosidl_typesupport_c: rosidl_typesupport_fastrtps_c;rosidl_typesupport_introspection_c
+[0.559s] -- Found rosidl_adapter: 3.1.5 (/opt/ros/humble/share/rosidl_adapter/cmake)
+[0.607s] -- Using all available rosidl_typesupport_cpp: rosidl_typesupport_fastrtps_cpp;rosidl_typesupport_introspection_cpp
+[0.636s] -- Found sensor_msgs: 4.2.4 (/opt/ros/humble/share/sensor_msgs/cmake)
+[0.678s] -- Found nav_msgs: 4.2.4 (/opt/ros/humble/share/nav_msgs/cmake)
+[0.980s] -- Found ament_cmake_ros: 0.10.0 (/opt/ros/humble/share/ament_cmake_ros/cmake)
+[1.156s] -- Using all available rosidl_typesupport_c: rosidl_typesupport_fastrtps_c;rosidl_typesupport_introspection_c
+[1.372s] -- Using all available rosidl_typesupport_cpp: rosidl_typesupport_fastrtps_cpp;rosidl_typesupport_introspection_cpp
+[1.386s] -- Found PythonInterp: /usr/bin/python3 (found suitable version "3.10.12", minimum required is "3.6") 
+[1.388s] -- Found python_cmake_module: 0.10.0 (/opt/ros/humble/share/python_cmake_module/cmake)
+[1.406s] -- Found PythonLibs: /usr/lib/x86_64-linux-gnu/libpython3.10.so (found suitable version "3.10.12", minimum required is "3.5") 
+[1.406s] -- Using PYTHON_EXECUTABLE: /usr/bin/python3
+[1.406s] -- Using PYTHON_INCLUDE_DIRS: /usr/include/python3.10
+[1.406s] -- Using PYTHON_LIBRARIES: /usr/lib/x86_64-linux-gnu/libpython3.10.so
+[1.419s] -- Found PythonExtra: .so  
+[1.476s] -- Configuring done
+[1.539s] -- Generating done
+[1.541s] -- Build files have been written to: /opt/avoidance_tools/build/capella_ros_service_interfaces
+[1.547s] Invoked command in '/opt/avoidance_tools/build/capella_ros_service_interfaces' returned '0': CMAKE_PREFIX_PATH=/opt/ros/humble:${CMAKE_PREFIX_PATH} /usr/bin/cmake /opt/avoidance_tools/src/capella_msgs/capella_ros_service_interfaces -DBUILD_TESTING=OFF -DCMAKE_BUILD_TYPE=Release -DCMAKE_INSTALL_PREFIX=/opt/avoidance_tools/install/capella_ros_service_interfaces
+[1.548s] Invoking command in '/opt/avoidance_tools/build/capella_ros_service_interfaces': CMAKE_PREFIX_PATH=/opt/ros/humble:${CMAKE_PREFIX_PATH} /usr/bin/cmake --build /opt/avoidance_tools/build/capella_ros_service_interfaces
+[1.581s] [  1%] Generating C code for ROS interfaces
+[1.587s] [  1%] Generating C++ code for ROS interfaces
+[3.146s] [  1%] Built target capella_ros_service_interfaces__cpp
+[3.165s] [  1%] Built target ament_cmake_python_copy_capella_ros_service_interfaces
+[3.207s] [  2%] Generating C++ type support dispatch for ROS interfaces
+[3.309s] [  2%] Building C object CMakeFiles/capella_ros_service_interfaces__rosidl_generator_c.dir/rosidl_generator_c/capella_ros_service_interfaces/srv/detail/switch_mode__functions.c.o
+[3.421s] [  3%] Building C object CMakeFiles/capella_ros_service_interfaces__rosidl_generator_c.dir/rosidl_generator_c/capella_ros_service_interfaces/srv/detail/switch_resolution__functions.c.o
+[3.494s] [  3%] Building C object CMakeFiles/capella_ros_service_interfaces__rosidl_generator_c.dir/rosidl_generator_c/capella_ros_service_interfaces/srv/detail/cartographer_mode__functions.c.o
+[3.570s] [  4%] Building C object CMakeFiles/capella_ros_service_interfaces__rosidl_generator_c.dir/rosidl_generator_c/capella_ros_service_interfaces/srv/detail/nav_launch_mode__functions.c.o
+[3.653s] [  4%] Building C object CMakeFiles/capella_ros_service_interfaces__rosidl_generator_c.dir/rosidl_generator_c/capella_ros_service_interfaces/srv/detail/stop_nav_and_carto__functions.c.o
+[3.729s] [  4%] Building C object CMakeFiles/capella_ros_service_interfaces__rosidl_generator_c.dir/rosidl_generator_c/capella_ros_service_interfaces/msg/detail/mission_status__functions.c.o
+[3.776s] [  5%] Building C object CMakeFiles/capella_ros_service_interfaces__rosidl_generator_c.dir/rosidl_generator_c/capella_ros_service_interfaces/msg/detail/rgb_camera_resolution__functions.c.o
+[3.821s] [  5%] Building C object CMakeFiles/capella_ros_service_interfaces__rosidl_generator_c.dir/rosidl_generator_c/capella_ros_service_interfaces/msg/detail/person_distance__functions.c.o
+[3.871s] [  6%] Building C object CMakeFiles/capella_ros_service_interfaces__rosidl_generator_c.dir/rosidl_generator_c/capella_ros_service_interfaces/msg/detail/compressed_occupancy_grid__functions.c.o
+[3.932s] [  6%] Building C object CMakeFiles/capella_ros_service_interfaces__rosidl_generator_c.dir/rosidl_generator_c/capella_ros_service_interfaces/msg/detail/irimage_data__functions.c.o
+[3.975s] [  6%] Building CXX object CMakeFiles/capella_ros_service_interfaces__rosidl_typesupport_cpp.dir/rosidl_typesupport_cpp/capella_ros_service_interfaces/srv/switch_mode__type_support.cpp.o
+[3.989s] [  7%] Building C object CMakeFiles/capella_ros_service_interfaces__rosidl_generator_c.dir/rosidl_generator_c/capella_ros_service_interfaces/msg/detail/irtemperature_data__functions.c.o
+[4.040s] [  7%] Building C object CMakeFiles/capella_ros_service_interfaces__rosidl_generator_c.dir/rosidl_generator_c/capella_ros_service_interfaces/msg/detail/irsdk_data__functions.c.o
+[4.098s] [  7%] Building C object CMakeFiles/capella_ros_service_interfaces__rosidl_generator_c.dir/rosidl_generator_c/capella_ros_service_interfaces/srv/detail/infrared_face_detection__functions.c.o
+[4.175s] [  8%] Building C object CMakeFiles/capella_ros_service_interfaces__rosidl_generator_c.dir/rosidl_generator_c/capella_ros_service_interfaces/msg/detail/charge_state__functions.c.o
+[4.202s] [  8%] Building CXX object CMakeFiles/capella_ros_service_interfaces__rosidl_typesupport_cpp.dir/rosidl_typesupport_cpp/capella_ros_service_interfaces/srv/switch_resolution__type_support.cpp.o
+[4.232s] [  8%] Building C object CMakeFiles/capella_ros_service_interfaces__rosidl_generator_c.dir/rosidl_generator_c/capella_ros_service_interfaces/msg/detail/irdetection_status__functions.c.o
+[4.281s] [  9%] Building C object CMakeFiles/capella_ros_service_interfaces__rosidl_generator_c.dir/rosidl_generator_c/capella_ros_service_interfaces/msg/detail/charge_marker_visible__functions.c.o
+[4.336s] [  9%] Building C object CMakeFiles/capella_ros_service_interfaces__rosidl_generator_c.dir/rosidl_generator_c/capella_ros_service_interfaces/msg/detail/hazard_detection__functions.c.o
+[4.357s] [ 10%] Building CXX object CMakeFiles/capella_ros_service_interfaces__rosidl_typesupport_cpp.dir/rosidl_typesupport_cpp/capella_ros_service_interfaces/srv/cartographer_mode__type_support.cpp.o
+[4.394s] [ 11%] Building C object CMakeFiles/capella_ros_service_interfaces__rosidl_generator_c.dir/rosidl_generator_c/capella_ros_service_interfaces/msg/detail/hazard_detection_vector__functions.c.o
+[4.445s] [ 11%] Building C object CMakeFiles/capella_ros_service_interfaces__rosidl_generator_c.dir/rosidl_generator_c/capella_ros_service_interfaces/msg/detail/sensor_data_status__functions.c.o
+[4.499s] [ 11%] Building C object CMakeFiles/capella_ros_service_interfaces__rosidl_generator_c.dir/rosidl_generator_c/capella_ros_service_interfaces/action/detail/undock__functions.c.o
+[4.511s] [ 11%] Building CXX object CMakeFiles/capella_ros_service_interfaces__rosidl_typesupport_cpp.dir/rosidl_typesupport_cpp/capella_ros_service_interfaces/srv/nav_launch_mode__type_support.cpp.o
+[4.662s] [ 12%] Building CXX object CMakeFiles/capella_ros_service_interfaces__rosidl_typesupport_cpp.dir/rosidl_typesupport_cpp/capella_ros_service_interfaces/srv/stop_nav_and_carto__type_support.cpp.o
+[4.729s] [ 13%] Building C object CMakeFiles/capella_ros_service_interfaces__rosidl_generator_c.dir/rosidl_generator_c/capella_ros_service_interfaces/srv/detail/is_in_charger_range__functions.c.o
+[4.799s] [ 13%] Building C object CMakeFiles/capella_ros_service_interfaces__rosidl_generator_c.dir/rosidl_generator_c/capella_ros_service_interfaces/srv/detail/start_detect_apriltag__functions.c.o
+[4.807s] [ 13%] Building CXX object CMakeFiles/capella_ros_service_interfaces__rosidl_typesupport_cpp.dir/rosidl_typesupport_cpp/capella_ros_service_interfaces/msg/mission_status__type_support.cpp.o
+[4.868s] [ 14%] Building C object CMakeFiles/capella_ros_service_interfaces__rosidl_generator_c.dir/rosidl_generator_c/capella_ros_service_interfaces/srv/detail/stop_detect_apriltag__functions.c.o
+[4.936s] [ 14%] Building C object CMakeFiles/capella_ros_service_interfaces__rosidl_generator_c.dir/rosidl_generator_c/capella_ros_service_interfaces/srv/detail/get_detect_apriltag_status__functions.c.o
+[4.948s] [ 15%] Building CXX object CMakeFiles/capella_ros_service_interfaces__rosidl_typesupport_cpp.dir/rosidl_typesupport_cpp/capella_ros_service_interfaces/msg/rgb_camera_resolution__type_support.cpp.o
+[5.003s] [ 16%] Building C object CMakeFiles/capella_ros_service_interfaces__rosidl_generator_c.dir/rosidl_generator_c/capella_ros_service_interfaces/srv/detail/charge_start__functions.c.o
+[5.073s] [ 16%] Building C object CMakeFiles/capella_ros_service_interfaces__rosidl_generator_c.dir/rosidl_generator_c/capella_ros_service_interfaces/srv/detail/dock_start__functions.c.o
+[5.089s] [ 16%] Building CXX object CMakeFiles/capella_ros_service_interfaces__rosidl_typesupport_cpp.dir/rosidl_typesupport_cpp/capella_ros_service_interfaces/msg/person_distance__type_support.cpp.o
+[5.151s] [ 16%] Linking C shared library libcapella_ros_service_interfaces__rosidl_generator_c.so
+[5.185s] [ 16%] Built target capella_ros_service_interfaces__rosidl_generator_c
+[5.193s] [ 17%] Generating C++ type support for eProsima Fast-RTPS
+[5.237s] [ 17%] Building CXX object CMakeFiles/capella_ros_service_interfaces__rosidl_typesupport_cpp.dir/rosidl_typesupport_cpp/capella_ros_service_interfaces/msg/compressed_occupancy_grid__type_support.cpp.o
+[5.402s] [ 18%] Building CXX object CMakeFiles/capella_ros_service_interfaces__rosidl_typesupport_cpp.dir/rosidl_typesupport_cpp/capella_ros_service_interfaces/msg/irimage_data__type_support.cpp.o
+[5.555s] [ 18%] Building CXX object CMakeFiles/capella_ros_service_interfaces__rosidl_typesupport_cpp.dir/rosidl_typesupport_cpp/capella_ros_service_interfaces/msg/irtemperature_data__type_support.cpp.o
+[5.723s] [ 19%] Building CXX object CMakeFiles/capella_ros_service_interfaces__rosidl_typesupport_cpp.dir/rosidl_typesupport_cpp/capella_ros_service_interfaces/msg/irsdk_data__type_support.cpp.o
+[5.886s] [ 19%] Building CXX object CMakeFiles/capella_ros_service_interfaces__rosidl_typesupport_cpp.dir/rosidl_typesupport_cpp/capella_ros_service_interfaces/srv/infrared_face_detection__type_support.cpp.o
+[6.056s] [ 20%] Building CXX object CMakeFiles/capella_ros_service_interfaces__rosidl_typesupport_cpp.dir/rosidl_typesupport_cpp/capella_ros_service_interfaces/msg/charge_state__type_support.cpp.o
+[6.221s] [ 20%] Building CXX object CMakeFiles/capella_ros_service_interfaces__rosidl_typesupport_cpp.dir/rosidl_typesupport_cpp/capella_ros_service_interfaces/msg/irdetection_status__type_support.cpp.o
+[6.382s] [ 21%] Building CXX object CMakeFiles/capella_ros_service_interfaces__rosidl_typesupport_cpp.dir/rosidl_typesupport_cpp/capella_ros_service_interfaces/msg/charge_marker_visible__type_support.cpp.o
+[6.435s] [ 21%] Building CXX object CMakeFiles/capella_ros_service_interfaces__rosidl_typesupport_fastrtps_cpp.dir/rosidl_typesupport_fastrtps_cpp/capella_ros_service_interfaces/srv/detail/dds_fastrtps/switch_mode__type_support.cpp.o
+[6.539s] [ 21%] Building CXX object CMakeFiles/capella_ros_service_interfaces__rosidl_typesupport_cpp.dir/rosidl_typesupport_cpp/capella_ros_service_interfaces/msg/hazard_detection__type_support.cpp.o
+[6.719s] [ 21%] Building CXX object CMakeFiles/capella_ros_service_interfaces__rosidl_typesupport_cpp.dir/rosidl_typesupport_cpp/capella_ros_service_interfaces/msg/hazard_detection_vector__type_support.cpp.o
+[6.726s] [ 22%] Building CXX object CMakeFiles/capella_ros_service_interfaces__rosidl_typesupport_fastrtps_cpp.dir/rosidl_typesupport_fastrtps_cpp/capella_ros_service_interfaces/srv/detail/dds_fastrtps/switch_resolution__type_support.cpp.o
+[6.886s] [ 23%] Building CXX object CMakeFiles/capella_ros_service_interfaces__rosidl_typesupport_cpp.dir/rosidl_typesupport_cpp/capella_ros_service_interfaces/msg/sensor_data_status__type_support.cpp.o
+[6.980s] [ 23%] Building CXX object CMakeFiles/capella_ros_service_interfaces__rosidl_typesupport_fastrtps_cpp.dir/rosidl_typesupport_fastrtps_cpp/capella_ros_service_interfaces/srv/detail/dds_fastrtps/cartographer_mode__type_support.cpp.o
+[7.059s] [ 23%] Building CXX object CMakeFiles/capella_ros_service_interfaces__rosidl_typesupport_cpp.dir/rosidl_typesupport_cpp/capella_ros_service_interfaces/action/undock__type_support.cpp.o
+[7.243s] [ 23%] Building CXX object CMakeFiles/capella_ros_service_interfaces__rosidl_typesupport_fastrtps_cpp.dir/rosidl_typesupport_fastrtps_cpp/capella_ros_service_interfaces/srv/detail/dds_fastrtps/nav_launch_mode__type_support.cpp.o
+[7.368s] [ 24%] Building CXX object CMakeFiles/capella_ros_service_interfaces__rosidl_typesupport_cpp.dir/rosidl_typesupport_cpp/capella_ros_service_interfaces/srv/is_in_charger_range__type_support.cpp.o
+[7.543s] [ 24%] Building CXX object CMakeFiles/capella_ros_service_interfaces__rosidl_typesupport_cpp.dir/rosidl_typesupport_cpp/capella_ros_service_interfaces/srv/start_detect_apriltag__type_support.cpp.o
+[7.570s] [ 25%] Building CXX object CMakeFiles/capella_ros_service_interfaces__rosidl_typesupport_fastrtps_cpp.dir/rosidl_typesupport_fastrtps_cpp/capella_ros_service_interfaces/srv/detail/dds_fastrtps/stop_nav_and_carto__type_support.cpp.o
+[7.702s] [ 26%] Building CXX object CMakeFiles/capella_ros_service_interfaces__rosidl_typesupport_cpp.dir/rosidl_typesupport_cpp/capella_ros_service_interfaces/srv/stop_detect_apriltag__type_support.cpp.o
+[7.819s] [ 26%] Building CXX object CMakeFiles/capella_ros_service_interfaces__rosidl_typesupport_fastrtps_cpp.dir/rosidl_typesupport_fastrtps_cpp/capella_ros_service_interfaces/msg/detail/dds_fastrtps/mission_status__type_support.cpp.o
+[7.865s] [ 26%] Building CXX object CMakeFiles/capella_ros_service_interfaces__rosidl_typesupport_cpp.dir/rosidl_typesupport_cpp/capella_ros_service_interfaces/srv/get_detect_apriltag_status__type_support.cpp.o
+[8.020s] [ 26%] Building CXX object CMakeFiles/capella_ros_service_interfaces__rosidl_typesupport_cpp.dir/rosidl_typesupport_cpp/capella_ros_service_interfaces/srv/charge_start__type_support.cpp.o
+[8.047s] [ 27%] Building CXX object CMakeFiles/capella_ros_service_interfaces__rosidl_typesupport_fastrtps_cpp.dir/rosidl_typesupport_fastrtps_cpp/capella_ros_service_interfaces/msg/detail/dds_fastrtps/rgb_camera_resolution__type_support.cpp.o
+[8.189s] [ 28%] Building CXX object CMakeFiles/capella_ros_service_interfaces__rosidl_typesupport_cpp.dir/rosidl_typesupport_cpp/capella_ros_service_interfaces/srv/dock_start__type_support.cpp.o
+[8.289s] [ 28%] Building CXX object CMakeFiles/capella_ros_service_interfaces__rosidl_typesupport_fastrtps_cpp.dir/rosidl_typesupport_fastrtps_cpp/capella_ros_service_interfaces/msg/detail/dds_fastrtps/person_distance__type_support.cpp.o
+[8.347s] [ 28%] Linking CXX shared library libcapella_ros_service_interfaces__rosidl_typesupport_cpp.so
+[8.377s] [ 28%] Built target capella_ros_service_interfaces__rosidl_typesupport_cpp
+[8.384s] [ 29%] Generating C++ introspection for ROS interfaces
+[8.524s] [ 30%] Building CXX object CMakeFiles/capella_ros_service_interfaces__rosidl_typesupport_fastrtps_cpp.dir/rosidl_typesupport_fastrtps_cpp/capella_ros_service_interfaces/msg/detail/dds_fastrtps/compressed_occupancy_grid__type_support.cpp.o
+[8.789s] [ 30%] Building CXX object CMakeFiles/capella_ros_service_interfaces__rosidl_typesupport_fastrtps_cpp.dir/rosidl_typesupport_fastrtps_cpp/capella_ros_service_interfaces/msg/detail/dds_fastrtps/irimage_data__type_support.cpp.o
+[9.080s] [ 30%] Building CXX object CMakeFiles/capella_ros_service_interfaces__rosidl_typesupport_fastrtps_cpp.dir/rosidl_typesupport_fastrtps_cpp/capella_ros_service_interfaces/msg/detail/dds_fastrtps/irtemperature_data__type_support.cpp.o
+[9.315s] [ 31%] Building CXX object CMakeFiles/capella_ros_service_interfaces__rosidl_typesupport_fastrtps_cpp.dir/rosidl_typesupport_fastrtps_cpp/capella_ros_service_interfaces/msg/detail/dds_fastrtps/irsdk_data__type_support.cpp.o
+[9.453s] [ 31%] Building CXX object CMakeFiles/capella_ros_service_interfaces__rosidl_typesupport_introspection_cpp.dir/rosidl_typesupport_introspection_cpp/capella_ros_service_interfaces/srv/detail/switch_mode__type_support.cpp.o
+[9.570s] [ 31%] Building CXX object CMakeFiles/capella_ros_service_interfaces__rosidl_typesupport_fastrtps_cpp.dir/rosidl_typesupport_fastrtps_cpp/capella_ros_service_interfaces/srv/detail/dds_fastrtps/infrared_face_detection__type_support.cpp.o
+[9.663s] [ 32%] Building CXX object CMakeFiles/capella_ros_service_interfaces__rosidl_typesupport_introspection_cpp.dir/rosidl_typesupport_introspection_cpp/capella_ros_service_interfaces/srv/detail/switch_resolution__type_support.cpp.o
+[9.792s] [ 33%] Building CXX object CMakeFiles/capella_ros_service_interfaces__rosidl_typesupport_fastrtps_cpp.dir/rosidl_typesupport_fastrtps_cpp/capella_ros_service_interfaces/msg/detail/dds_fastrtps/charge_state__type_support.cpp.o
+[9.870s] [ 33%] Building CXX object CMakeFiles/capella_ros_service_interfaces__rosidl_typesupport_introspection_cpp.dir/rosidl_typesupport_introspection_cpp/capella_ros_service_interfaces/srv/detail/cartographer_mode__type_support.cpp.o
+[10.054s] [ 33%] Building CXX object CMakeFiles/capella_ros_service_interfaces__rosidl_typesupport_fastrtps_cpp.dir/rosidl_typesupport_fastrtps_cpp/capella_ros_service_interfaces/msg/detail/dds_fastrtps/irdetection_status__type_support.cpp.o
+[10.092s] [ 34%] Building CXX object CMakeFiles/capella_ros_service_interfaces__rosidl_typesupport_introspection_cpp.dir/rosidl_typesupport_introspection_cpp/capella_ros_service_interfaces/srv/detail/nav_launch_mode__type_support.cpp.o
+[10.258s] [ 35%] Building CXX object CMakeFiles/capella_ros_service_interfaces__rosidl_typesupport_fastrtps_cpp.dir/rosidl_typesupport_fastrtps_cpp/capella_ros_service_interfaces/msg/detail/dds_fastrtps/charge_marker_visible__type_support.cpp.o
+[10.320s] [ 35%] Building CXX object CMakeFiles/capella_ros_service_interfaces__rosidl_typesupport_introspection_cpp.dir/rosidl_typesupport_introspection_cpp/capella_ros_service_interfaces/srv/detail/stop_nav_and_carto__type_support.cpp.o
+[10.472s] [ 35%] Building CXX object CMakeFiles/capella_ros_service_interfaces__rosidl_typesupport_fastrtps_cpp.dir/rosidl_typesupport_fastrtps_cpp/capella_ros_service_interfaces/msg/detail/dds_fastrtps/hazard_detection__type_support.cpp.o
+[10.522s] [ 35%] Building CXX object CMakeFiles/capella_ros_service_interfaces__rosidl_typesupport_introspection_cpp.dir/rosidl_typesupport_introspection_cpp/capella_ros_service_interfaces/msg/detail/mission_status__type_support.cpp.o
+[10.688s] [ 35%] Building CXX object CMakeFiles/capella_ros_service_interfaces__rosidl_typesupport_fastrtps_cpp.dir/rosidl_typesupport_fastrtps_cpp/capella_ros_service_interfaces/msg/detail/dds_fastrtps/hazard_detection_vector__type_support.cpp.o
+[10.726s] [ 36%] Building CXX object CMakeFiles/capella_ros_service_interfaces__rosidl_typesupport_introspection_cpp.dir/rosidl_typesupport_introspection_cpp/capella_ros_service_interfaces/msg/detail/rgb_camera_resolution__type_support.cpp.o
+[10.937s] [ 36%] Building CXX object CMakeFiles/capella_ros_service_interfaces__rosidl_typesupport_introspection_cpp.dir/rosidl_typesupport_introspection_cpp/capella_ros_service_interfaces/msg/detail/person_distance__type_support.cpp.o
+[10.958s] [ 37%] Building CXX object CMakeFiles/capella_ros_service_interfaces__rosidl_typesupport_fastrtps_cpp.dir/rosidl_typesupport_fastrtps_cpp/capella_ros_service_interfaces/msg/detail/dds_fastrtps/sensor_data_status__type_support.cpp.o
+[11.145s] [ 38%] Building CXX object CMakeFiles/capella_ros_service_interfaces__rosidl_typesupport_introspection_cpp.dir/rosidl_typesupport_introspection_cpp/capella_ros_service_interfaces/msg/detail/compressed_occupancy_grid__type_support.cpp.o
+[11.202s] [ 38%] Building CXX object CMakeFiles/capella_ros_service_interfaces__rosidl_typesupport_fastrtps_cpp.dir/rosidl_typesupport_fastrtps_cpp/capella_ros_service_interfaces/action/detail/dds_fastrtps/undock__type_support.cpp.o
+[11.396s] [ 38%] Building CXX object CMakeFiles/capella_ros_service_interfaces__rosidl_typesupport_introspection_cpp.dir/rosidl_typesupport_introspection_cpp/capella_ros_service_interfaces/msg/detail/irimage_data__type_support.cpp.o
+[11.584s] [ 39%] Building CXX object CMakeFiles/capella_ros_service_interfaces__rosidl_typesupport_fastrtps_cpp.dir/rosidl_typesupport_fastrtps_cpp/capella_ros_service_interfaces/srv/detail/dds_fastrtps/is_in_charger_range__type_support.cpp.o
+[11.698s] [ 40%] Building CXX object CMakeFiles/capella_ros_service_interfaces__rosidl_typesupport_introspection_cpp.dir/rosidl_typesupport_introspection_cpp/capella_ros_service_interfaces/msg/detail/irtemperature_data__type_support.cpp.o
+[11.830s] [ 40%] Building CXX object CMakeFiles/capella_ros_service_interfaces__rosidl_typesupport_fastrtps_cpp.dir/rosidl_typesupport_fastrtps_cpp/capella_ros_service_interfaces/srv/detail/dds_fastrtps/start_detect_apriltag__type_support.cpp.o
+[11.909s] [ 40%] Building CXX object CMakeFiles/capella_ros_service_interfaces__rosidl_typesupport_introspection_cpp.dir/rosidl_typesupport_introspection_cpp/capella_ros_service_interfaces/msg/detail/irsdk_data__type_support.cpp.o
+[12.052s] [ 41%] Building CXX object CMakeFiles/capella_ros_service_interfaces__rosidl_typesupport_fastrtps_cpp.dir/rosidl_typesupport_fastrtps_cpp/capella_ros_service_interfaces/srv/detail/dds_fastrtps/stop_detect_apriltag__type_support.cpp.o
+[12.143s] [ 41%] Building CXX object CMakeFiles/capella_ros_service_interfaces__rosidl_typesupport_introspection_cpp.dir/rosidl_typesupport_introspection_cpp/capella_ros_service_interfaces/srv/detail/infrared_face_detection__type_support.cpp.o
+[12.279s] [ 41%] Building CXX object CMakeFiles/capella_ros_service_interfaces__rosidl_typesupport_fastrtps_cpp.dir/rosidl_typesupport_fastrtps_cpp/capella_ros_service_interfaces/srv/detail/dds_fastrtps/get_detect_apriltag_status__type_support.cpp.o
+[12.353s] [ 42%] Building CXX object CMakeFiles/capella_ros_service_interfaces__rosidl_typesupport_introspection_cpp.dir/rosidl_typesupport_introspection_cpp/capella_ros_service_interfaces/msg/detail/charge_state__type_support.cpp.o
+[12.511s] [ 43%] Building CXX object CMakeFiles/capella_ros_service_interfaces__rosidl_typesupport_fastrtps_cpp.dir/rosidl_typesupport_fastrtps_cpp/capella_ros_service_interfaces/srv/detail/dds_fastrtps/charge_start__type_support.cpp.o
+[12.564s] [ 43%] Building CXX object CMakeFiles/capella_ros_service_interfaces__rosidl_typesupport_introspection_cpp.dir/rosidl_typesupport_introspection_cpp/capella_ros_service_interfaces/msg/detail/irdetection_status__type_support.cpp.o
+[12.749s] [ 43%] Building CXX object CMakeFiles/capella_ros_service_interfaces__rosidl_typesupport_fastrtps_cpp.dir/rosidl_typesupport_fastrtps_cpp/capella_ros_service_interfaces/srv/detail/dds_fastrtps/dock_start__type_support.cpp.o
+[12.767s] [ 44%] Building CXX object CMakeFiles/capella_ros_service_interfaces__rosidl_typesupport_introspection_cpp.dir/rosidl_typesupport_introspection_cpp/capella_ros_service_interfaces/msg/detail/charge_marker_visible__type_support.cpp.o
+[12.965s] [ 44%] Building CXX object CMakeFiles/capella_ros_service_interfaces__rosidl_typesupport_introspection_cpp.dir/rosidl_typesupport_introspection_cpp/capella_ros_service_interfaces/msg/detail/hazard_detection__type_support.cpp.o
+[13.002s] [ 44%] Linking CXX shared library libcapella_ros_service_interfaces__rosidl_typesupport_fastrtps_cpp.so
+[13.056s] [ 44%] Built target capella_ros_service_interfaces__rosidl_typesupport_fastrtps_cpp
+[13.170s] [ 45%] Building CXX object CMakeFiles/capella_ros_service_interfaces__rosidl_typesupport_introspection_cpp.dir/rosidl_typesupport_introspection_cpp/capella_ros_service_interfaces/msg/detail/hazard_detection_vector__type_support.cpp.o
+[13.186s] running egg_info
+[13.187s] creating capella_ros_service_interfaces.egg-info
+[13.187s] writing capella_ros_service_interfaces.egg-info/PKG-INFO
+[13.188s] writing dependency_links to capella_ros_service_interfaces.egg-info/dependency_links.txt
+[13.188s] writing top-level names to capella_ros_service_interfaces.egg-info/top_level.txt
+[13.188s] writing manifest file 'capella_ros_service_interfaces.egg-info/SOURCES.txt'
+[13.189s] reading manifest file 'capella_ros_service_interfaces.egg-info/SOURCES.txt'
+[13.190s] writing manifest file 'capella_ros_service_interfaces.egg-info/SOURCES.txt'
+[13.205s] [ 45%] Built target ament_cmake_python_build_capella_ros_service_interfaces_egg
+[13.210s] [ 45%] Building CXX object CMakeFiles/capella_ros_service_interfaces__rosidl_typesupport_introspection_cpp.dir/rosidl_typesupport_introspection_cpp/capella_ros_service_interfaces/msg/detail/sensor_data_status__type_support.cpp.o
+[13.415s] [ 45%] Building CXX object CMakeFiles/capella_ros_service_interfaces__rosidl_typesupport_introspection_cpp.dir/rosidl_typesupport_introspection_cpp/capella_ros_service_interfaces/action/detail/undock__type_support.cpp.o
+[13.433s] [ 46%] Building CXX object CMakeFiles/capella_ros_service_interfaces__rosidl_typesupport_introspection_cpp.dir/rosidl_typesupport_introspection_cpp/capella_ros_service_interfaces/srv/detail/is_in_charger_range__type_support.cpp.o
+[13.638s] [ 46%] Building CXX object CMakeFiles/capella_ros_service_interfaces__rosidl_typesupport_introspection_cpp.dir/rosidl_typesupport_introspection_cpp/capella_ros_service_interfaces/srv/detail/start_detect_apriltag__type_support.cpp.o
+[13.746s] [ 47%] Building CXX object CMakeFiles/capella_ros_service_interfaces__rosidl_typesupport_introspection_cpp.dir/rosidl_typesupport_introspection_cpp/capella_ros_service_interfaces/srv/detail/stop_detect_apriltag__type_support.cpp.o
+[13.847s] [ 47%] Building CXX object CMakeFiles/capella_ros_service_interfaces__rosidl_typesupport_introspection_cpp.dir/rosidl_typesupport_introspection_cpp/capella_ros_service_interfaces/srv/detail/get_detect_apriltag_status__type_support.cpp.o
+[13.948s] [ 48%] Building CXX object CMakeFiles/capella_ros_service_interfaces__rosidl_typesupport_introspection_cpp.dir/rosidl_typesupport_introspection_cpp/capella_ros_service_interfaces/srv/detail/charge_start__type_support.cpp.o
+[14.058s] [ 48%] Building CXX object CMakeFiles/capella_ros_service_interfaces__rosidl_typesupport_introspection_cpp.dir/rosidl_typesupport_introspection_cpp/capella_ros_service_interfaces/srv/detail/dock_start__type_support.cpp.o
+[14.161s] [ 49%] Generating C type support for eProsima Fast-RTPS
+[14.284s] [ 50%] Linking CXX shared library libcapella_ros_service_interfaces__rosidl_typesupport_introspection_cpp.so
+[14.340s] [ 50%] Built target capella_ros_service_interfaces__rosidl_typesupport_introspection_cpp
+[14.348s] [ 51%] Generating C introspection for ROS interfaces
+[15.337s] [ 51%] Building CXX object CMakeFiles/capella_ros_service_interfaces__rosidl_typesupport_fastrtps_c.dir/rosidl_typesupport_fastrtps_c/capella_ros_service_interfaces/srv/detail/switch_mode__type_support_c.cpp.o
+[15.442s] [ 51%] Building C object CMakeFiles/capella_ros_service_interfaces__rosidl_typesupport_introspection_c.dir/rosidl_typesupport_introspection_c/capella_ros_service_interfaces/srv/detail/switch_mode__type_support.c.o
+[15.469s] [ 52%] Building C object CMakeFiles/capella_ros_service_interfaces__rosidl_typesupport_introspection_c.dir/rosidl_typesupport_introspection_c/capella_ros_service_interfaces/srv/detail/switch_resolution__type_support.c.o
+[15.494s] [ 52%] Building C object CMakeFiles/capella_ros_service_interfaces__rosidl_typesupport_introspection_c.dir/rosidl_typesupport_introspection_c/capella_ros_service_interfaces/srv/detail/cartographer_mode__type_support.c.o
+[15.519s] [ 53%] Building C object CMakeFiles/capella_ros_service_interfaces__rosidl_typesupport_introspection_c.dir/rosidl_typesupport_introspection_c/capella_ros_service_interfaces/srv/detail/nav_launch_mode__type_support.c.o
+[15.534s] [ 54%] Building CXX object CMakeFiles/capella_ros_service_interfaces__rosidl_typesupport_fastrtps_c.dir/rosidl_typesupport_fastrtps_c/capella_ros_service_interfaces/srv/detail/switch_resolution__type_support_c.cpp.o
+[15.548s] [ 54%] Building C object CMakeFiles/capella_ros_service_interfaces__rosidl_typesupport_introspection_c.dir/rosidl_typesupport_introspection_c/capella_ros_service_interfaces/srv/detail/stop_nav_and_carto__type_support.c.o
+[15.574s] [ 54%] Building C object CMakeFiles/capella_ros_service_interfaces__rosidl_typesupport_introspection_c.dir/rosidl_typesupport_introspection_c/capella_ros_service_interfaces/msg/detail/mission_status__type_support.c.o
+[15.595s] [ 55%] Building C object CMakeFiles/capella_ros_service_interfaces__rosidl_typesupport_introspection_c.dir/rosidl_typesupport_introspection_c/capella_ros_service_interfaces/msg/detail/rgb_camera_resolution__type_support.c.o
+[15.617s] [ 55%] Building C object CMakeFiles/capella_ros_service_interfaces__rosidl_typesupport_introspection_c.dir/rosidl_typesupport_introspection_c/capella_ros_service_interfaces/msg/detail/person_distance__type_support.c.o
+[15.638s] [ 56%] Building C object CMakeFiles/capella_ros_service_interfaces__rosidl_typesupport_introspection_c.dir/rosidl_typesupport_introspection_c/capella_ros_service_interfaces/msg/detail/compressed_occupancy_grid__type_support.c.o
+[15.668s] [ 56%] Building C object CMakeFiles/capella_ros_service_interfaces__rosidl_typesupport_introspection_c.dir/rosidl_typesupport_introspection_c/capella_ros_service_interfaces/msg/detail/irimage_data__type_support.c.o
+[15.698s] [ 57%] Building C object CMakeFiles/capella_ros_service_interfaces__rosidl_typesupport_introspection_c.dir/rosidl_typesupport_introspection_c/capella_ros_service_interfaces/msg/detail/irtemperature_data__type_support.c.o
+[15.720s] [ 57%] Building C object CMakeFiles/capella_ros_service_interfaces__rosidl_typesupport_introspection_c.dir/rosidl_typesupport_introspection_c/capella_ros_service_interfaces/msg/detail/irsdk_data__type_support.c.o
+[15.727s] [ 57%] Building CXX object CMakeFiles/capella_ros_service_interfaces__rosidl_typesupport_fastrtps_c.dir/rosidl_typesupport_fastrtps_c/capella_ros_service_interfaces/srv/detail/cartographer_mode__type_support_c.cpp.o
+[15.746s] [ 57%] Building C object CMakeFiles/capella_ros_service_interfaces__rosidl_typesupport_introspection_c.dir/rosidl_typesupport_introspection_c/capella_ros_service_interfaces/srv/detail/infrared_face_detection__type_support.c.o
+[15.771s] [ 58%] Building C object CMakeFiles/capella_ros_service_interfaces__rosidl_typesupport_introspection_c.dir/rosidl_typesupport_introspection_c/capella_ros_service_interfaces/msg/detail/charge_state__type_support.c.o
+[15.793s] [ 58%] Building C object CMakeFiles/capella_ros_service_interfaces__rosidl_typesupport_introspection_c.dir/rosidl_typesupport_introspection_c/capella_ros_service_interfaces/msg/detail/irdetection_status__type_support.c.o
+[15.815s] [ 59%] Building C object CMakeFiles/capella_ros_service_interfaces__rosidl_typesupport_introspection_c.dir/rosidl_typesupport_introspection_c/capella_ros_service_interfaces/msg/detail/charge_marker_visible__type_support.c.o
+[15.836s] [ 59%] Building C object CMakeFiles/capella_ros_service_interfaces__rosidl_typesupport_introspection_c.dir/rosidl_typesupport_introspection_c/capella_ros_service_interfaces/msg/detail/hazard_detection__type_support.c.o
+[15.860s] [ 60%] Building C object CMakeFiles/capella_ros_service_interfaces__rosidl_typesupport_introspection_c.dir/rosidl_typesupport_introspection_c/capella_ros_service_interfaces/msg/detail/hazard_detection_vector__type_support.c.o
+[15.890s] [ 60%] Building C object CMakeFiles/capella_ros_service_interfaces__rosidl_typesupport_introspection_c.dir/rosidl_typesupport_introspection_c/capella_ros_service_interfaces/msg/detail/sensor_data_status__type_support.c.o
+[15.915s] [ 60%] Building C object CMakeFiles/capella_ros_service_interfaces__rosidl_typesupport_introspection_c.dir/rosidl_typesupport_introspection_c/capella_ros_service_interfaces/action/detail/undock__type_support.c.o
+[15.925s] [ 60%] Building CXX object CMakeFiles/capella_ros_service_interfaces__rosidl_typesupport_fastrtps_c.dir/rosidl_typesupport_fastrtps_c/capella_ros_service_interfaces/srv/detail/nav_launch_mode__type_support_c.cpp.o
+[15.957s] [ 61%] Building C object CMakeFiles/capella_ros_service_interfaces__rosidl_typesupport_introspection_c.dir/rosidl_typesupport_introspection_c/capella_ros_service_interfaces/srv/detail/is_in_charger_range__type_support.c.o
+[15.987s] [ 61%] Building C object CMakeFiles/capella_ros_service_interfaces__rosidl_typesupport_introspection_c.dir/rosidl_typesupport_introspection_c/capella_ros_service_interfaces/srv/detail/start_detect_apriltag__type_support.c.o
+[16.011s] [ 62%] Building C object CMakeFiles/capella_ros_service_interfaces__rosidl_typesupport_introspection_c.dir/rosidl_typesupport_introspection_c/capella_ros_service_interfaces/srv/detail/stop_detect_apriltag__type_support.c.o
+[16.036s] [ 62%] Building C object CMakeFiles/capella_ros_service_interfaces__rosidl_typesupport_introspection_c.dir/rosidl_typesupport_introspection_c/capella_ros_service_interfaces/srv/detail/get_detect_apriltag_status__type_support.c.o
+[16.060s] [ 63%] Building C object CMakeFiles/capella_ros_service_interfaces__rosidl_typesupport_introspection_c.dir/rosidl_typesupport_introspection_c/capella_ros_service_interfaces/srv/detail/charge_start__type_support.c.o
+[16.085s] [ 63%] Building C object CMakeFiles/capella_ros_service_interfaces__rosidl_typesupport_introspection_c.dir/rosidl_typesupport_introspection_c/capella_ros_service_interfaces/srv/detail/dock_start__type_support.c.o
+[16.111s] [ 64%] Linking C shared library libcapella_ros_service_interfaces__rosidl_typesupport_introspection_c.so
+[16.140s] [ 64%] Built target capella_ros_service_interfaces__rosidl_typesupport_introspection_c
+[16.144s] [ 65%] Building CXX object CMakeFiles/capella_ros_service_interfaces__rosidl_typesupport_fastrtps_c.dir/rosidl_typesupport_fastrtps_c/capella_ros_service_interfaces/srv/detail/stop_nav_and_carto__type_support_c.cpp.o
+[16.147s] [ 66%] Generating C type support dispatch for ROS interfaces
+[16.342s] [ 66%] Building CXX object CMakeFiles/capella_ros_service_interfaces__rosidl_typesupport_fastrtps_c.dir/rosidl_typesupport_fastrtps_c/capella_ros_service_interfaces/msg/detail/mission_status__type_support_c.cpp.o
+[16.531s] [ 67%] Building CXX object CMakeFiles/capella_ros_service_interfaces__rosidl_typesupport_fastrtps_c.dir/rosidl_typesupport_fastrtps_c/capella_ros_service_interfaces/msg/detail/rgb_camera_resolution__type_support_c.cpp.o
+[16.708s] [ 67%] Building CXX object CMakeFiles/capella_ros_service_interfaces__rosidl_typesupport_fastrtps_c.dir/rosidl_typesupport_fastrtps_c/capella_ros_service_interfaces/msg/detail/person_distance__type_support_c.cpp.o
+[16.886s] [ 68%] Building CXX object CMakeFiles/capella_ros_service_interfaces__rosidl_typesupport_fastrtps_c.dir/rosidl_typesupport_fastrtps_c/capella_ros_service_interfaces/msg/detail/compressed_occupancy_grid__type_support_c.cpp.o
+[16.921s] [ 68%] Building CXX object CMakeFiles/capella_ros_service_interfaces__rosidl_typesupport_c.dir/rosidl_typesupport_c/capella_ros_service_interfaces/srv/switch_mode__type_support.cpp.o
+[16.942s] [ 68%] Building CXX object CMakeFiles/capella_ros_service_interfaces__rosidl_typesupport_c.dir/rosidl_typesupport_c/capella_ros_service_interfaces/srv/switch_resolution__type_support.cpp.o
+[16.961s] [ 69%] Building CXX object CMakeFiles/capella_ros_service_interfaces__rosidl_typesupport_c.dir/rosidl_typesupport_c/capella_ros_service_interfaces/srv/cartographer_mode__type_support.cpp.o
+[16.981s] [ 69%] Building CXX object CMakeFiles/capella_ros_service_interfaces__rosidl_typesupport_c.dir/rosidl_typesupport_c/capella_ros_service_interfaces/srv/nav_launch_mode__type_support.cpp.o
+[17.003s] [ 70%] Building CXX object CMakeFiles/capella_ros_service_interfaces__rosidl_typesupport_c.dir/rosidl_typesupport_c/capella_ros_service_interfaces/srv/stop_nav_and_carto__type_support.cpp.o
+[17.022s] [ 70%] Building CXX object CMakeFiles/capella_ros_service_interfaces__rosidl_typesupport_c.dir/rosidl_typesupport_c/capella_ros_service_interfaces/msg/mission_status__type_support.cpp.o
+[17.041s] [ 71%] Building CXX object CMakeFiles/capella_ros_service_interfaces__rosidl_typesupport_c.dir/rosidl_typesupport_c/capella_ros_service_interfaces/msg/rgb_camera_resolution__type_support.cpp.o
+[17.061s] [ 71%] Building CXX object CMakeFiles/capella_ros_service_interfaces__rosidl_typesupport_c.dir/rosidl_typesupport_c/capella_ros_service_interfaces/msg/person_distance__type_support.cpp.o
+[17.079s] [ 72%] Building CXX object CMakeFiles/capella_ros_service_interfaces__rosidl_typesupport_c.dir/rosidl_typesupport_c/capella_ros_service_interfaces/msg/compressed_occupancy_grid__type_support.cpp.o
+[17.080s] [ 72%] Building CXX object CMakeFiles/capella_ros_service_interfaces__rosidl_typesupport_fastrtps_c.dir/rosidl_typesupport_fastrtps_c/capella_ros_service_interfaces/msg/detail/irimage_data__type_support_c.cpp.o
+[17.098s] [ 72%] Building CXX object CMakeFiles/capella_ros_service_interfaces__rosidl_typesupport_c.dir/rosidl_typesupport_c/capella_ros_service_interfaces/msg/irimage_data__type_support.cpp.o
+[17.120s] [ 72%] Building CXX object CMakeFiles/capella_ros_service_interfaces__rosidl_typesupport_c.dir/rosidl_typesupport_c/capella_ros_service_interfaces/msg/irtemperature_data__type_support.cpp.o
+[17.140s] [ 73%] Building CXX object CMakeFiles/capella_ros_service_interfaces__rosidl_typesupport_c.dir/rosidl_typesupport_c/capella_ros_service_interfaces/msg/irsdk_data__type_support.cpp.o
+[17.159s] [ 73%] Building CXX object CMakeFiles/capella_ros_service_interfaces__rosidl_typesupport_c.dir/rosidl_typesupport_c/capella_ros_service_interfaces/srv/infrared_face_detection__type_support.cpp.o
+[17.182s] [ 74%] Building CXX object CMakeFiles/capella_ros_service_interfaces__rosidl_typesupport_c.dir/rosidl_typesupport_c/capella_ros_service_interfaces/msg/charge_state__type_support.cpp.o
+[17.204s] [ 74%] Building CXX object CMakeFiles/capella_ros_service_interfaces__rosidl_typesupport_c.dir/rosidl_typesupport_c/capella_ros_service_interfaces/msg/irdetection_status__type_support.cpp.o
+[17.224s] [ 75%] Building CXX object CMakeFiles/capella_ros_service_interfaces__rosidl_typesupport_c.dir/rosidl_typesupport_c/capella_ros_service_interfaces/msg/charge_marker_visible__type_support.cpp.o
+[17.243s] [ 75%] Building CXX object CMakeFiles/capella_ros_service_interfaces__rosidl_typesupport_c.dir/rosidl_typesupport_c/capella_ros_service_interfaces/msg/hazard_detection__type_support.cpp.o
+[17.263s] [ 75%] Building CXX object CMakeFiles/capella_ros_service_interfaces__rosidl_typesupport_c.dir/rosidl_typesupport_c/capella_ros_service_interfaces/msg/hazard_detection_vector__type_support.cpp.o
+[17.285s] [ 76%] Building CXX object CMakeFiles/capella_ros_service_interfaces__rosidl_typesupport_c.dir/rosidl_typesupport_c/capella_ros_service_interfaces/msg/sensor_data_status__type_support.cpp.o
+[17.304s] [ 76%] Building CXX object CMakeFiles/capella_ros_service_interfaces__rosidl_typesupport_c.dir/rosidl_typesupport_c/capella_ros_service_interfaces/action/undock__type_support.cpp.o
+[17.309s] [ 76%] Building CXX object CMakeFiles/capella_ros_service_interfaces__rosidl_typesupport_fastrtps_c.dir/rosidl_typesupport_fastrtps_c/capella_ros_service_interfaces/msg/detail/irtemperature_data__type_support_c.cpp.o
+[17.347s] [ 77%] Building CXX object CMakeFiles/capella_ros_service_interfaces__rosidl_typesupport_c.dir/rosidl_typesupport_c/capella_ros_service_interfaces/srv/is_in_charger_range__type_support.cpp.o
+[17.368s] [ 77%] Building CXX object CMakeFiles/capella_ros_service_interfaces__rosidl_typesupport_c.dir/rosidl_typesupport_c/capella_ros_service_interfaces/srv/start_detect_apriltag__type_support.cpp.o
+[17.389s] [ 78%] Building CXX object CMakeFiles/capella_ros_service_interfaces__rosidl_typesupport_c.dir/rosidl_typesupport_c/capella_ros_service_interfaces/srv/stop_detect_apriltag__type_support.cpp.o
+[17.409s] [ 78%] Building CXX object CMakeFiles/capella_ros_service_interfaces__rosidl_typesupport_c.dir/rosidl_typesupport_c/capella_ros_service_interfaces/srv/get_detect_apriltag_status__type_support.cpp.o
+[17.430s] [ 78%] Building CXX object CMakeFiles/capella_ros_service_interfaces__rosidl_typesupport_c.dir/rosidl_typesupport_c/capella_ros_service_interfaces/srv/charge_start__type_support.cpp.o
+[17.451s] [ 79%] Building CXX object CMakeFiles/capella_ros_service_interfaces__rosidl_typesupport_c.dir/rosidl_typesupport_c/capella_ros_service_interfaces/srv/dock_start__type_support.cpp.o
+[17.472s] [ 79%] Linking CXX shared library libcapella_ros_service_interfaces__rosidl_typesupport_c.so
+[17.504s] [ 79%] Built target capella_ros_service_interfaces__rosidl_typesupport_c
+[17.510s] [ 80%] Building CXX object CMakeFiles/capella_ros_service_interfaces__rosidl_typesupport_fastrtps_c.dir/rosidl_typesupport_fastrtps_c/capella_ros_service_interfaces/msg/detail/irsdk_data__type_support_c.cpp.o
+[17.513s] [ 80%] Building CXX object CMakeFiles/capella_ros_service_interfaces__rosidl_typesupport_fastrtps_c.dir/rosidl_typesupport_fastrtps_c/capella_ros_service_interfaces/srv/detail/infrared_face_detection__type_support_c.cpp.o
+[17.710s] [ 81%] Building CXX object CMakeFiles/capella_ros_service_interfaces__rosidl_typesupport_fastrtps_c.dir/rosidl_typesupport_fastrtps_c/capella_ros_service_interfaces/msg/detail/charge_state__type_support_c.cpp.o
+[17.722s] [ 81%] Building CXX object CMakeFiles/capella_ros_service_interfaces__rosidl_typesupport_fastrtps_c.dir/rosidl_typesupport_fastrtps_c/capella_ros_service_interfaces/msg/detail/irdetection_status__type_support_c.cpp.o
+[17.915s] [ 82%] Building CXX object CMakeFiles/capella_ros_service_interfaces__rosidl_typesupport_fastrtps_c.dir/rosidl_typesupport_fastrtps_c/capella_ros_service_interfaces/msg/detail/charge_marker_visible__type_support_c.cpp.o
+[17.943s] [ 82%] Building CXX object CMakeFiles/capella_ros_service_interfaces__rosidl_typesupport_fastrtps_c.dir/rosidl_typesupport_fastrtps_c/capella_ros_service_interfaces/msg/detail/hazard_detection__type_support_c.cpp.o
+[18.106s] [ 83%] Building CXX object CMakeFiles/capella_ros_service_interfaces__rosidl_typesupport_fastrtps_c.dir/rosidl_typesupport_fastrtps_c/capella_ros_service_interfaces/msg/detail/hazard_detection_vector__type_support_c.cpp.o
+[18.126s] [ 83%] Building CXX object CMakeFiles/capella_ros_service_interfaces__rosidl_typesupport_fastrtps_c.dir/rosidl_typesupport_fastrtps_c/capella_ros_service_interfaces/msg/detail/sensor_data_status__type_support_c.cpp.o
+[18.301s] [ 83%] Building CXX object CMakeFiles/capella_ros_service_interfaces__rosidl_typesupport_fastrtps_c.dir/rosidl_typesupport_fastrtps_c/capella_ros_service_interfaces/action/detail/undock__type_support_c.cpp.o
+[18.314s] [ 84%] Building CXX object CMakeFiles/capella_ros_service_interfaces__rosidl_typesupport_fastrtps_c.dir/rosidl_typesupport_fastrtps_c/capella_ros_service_interfaces/srv/detail/is_in_charger_range__type_support_c.cpp.o
+[18.517s] [ 84%] Building CXX object CMakeFiles/capella_ros_service_interfaces__rosidl_typesupport_fastrtps_c.dir/rosidl_typesupport_fastrtps_c/capella_ros_service_interfaces/srv/detail/start_detect_apriltag__type_support_c.cpp.o
+[18.554s] [ 85%] Building CXX object CMakeFiles/capella_ros_service_interfaces__rosidl_typesupport_fastrtps_c.dir/rosidl_typesupport_fastrtps_c/capella_ros_service_interfaces/srv/detail/stop_detect_apriltag__type_support_c.cpp.o
+[18.713s] [ 85%] Building CXX object CMakeFiles/capella_ros_service_interfaces__rosidl_typesupport_fastrtps_c.dir/rosidl_typesupport_fastrtps_c/capella_ros_service_interfaces/srv/detail/get_detect_apriltag_status__type_support_c.cpp.o
+[18.746s] [ 86%] Building CXX object CMakeFiles/capella_ros_service_interfaces__rosidl_typesupport_fastrtps_c.dir/rosidl_typesupport_fastrtps_c/capella_ros_service_interfaces/srv/detail/charge_start__type_support_c.cpp.o
+[18.910s] [ 86%] Building CXX object CMakeFiles/capella_ros_service_interfaces__rosidl_typesupport_fastrtps_c.dir/rosidl_typesupport_fastrtps_c/capella_ros_service_interfaces/srv/detail/dock_start__type_support_c.cpp.o
+[19.146s] [ 86%] Linking CXX shared library libcapella_ros_service_interfaces__rosidl_typesupport_fastrtps_c.so
+[19.201s] [ 86%] Built target capella_ros_service_interfaces__rosidl_typesupport_fastrtps_c
+[19.214s] [ 86%] Built target capella_ros_service_interfaces
+[19.228s] [ 86%] Generating Python code for ROS interfaces
+[21.361s] [ 86%] Built target capella_ros_service_interfaces__py
+[21.375s] [ 87%] Building C object CMakeFiles/capella_ros_service_interfaces__rosidl_generator_py.dir/rosidl_generator_py/capella_ros_service_interfaces/srv/_switch_mode_s.c.o
+[21.375s] [ 87%] Building C object CMakeFiles/capella_ros_service_interfaces__rosidl_generator_py.dir/rosidl_generator_py/capella_ros_service_interfaces/srv/_switch_resolution_s.c.o
+[21.486s] [ 88%] Building C object CMakeFiles/capella_ros_service_interfaces__rosidl_generator_py.dir/rosidl_generator_py/capella_ros_service_interfaces/srv/_cartographer_mode_s.c.o
+[21.487s] [ 88%] Building C object CMakeFiles/capella_ros_service_interfaces__rosidl_generator_py.dir/rosidl_generator_py/capella_ros_service_interfaces/srv/_nav_launch_mode_s.c.o
+[21.564s] [ 89%] Building C object CMakeFiles/capella_ros_service_interfaces__rosidl_generator_py.dir/rosidl_generator_py/capella_ros_service_interfaces/srv/_stop_nav_and_carto_s.c.o
+[21.591s] [ 89%] Building C object CMakeFiles/capella_ros_service_interfaces__rosidl_generator_py.dir/rosidl_generator_py/capella_ros_service_interfaces/msg/_mission_status_s.c.o
+[21.641s] [ 90%] Building C object CMakeFiles/capella_ros_service_interfaces__rosidl_generator_py.dir/rosidl_generator_py/capella_ros_service_interfaces/msg/_rgb_camera_resolution_s.c.o
+[21.658s] [ 90%] Building C object CMakeFiles/capella_ros_service_interfaces__rosidl_generator_py.dir/rosidl_generator_py/capella_ros_service_interfaces/msg/_person_distance_s.c.o
+[21.709s] [ 90%] Building C object CMakeFiles/capella_ros_service_interfaces__rosidl_generator_py.dir/rosidl_generator_py/capella_ros_service_interfaces/msg/_compressed_occupancy_grid_s.c.o
+[21.725s] [ 91%] Building C object CMakeFiles/capella_ros_service_interfaces__rosidl_generator_py.dir/rosidl_generator_py/capella_ros_service_interfaces/msg/_irimage_data_s.c.o
+[21.795s] [ 91%] Building C object CMakeFiles/capella_ros_service_interfaces__rosidl_generator_py.dir/rosidl_generator_py/capella_ros_service_interfaces/msg/_irtemperature_data_s.c.o
+[21.813s] [ 92%] Building C object CMakeFiles/capella_ros_service_interfaces__rosidl_generator_py.dir/rosidl_generator_py/capella_ros_service_interfaces/msg/_irsdk_data_s.c.o
+[21.863s] [ 92%] Building C object CMakeFiles/capella_ros_service_interfaces__rosidl_generator_py.dir/rosidl_generator_py/capella_ros_service_interfaces/srv/_infrared_face_detection_s.c.o
+[21.897s] [ 93%] Building C object CMakeFiles/capella_ros_service_interfaces__rosidl_generator_py.dir/rosidl_generator_py/capella_ros_service_interfaces/msg/_charge_state_s.c.o
+[21.937s] [ 93%] Building C object CMakeFiles/capella_ros_service_interfaces__rosidl_generator_py.dir/rosidl_generator_py/capella_ros_service_interfaces/msg/_irdetection_status_s.c.o
+[21.980s] [ 93%] Building C object CMakeFiles/capella_ros_service_interfaces__rosidl_generator_py.dir/rosidl_generator_py/capella_ros_service_interfaces/msg/_charge_marker_visible_s.c.o
+[22.002s] [ 94%] Building C object CMakeFiles/capella_ros_service_interfaces__rosidl_generator_py.dir/rosidl_generator_py/capella_ros_service_interfaces/msg/_hazard_detection_s.c.o
+[22.049s] [ 94%] Building C object CMakeFiles/capella_ros_service_interfaces__rosidl_generator_py.dir/rosidl_generator_py/capella_ros_service_interfaces/msg/_hazard_detection_vector_s.c.o
+[22.072s] [ 95%] Building C object CMakeFiles/capella_ros_service_interfaces__rosidl_generator_py.dir/rosidl_generator_py/capella_ros_service_interfaces/msg/_sensor_data_status_s.c.o
+[22.125s] [ 95%] Building C object CMakeFiles/capella_ros_service_interfaces__rosidl_generator_py.dir/rosidl_generator_py/capella_ros_service_interfaces/action/_undock_s.c.o
+[22.154s] [ 96%] Building C object CMakeFiles/capella_ros_service_interfaces__rosidl_generator_py.dir/rosidl_generator_py/capella_ros_service_interfaces/srv/_is_in_charger_range_s.c.o
+[22.228s] [ 96%] Building C object CMakeFiles/capella_ros_service_interfaces__rosidl_generator_py.dir/rosidl_generator_py/capella_ros_service_interfaces/srv/_start_detect_apriltag_s.c.o
+[22.258s] [ 96%] Building C object CMakeFiles/capella_ros_service_interfaces__rosidl_generator_py.dir/rosidl_generator_py/capella_ros_service_interfaces/srv/_stop_detect_apriltag_s.c.o
+[22.303s] [ 97%] Building C object CMakeFiles/capella_ros_service_interfaces__rosidl_generator_py.dir/rosidl_generator_py/capella_ros_service_interfaces/srv/_get_detect_apriltag_status_s.c.o
+[22.332s] [ 97%] Building C object CMakeFiles/capella_ros_service_interfaces__rosidl_generator_py.dir/rosidl_generator_py/capella_ros_service_interfaces/srv/_charge_start_s.c.o
+[22.378s] [ 98%] Building C object CMakeFiles/capella_ros_service_interfaces__rosidl_generator_py.dir/rosidl_generator_py/capella_ros_service_interfaces/srv/_dock_start_s.c.o
+[22.461s] [ 98%] Linking C shared library rosidl_generator_py/capella_ros_service_interfaces/libcapella_ros_service_interfaces__rosidl_generator_py.so
+[22.497s] [ 98%] Built target capella_ros_service_interfaces__rosidl_generator_py
+[22.510s] [ 99%] Building C object CMakeFiles/capella_ros_service_interfaces__rosidl_typesupport_fastrtps_c__pyext.dir/rosidl_generator_py/capella_ros_service_interfaces/_capella_ros_service_interfaces_s.ep.rosidl_typesupport_fastrtps_c.c.o
+[22.510s] [ 99%] Building C object CMakeFiles/capella_ros_service_interfaces__rosidl_typesupport_introspection_c__pyext.dir/rosidl_generator_py/capella_ros_service_interfaces/_capella_ros_service_interfaces_s.ep.rosidl_typesupport_introspection_c.c.o
+[22.854s] [ 99%] Linking C shared library rosidl_generator_py/capella_ros_service_interfaces/capella_ros_service_interfaces_s__rosidl_typesupport_introspection_c.cpython-310-x86_64-linux-gnu.so
+[22.854s] [ 99%] Linking C shared library rosidl_generator_py/capella_ros_service_interfaces/capella_ros_service_interfaces_s__rosidl_typesupport_fastrtps_c.cpython-310-x86_64-linux-gnu.so
+[22.885s] [ 99%] Built target capella_ros_service_interfaces__rosidl_typesupport_introspection_c__pyext
+[22.885s] [ 99%] Built target capella_ros_service_interfaces__rosidl_typesupport_fastrtps_c__pyext
+[22.897s] [100%] Building C object CMakeFiles/capella_ros_service_interfaces__rosidl_typesupport_c__pyext.dir/rosidl_generator_py/capella_ros_service_interfaces/_capella_ros_service_interfaces_s.ep.rosidl_typesupport_c.c.o
+[23.246s] [100%] Linking C shared library rosidl_generator_py/capella_ros_service_interfaces/capella_ros_service_interfaces_s__rosidl_typesupport_c.cpython-310-x86_64-linux-gnu.so
+[23.278s] [100%] Built target capella_ros_service_interfaces__rosidl_typesupport_c__pyext
+[23.286s] Invoked command in '/opt/avoidance_tools/build/capella_ros_service_interfaces' returned '0': CMAKE_PREFIX_PATH=/opt/ros/humble:${CMAKE_PREFIX_PATH} /usr/bin/cmake --build /opt/avoidance_tools/build/capella_ros_service_interfaces
+[23.649s] Invoking command in '/opt/avoidance_tools/build/capella_ros_service_interfaces': CMAKE_PREFIX_PATH=/opt/ros/humble:${CMAKE_PREFIX_PATH} /usr/bin/cmake --install /opt/avoidance_tools/build/capella_ros_service_interfaces
+[23.654s] -- Install configuration: "Release"
+[23.654s] -- Installing: /opt/avoidance_tools/install/capella_ros_service_interfaces/share/ament_index/resource_index/rosidl_interfaces/capella_ros_service_interfaces
+[23.654s] -- Installing: /opt/avoidance_tools/install/capella_ros_service_interfaces/include/capella_ros_service_interfaces/capella_ros_service_interfaces
+[23.655s] -- Installing: /opt/avoidance_tools/install/capella_ros_service_interfaces/include/capella_ros_service_interfaces/capella_ros_service_interfaces/msg
+[23.655s] -- Installing: /opt/avoidance_tools/install/capella_ros_service_interfaces/include/capella_ros_service_interfaces/capella_ros_service_interfaces/msg/sensor_data_status.h
+[23.655s] -- Installing: /opt/avoidance_tools/install/capella_ros_service_interfaces/include/capella_ros_service_interfaces/capella_ros_service_interfaces/msg/rosidl_generator_c__visibility_control.h
+[23.655s] -- Installing: /opt/avoidance_tools/install/capella_ros_service_interfaces/include/capella_ros_service_interfaces/capella_ros_service_interfaces/msg/hazard_detection.h
+[23.655s] -- Installing: /opt/avoidance_tools/install/capella_ros_service_interfaces/include/capella_ros_service_interfaces/capella_ros_service_interfaces/msg/charge_marker_visible.h
+[23.655s] -- Installing: /opt/avoidance_tools/install/capella_ros_service_interfaces/include/capella_ros_service_interfaces/capella_ros_service_interfaces/msg/rgb_camera_resolution.h
+[23.655s] -- Installing: /opt/avoidance_tools/install/capella_ros_service_interfaces/include/capella_ros_service_interfaces/capella_ros_service_interfaces/msg/irsdk_data.h
+[23.655s] -- Installing: /opt/avoidance_tools/install/capella_ros_service_interfaces/include/capella_ros_service_interfaces/capella_ros_service_interfaces/msg/irdetection_status.h
+[23.655s] -- Installing: /opt/avoidance_tools/install/capella_ros_service_interfaces/include/capella_ros_service_interfaces/capella_ros_service_interfaces/msg/compressed_occupancy_grid.h
+[23.655s] -- Installing: /opt/avoidance_tools/install/capella_ros_service_interfaces/include/capella_ros_service_interfaces/capella_ros_service_interfaces/msg/detail
+[23.655s] -- Installing: /opt/avoidance_tools/install/capella_ros_service_interfaces/include/capella_ros_service_interfaces/capella_ros_service_interfaces/msg/detail/person_distance__struct.h
+[23.656s] -- Installing: /opt/avoidance_tools/install/capella_ros_service_interfaces/include/capella_ros_service_interfaces/capella_ros_service_interfaces/msg/detail/charge_marker_visible__functions.h
+[23.656s] -- Installing: /opt/avoidance_tools/install/capella_ros_service_interfaces/include/capella_ros_service_interfaces/capella_ros_service_interfaces/msg/detail/hazard_detection__functions.c
+[23.656s] -- Installing: /opt/avoidance_tools/install/capella_ros_service_interfaces/include/capella_ros_service_interfaces/capella_ros_service_interfaces/msg/detail/hazard_detection__functions.h
+[23.656s] -- Installing: /opt/avoidance_tools/install/capella_ros_service_interfaces/include/capella_ros_service_interfaces/capella_ros_service_interfaces/msg/detail/charge_state__struct.h
+[23.656s] -- Installing: /opt/avoidance_tools/install/capella_ros_service_interfaces/include/capella_ros_service_interfaces/capella_ros_service_interfaces/msg/detail/compressed_occupancy_grid__functions.h
+[23.656s] -- Installing: /opt/avoidance_tools/install/capella_ros_service_interfaces/include/capella_ros_service_interfaces/capella_ros_service_interfaces/msg/detail/irimage_data__type_support.h
+[23.656s] -- Installing: /opt/avoidance_tools/install/capella_ros_service_interfaces/include/capella_ros_service_interfaces/capella_ros_service_interfaces/msg/detail/irimage_data__struct.h
+[23.656s] -- Installing: /opt/avoidance_tools/install/capella_ros_service_interfaces/include/capella_ros_service_interfaces/capella_ros_service_interfaces/msg/detail/irsdk_data__functions.c
+[23.656s] -- Installing: /opt/avoidance_tools/install/capella_ros_service_interfaces/include/capella_ros_service_interfaces/capella_ros_service_interfaces/msg/detail/hazard_detection__type_support.h
+[23.656s] -- Installing: /opt/avoidance_tools/install/capella_ros_service_interfaces/include/capella_ros_service_interfaces/capella_ros_service_interfaces/msg/detail/irimage_data__functions.h
+[23.657s] -- Installing: /opt/avoidance_tools/install/capella_ros_service_interfaces/include/capella_ros_service_interfaces/capella_ros_service_interfaces/msg/detail/charge_marker_visible__struct.h
+[23.657s] -- Installing: /opt/avoidance_tools/install/capella_ros_service_interfaces/include/capella_ros_service_interfaces/capella_ros_service_interfaces/msg/detail/compressed_occupancy_grid__struct.h
+[23.657s] -- Installing: /opt/avoidance_tools/install/capella_ros_service_interfaces/include/capella_ros_service_interfaces/capella_ros_service_interfaces/msg/detail/mission_status__functions.h
+[23.657s] -- Installing: /opt/avoidance_tools/install/capella_ros_service_interfaces/include/capella_ros_service_interfaces/capella_ros_service_interfaces/msg/detail/irtemperature_data__functions.c
+[23.657s] -- Installing: /opt/avoidance_tools/install/capella_ros_service_interfaces/include/capella_ros_service_interfaces/capella_ros_service_interfaces/msg/detail/person_distance__functions.c
+[23.657s] -- Installing: /opt/avoidance_tools/install/capella_ros_service_interfaces/include/capella_ros_service_interfaces/capella_ros_service_interfaces/msg/detail/hazard_detection__struct.h
+[23.658s] -- Installing: /opt/avoidance_tools/install/capella_ros_service_interfaces/include/capella_ros_service_interfaces/capella_ros_service_interfaces/msg/detail/mission_status__type_support.h
+[23.658s] -- Installing: /opt/avoidance_tools/install/capella_ros_service_interfaces/include/capella_ros_service_interfaces/capella_ros_service_interfaces/msg/detail/irdetection_status__functions.h
+[23.658s] -- Installing: /opt/avoidance_tools/install/capella_ros_service_interfaces/include/capella_ros_service_interfaces/capella_ros_service_interfaces/msg/detail/rgb_camera_resolution__struct.h
+[23.658s] -- Installing: /opt/avoidance_tools/install/capella_ros_service_interfaces/include/capella_ros_service_interfaces/capella_ros_service_interfaces/msg/detail/charge_state__functions.c
+[23.658s] -- Installing: /opt/avoidance_tools/install/capella_ros_service_interfaces/include/capella_ros_service_interfaces/capella_ros_service_interfaces/msg/detail/irtemperature_data__struct.h
+[23.658s] -- Installing: /opt/avoidance_tools/install/capella_ros_service_interfaces/include/capella_ros_service_interfaces/capella_ros_service_interfaces/msg/detail/irdetection_status__struct.h
+[23.658s] -- Installing: /opt/avoidance_tools/install/capella_ros_service_interfaces/include/capella_ros_service_interfaces/capella_ros_service_interfaces/msg/detail/charge_marker_visible__functions.c
+[23.658s] -- Installing: /opt/avoidance_tools/install/capella_ros_service_interfaces/include/capella_ros_service_interfaces/capella_ros_service_interfaces/msg/detail/charge_marker_visible__type_support.h
+[23.658s] -- Installing: /opt/avoidance_tools/install/capella_ros_service_interfaces/include/capella_ros_service_interfaces/capella_ros_service_interfaces/msg/detail/rgb_camera_resolution__functions.c
+[23.659s] -- Installing: /opt/avoidance_tools/install/capella_ros_service_interfaces/include/capella_ros_service_interfaces/capella_ros_service_interfaces/msg/detail/rgb_camera_resolution__functions.h
+[23.659s] -- Installing: /opt/avoidance_tools/install/capella_ros_service_interfaces/include/capella_ros_service_interfaces/capella_ros_service_interfaces/msg/detail/irtemperature_data__type_support.h
+[23.659s] -- Installing: /opt/avoidance_tools/install/capella_ros_service_interfaces/include/capella_ros_service_interfaces/capella_ros_service_interfaces/msg/detail/person_distance__functions.h
+[23.659s] -- Installing: /opt/avoidance_tools/install/capella_ros_service_interfaces/include/capella_ros_service_interfaces/capella_ros_service_interfaces/msg/detail/irsdk_data__functions.h
+[23.659s] -- Installing: /opt/avoidance_tools/install/capella_ros_service_interfaces/include/capella_ros_service_interfaces/capella_ros_service_interfaces/msg/detail/rgb_camera_resolution__type_support.h
+[23.659s] -- Installing: /opt/avoidance_tools/install/capella_ros_service_interfaces/include/capella_ros_service_interfaces/capella_ros_service_interfaces/msg/detail/irdetection_status__type_support.h
+[23.659s] -- Installing: /opt/avoidance_tools/install/capella_ros_service_interfaces/include/capella_ros_service_interfaces/capella_ros_service_interfaces/msg/detail/mission_status__functions.c
+[23.659s] -- Installing: /opt/avoidance_tools/install/capella_ros_service_interfaces/include/capella_ros_service_interfaces/capella_ros_service_interfaces/msg/detail/mission_status__struct.h
+[23.659s] -- Installing: /opt/avoidance_tools/install/capella_ros_service_interfaces/include/capella_ros_service_interfaces/capella_ros_service_interfaces/msg/detail/irsdk_data__type_support.h
+[23.659s] -- Installing: /opt/avoidance_tools/install/capella_ros_service_interfaces/include/capella_ros_service_interfaces/capella_ros_service_interfaces/msg/detail/sensor_data_status__struct.h
+[23.659s] -- Installing: /opt/avoidance_tools/install/capella_ros_service_interfaces/include/capella_ros_service_interfaces/capella_ros_service_interfaces/msg/detail/compressed_occupancy_grid__type_support.h
+[23.659s] -- Installing: /opt/avoidance_tools/install/capella_ros_service_interfaces/include/capella_ros_service_interfaces/capella_ros_service_interfaces/msg/detail/sensor_data_status__type_support.h
+[23.659s] -- Installing: /opt/avoidance_tools/install/capella_ros_service_interfaces/include/capella_ros_service_interfaces/capella_ros_service_interfaces/msg/detail/hazard_detection_vector__struct.h
+[23.659s] -- Installing: /opt/avoidance_tools/install/capella_ros_service_interfaces/include/capella_ros_service_interfaces/capella_ros_service_interfaces/msg/detail/irsdk_data__struct.h
+[23.660s] -- Installing: /opt/avoidance_tools/install/capella_ros_service_interfaces/include/capella_ros_service_interfaces/capella_ros_service_interfaces/msg/detail/hazard_detection_vector__functions.c
+[23.660s] -- Installing: /opt/avoidance_tools/install/capella_ros_service_interfaces/include/capella_ros_service_interfaces/capella_ros_service_interfaces/msg/detail/person_distance__type_support.h
+[23.660s] -- Installing: /opt/avoidance_tools/install/capella_ros_service_interfaces/include/capella_ros_service_interfaces/capella_ros_service_interfaces/msg/detail/compressed_occupancy_grid__functions.c
+[23.660s] -- Installing: /opt/avoidance_tools/install/capella_ros_service_interfaces/include/capella_ros_service_interfaces/capella_ros_service_interfaces/msg/detail/irdetection_status__functions.c
+[23.660s] -- Installing: /opt/avoidance_tools/install/capella_ros_service_interfaces/include/capella_ros_service_interfaces/capella_ros_service_interfaces/msg/detail/irtemperature_data__functions.h
+[23.660s] -- Installing: /opt/avoidance_tools/install/capella_ros_service_interfaces/include/capella_ros_service_interfaces/capella_ros_service_interfaces/msg/detail/irimage_data__functions.c
+[23.660s] -- Installing: /opt/avoidance_tools/install/capella_ros_service_interfaces/include/capella_ros_service_interfaces/capella_ros_service_interfaces/msg/detail/sensor_data_status__functions.c
+[23.660s] -- Installing: /opt/avoidance_tools/install/capella_ros_service_interfaces/include/capella_ros_service_interfaces/capella_ros_service_interfaces/msg/detail/charge_state__type_support.h
+[23.660s] -- Installing: /opt/avoidance_tools/install/capella_ros_service_interfaces/include/capella_ros_service_interfaces/capella_ros_service_interfaces/msg/detail/hazard_detection_vector__type_support.h
+[23.660s] -- Installing: /opt/avoidance_tools/install/capella_ros_service_interfaces/include/capella_ros_service_interfaces/capella_ros_service_interfaces/msg/detail/hazard_detection_vector__functions.h
+[23.660s] -- Installing: /opt/avoidance_tools/install/capella_ros_service_interfaces/include/capella_ros_service_interfaces/capella_ros_service_interfaces/msg/detail/charge_state__functions.h
+[23.660s] -- Installing: /opt/avoidance_tools/install/capella_ros_service_interfaces/include/capella_ros_service_interfaces/capella_ros_service_interfaces/msg/detail/sensor_data_status__functions.h
+[23.660s] -- Installing: /opt/avoidance_tools/install/capella_ros_service_interfaces/include/capella_ros_service_interfaces/capella_ros_service_interfaces/msg/mission_status.h
+[23.660s] -- Installing: /opt/avoidance_tools/install/capella_ros_service_interfaces/include/capella_ros_service_interfaces/capella_ros_service_interfaces/msg/irimage_data.h
+[23.661s] -- Installing: /opt/avoidance_tools/install/capella_ros_service_interfaces/include/capella_ros_service_interfaces/capella_ros_service_interfaces/msg/charge_state.h
+[23.661s] -- Installing: /opt/avoidance_tools/install/capella_ros_service_interfaces/include/capella_ros_service_interfaces/capella_ros_service_interfaces/msg/person_distance.h
+[23.661s] -- Installing: /opt/avoidance_tools/install/capella_ros_service_interfaces/include/capella_ros_service_interfaces/capella_ros_service_interfaces/msg/hazard_detection_vector.h
+[23.661s] -- Installing: /opt/avoidance_tools/install/capella_ros_service_interfaces/include/capella_ros_service_interfaces/capella_ros_service_interfaces/msg/irtemperature_data.h
+[23.661s] -- Installing: /opt/avoidance_tools/install/capella_ros_service_interfaces/include/capella_ros_service_interfaces/capella_ros_service_interfaces/srv
+[23.661s] -- Installing: /opt/avoidance_tools/install/capella_ros_service_interfaces/include/capella_ros_service_interfaces/capella_ros_service_interfaces/srv/start_detect_apriltag.h
+[23.661s] -- Installing: /opt/avoidance_tools/install/capella_ros_service_interfaces/include/capella_ros_service_interfaces/capella_ros_service_interfaces/srv/charge_start.h
+[23.661s] -- Installing: /opt/avoidance_tools/install/capella_ros_service_interfaces/include/capella_ros_service_interfaces/capella_ros_service_interfaces/srv/dock_start.h
+[23.661s] -- Installing: /opt/avoidance_tools/install/capella_ros_service_interfaces/include/capella_ros_service_interfaces/capella_ros_service_interfaces/srv/infrared_face_detection.h
+[23.661s] -- Installing: /opt/avoidance_tools/install/capella_ros_service_interfaces/include/capella_ros_service_interfaces/capella_ros_service_interfaces/srv/stop_nav_and_carto.h
+[23.661s] -- Installing: /opt/avoidance_tools/install/capella_ros_service_interfaces/include/capella_ros_service_interfaces/capella_ros_service_interfaces/srv/stop_detect_apriltag.h
+[23.661s] -- Installing: /opt/avoidance_tools/install/capella_ros_service_interfaces/include/capella_ros_service_interfaces/capella_ros_service_interfaces/srv/is_in_charger_range.h
+[23.662s] -- Installing: /opt/avoidance_tools/install/capella_ros_service_interfaces/include/capella_ros_service_interfaces/capella_ros_service_interfaces/srv/switch_resolution.h
+[23.662s] -- Installing: /opt/avoidance_tools/install/capella_ros_service_interfaces/include/capella_ros_service_interfaces/capella_ros_service_interfaces/srv/switch_mode.h
+[23.662s] -- Installing: /opt/avoidance_tools/install/capella_ros_service_interfaces/include/capella_ros_service_interfaces/capella_ros_service_interfaces/srv/detail
+[23.662s] -- Installing: /opt/avoidance_tools/install/capella_ros_service_interfaces/include/capella_ros_service_interfaces/capella_ros_service_interfaces/srv/detail/nav_launch_mode__functions.h
+[23.662s] -- Installing: /opt/avoidance_tools/install/capella_ros_service_interfaces/include/capella_ros_service_interfaces/capella_ros_service_interfaces/srv/detail/is_in_charger_range__functions.c
+[23.662s] -- Installing: /opt/avoidance_tools/install/capella_ros_service_interfaces/include/capella_ros_service_interfaces/capella_ros_service_interfaces/srv/detail/get_detect_apriltag_status__functions.c
+[23.662s] -- Installing: /opt/avoidance_tools/install/capella_ros_service_interfaces/include/capella_ros_service_interfaces/capella_ros_service_interfaces/srv/detail/switch_resolution__type_support.h
+[23.662s] -- Installing: /opt/avoidance_tools/install/capella_ros_service_interfaces/include/capella_ros_service_interfaces/capella_ros_service_interfaces/srv/detail/cartographer_mode__struct.h
+[23.662s] -- Installing: /opt/avoidance_tools/install/capella_ros_service_interfaces/include/capella_ros_service_interfaces/capella_ros_service_interfaces/srv/detail/dock_start__functions.h
+[23.662s] -- Installing: /opt/avoidance_tools/install/capella_ros_service_interfaces/include/capella_ros_service_interfaces/capella_ros_service_interfaces/srv/detail/is_in_charger_range__type_support.h
+[23.662s] -- Installing: /opt/avoidance_tools/install/capella_ros_service_interfaces/include/capella_ros_service_interfaces/capella_ros_service_interfaces/srv/detail/stop_detect_apriltag__struct.h
+[23.662s] -- Installing: /opt/avoidance_tools/install/capella_ros_service_interfaces/include/capella_ros_service_interfaces/capella_ros_service_interfaces/srv/detail/stop_nav_and_carto__functions.c
+[23.662s] -- Installing: /opt/avoidance_tools/install/capella_ros_service_interfaces/include/capella_ros_service_interfaces/capella_ros_service_interfaces/srv/detail/get_detect_apriltag_status__type_support.h
+[23.662s] -- Installing: /opt/avoidance_tools/install/capella_ros_service_interfaces/include/capella_ros_service_interfaces/capella_ros_service_interfaces/srv/detail/switch_mode__struct.h
+[23.663s] -- Installing: /opt/avoidance_tools/install/capella_ros_service_interfaces/include/capella_ros_service_interfaces/capella_ros_service_interfaces/srv/detail/switch_mode__functions.h
+[23.663s] -- Installing: /opt/avoidance_tools/install/capella_ros_service_interfaces/include/capella_ros_service_interfaces/capella_ros_service_interfaces/srv/detail/stop_detect_apriltag__functions.c
+[23.663s] -- Installing: /opt/avoidance_tools/install/capella_ros_service_interfaces/include/capella_ros_service_interfaces/capella_ros_service_interfaces/srv/detail/cartographer_mode__type_support.h
+[23.663s] -- Installing: /opt/avoidance_tools/install/capella_ros_service_interfaces/include/capella_ros_service_interfaces/capella_ros_service_interfaces/srv/detail/is_in_charger_range__functions.h
+[23.663s] -- Installing: /opt/avoidance_tools/install/capella_ros_service_interfaces/include/capella_ros_service_interfaces/capella_ros_service_interfaces/srv/detail/switch_mode__functions.c
+[23.663s] -- Installing: /opt/avoidance_tools/install/capella_ros_service_interfaces/include/capella_ros_service_interfaces/capella_ros_service_interfaces/srv/detail/stop_detect_apriltag__type_support.h
+[23.663s] -- Installing: /opt/avoidance_tools/install/capella_ros_service_interfaces/include/capella_ros_service_interfaces/capella_ros_service_interfaces/srv/detail/is_in_charger_range__struct.h
+[23.663s] -- Installing: /opt/avoidance_tools/install/capella_ros_service_interfaces/include/capella_ros_service_interfaces/capella_ros_service_interfaces/srv/detail/start_detect_apriltag__functions.c
+[23.663s] -- Installing: /opt/avoidance_tools/install/capella_ros_service_interfaces/include/capella_ros_service_interfaces/capella_ros_service_interfaces/srv/detail/switch_resolution__functions.c
+[23.663s] -- Installing: /opt/avoidance_tools/install/capella_ros_service_interfaces/include/capella_ros_service_interfaces/capella_ros_service_interfaces/srv/detail/charge_start__struct.h
+[23.663s] -- Installing: /opt/avoidance_tools/install/capella_ros_service_interfaces/include/capella_ros_service_interfaces/capella_ros_service_interfaces/srv/detail/get_detect_apriltag_status__functions.h
+[23.664s] -- Installing: /opt/avoidance_tools/install/capella_ros_service_interfaces/include/capella_ros_service_interfaces/capella_ros_service_interfaces/srv/detail/infrared_face_detection__type_support.h
+[23.664s] -- Installing: /opt/avoidance_tools/install/capella_ros_service_interfaces/include/capella_ros_service_interfaces/capella_ros_service_interfaces/srv/detail/dock_start__struct.h
+[23.664s] -- Installing: /opt/avoidance_tools/install/capella_ros_service_interfaces/include/capella_ros_service_interfaces/capella_ros_service_interfaces/srv/detail/dock_start__type_support.h
+[23.664s] -- Installing: /opt/avoidance_tools/install/capella_ros_service_interfaces/include/capella_ros_service_interfaces/capella_ros_service_interfaces/srv/detail/start_detect_apriltag__struct.h
+[23.664s] -- Installing: /opt/avoidance_tools/install/capella_ros_service_interfaces/include/capella_ros_service_interfaces/capella_ros_service_interfaces/srv/detail/start_detect_apriltag__functions.h
+[23.664s] -- Installing: /opt/avoidance_tools/install/capella_ros_service_interfaces/include/capella_ros_service_interfaces/capella_ros_service_interfaces/srv/detail/stop_nav_and_carto__functions.h
+[23.664s] -- Installing: /opt/avoidance_tools/install/capella_ros_service_interfaces/include/capella_ros_service_interfaces/capella_ros_service_interfaces/srv/detail/stop_nav_and_carto__type_support.h
+[23.664s] -- Installing: /opt/avoidance_tools/install/capella_ros_service_interfaces/include/capella_ros_service_interfaces/capella_ros_service_interfaces/srv/detail/nav_launch_mode__type_support.h
+[23.664s] -- Installing: /opt/avoidance_tools/install/capella_ros_service_interfaces/include/capella_ros_service_interfaces/capella_ros_service_interfaces/srv/detail/stop_nav_and_carto__struct.h
+[23.664s] -- Installing: /opt/avoidance_tools/install/capella_ros_service_interfaces/include/capella_ros_service_interfaces/capella_ros_service_interfaces/srv/detail/charge_start__type_support.h
+[23.665s] -- Installing: /opt/avoidance_tools/install/capella_ros_service_interfaces/include/capella_ros_service_interfaces/capella_ros_service_interfaces/srv/detail/infrared_face_detection__functions.h
+[23.665s] -- Installing: /opt/avoidance_tools/install/capella_ros_service_interfaces/include/capella_ros_service_interfaces/capella_ros_service_interfaces/srv/detail/dock_start__functions.c
+[23.665s] -- Installing: /opt/avoidance_tools/install/capella_ros_service_interfaces/include/capella_ros_service_interfaces/capella_ros_service_interfaces/srv/detail/stop_detect_apriltag__functions.h
+[23.665s] -- Installing: /opt/avoidance_tools/install/capella_ros_service_interfaces/include/capella_ros_service_interfaces/capella_ros_service_interfaces/srv/detail/cartographer_mode__functions.c
+[23.665s] -- Installing: /opt/avoidance_tools/install/capella_ros_service_interfaces/include/capella_ros_service_interfaces/capella_ros_service_interfaces/srv/detail/cartographer_mode__functions.h
+[23.665s] -- Installing: /opt/avoidance_tools/install/capella_ros_service_interfaces/include/capella_ros_service_interfaces/capella_ros_service_interfaces/srv/detail/nav_launch_mode__struct.h
+[23.665s] -- Installing: /opt/avoidance_tools/install/capella_ros_service_interfaces/include/capella_ros_service_interfaces/capella_ros_service_interfaces/srv/detail/switch_resolution__functions.h
+[23.665s] -- Installing: /opt/avoidance_tools/install/capella_ros_service_interfaces/include/capella_ros_service_interfaces/capella_ros_service_interfaces/srv/detail/switch_mode__type_support.h
+[23.665s] -- Installing: /opt/avoidance_tools/install/capella_ros_service_interfaces/include/capella_ros_service_interfaces/capella_ros_service_interfaces/srv/detail/infrared_face_detection__functions.c
+[23.665s] -- Installing: /opt/avoidance_tools/install/capella_ros_service_interfaces/include/capella_ros_service_interfaces/capella_ros_service_interfaces/srv/detail/charge_start__functions.h
+[23.665s] -- Installing: /opt/avoidance_tools/install/capella_ros_service_interfaces/include/capella_ros_service_interfaces/capella_ros_service_interfaces/srv/detail/infrared_face_detection__struct.h
+[23.665s] -- Installing: /opt/avoidance_tools/install/capella_ros_service_interfaces/include/capella_ros_service_interfaces/capella_ros_service_interfaces/srv/detail/start_detect_apriltag__type_support.h
+[23.665s] -- Installing: /opt/avoidance_tools/install/capella_ros_service_interfaces/include/capella_ros_service_interfaces/capella_ros_service_interfaces/srv/detail/switch_resolution__struct.h
+[23.666s] -- Installing: /opt/avoidance_tools/install/capella_ros_service_interfaces/include/capella_ros_service_interfaces/capella_ros_service_interfaces/srv/detail/nav_launch_mode__functions.c
+[23.666s] -- Installing: /opt/avoidance_tools/install/capella_ros_service_interfaces/include/capella_ros_service_interfaces/capella_ros_service_interfaces/srv/detail/get_detect_apriltag_status__struct.h
+[23.666s] -- Installing: /opt/avoidance_tools/install/capella_ros_service_interfaces/include/capella_ros_service_interfaces/capella_ros_service_interfaces/srv/detail/charge_start__functions.c
+[23.666s] -- Installing: /opt/avoidance_tools/install/capella_ros_service_interfaces/include/capella_ros_service_interfaces/capella_ros_service_interfaces/srv/nav_launch_mode.h
+[23.666s] -- Installing: /opt/avoidance_tools/install/capella_ros_service_interfaces/include/capella_ros_service_interfaces/capella_ros_service_interfaces/srv/cartographer_mode.h
+[23.666s] -- Installing: /opt/avoidance_tools/install/capella_ros_service_interfaces/include/capella_ros_service_interfaces/capella_ros_service_interfaces/srv/get_detect_apriltag_status.h
+[23.666s] -- Installing: /opt/avoidance_tools/install/capella_ros_service_interfaces/include/capella_ros_service_interfaces/capella_ros_service_interfaces/action
+[23.666s] -- Installing: /opt/avoidance_tools/install/capella_ros_service_interfaces/include/capella_ros_service_interfaces/capella_ros_service_interfaces/action/detail
+[23.666s] -- Installing: /opt/avoidance_tools/install/capella_ros_service_interfaces/include/capella_ros_service_interfaces/capella_ros_service_interfaces/action/detail/undock__functions.h
+[23.666s] -- Installing: /opt/avoidance_tools/install/capella_ros_service_interfaces/include/capella_ros_service_interfaces/capella_ros_service_interfaces/action/detail/undock__struct.h
+[23.666s] -- Installing: /opt/avoidance_tools/install/capella_ros_service_interfaces/include/capella_ros_service_interfaces/capella_ros_service_interfaces/action/detail/undock__type_support.h
+[23.666s] -- Installing: /opt/avoidance_tools/install/capella_ros_service_interfaces/include/capella_ros_service_interfaces/capella_ros_service_interfaces/action/detail/undock__functions.c
+[23.666s] -- Installing: /opt/avoidance_tools/install/capella_ros_service_interfaces/include/capella_ros_service_interfaces/capella_ros_service_interfaces/action/undock.h
+[23.666s] -- Installing: /opt/avoidance_tools/install/capella_ros_service_interfaces/share/capella_ros_service_interfaces/environment/library_path.sh
+[23.666s] -- Installing: /opt/avoidance_tools/install/capella_ros_service_interfaces/share/capella_ros_service_interfaces/environment/library_path.dsv
+[23.666s] -- Installing: /opt/avoidance_tools/install/capella_ros_service_interfaces/lib/libcapella_ros_service_interfaces__rosidl_generator_c.so
+[23.666s] -- Set runtime path of "/opt/avoidance_tools/install/capella_ros_service_interfaces/lib/libcapella_ros_service_interfaces__rosidl_generator_c.so" to ""
+[23.666s] -- Up-to-date: /opt/avoidance_tools/install/capella_ros_service_interfaces/include/capella_ros_service_interfaces/capella_ros_service_interfaces
+[23.666s] -- Up-to-date: /opt/avoidance_tools/install/capella_ros_service_interfaces/include/capella_ros_service_interfaces/capella_ros_service_interfaces/msg
+[23.666s] -- Up-to-date: /opt/avoidance_tools/install/capella_ros_service_interfaces/include/capella_ros_service_interfaces/capella_ros_service_interfaces/msg/detail
+[23.667s] -- Installing: /opt/avoidance_tools/install/capella_ros_service_interfaces/include/capella_ros_service_interfaces/capella_ros_service_interfaces/msg/detail/charge_marker_visible__rosidl_typesupport_fastrtps_c.h
+[23.667s] -- Installing: /opt/avoidance_tools/install/capella_ros_service_interfaces/include/capella_ros_service_interfaces/capella_ros_service_interfaces/msg/detail/mission_status__rosidl_typesupport_fastrtps_c.h
+[23.667s] -- Installing: /opt/avoidance_tools/install/capella_ros_service_interfaces/include/capella_ros_service_interfaces/capella_ros_service_interfaces/msg/detail/sensor_data_status__rosidl_typesupport_fastrtps_c.h
+[23.667s] -- Installing: /opt/avoidance_tools/install/capella_ros_service_interfaces/include/capella_ros_service_interfaces/capella_ros_service_interfaces/msg/detail/irimage_data__rosidl_typesupport_fastrtps_c.h
+[23.667s] -- Installing: /opt/avoidance_tools/install/capella_ros_service_interfaces/include/capella_ros_service_interfaces/capella_ros_service_interfaces/msg/detail/irtemperature_data__rosidl_typesupport_fastrtps_c.h
+[23.667s] -- Installing: /opt/avoidance_tools/install/capella_ros_service_interfaces/include/capella_ros_service_interfaces/capella_ros_service_interfaces/msg/detail/rgb_camera_resolution__rosidl_typesupport_fastrtps_c.h
+[23.667s] -- Installing: /opt/avoidance_tools/install/capella_ros_service_interfaces/include/capella_ros_service_interfaces/capella_ros_service_interfaces/msg/detail/charge_state__rosidl_typesupport_fastrtps_c.h
+[23.667s] -- Installing: /opt/avoidance_tools/install/capella_ros_service_interfaces/include/capella_ros_service_interfaces/capella_ros_service_interfaces/msg/detail/person_distance__rosidl_typesupport_fastrtps_c.h
+[23.667s] -- Installing: /opt/avoidance_tools/install/capella_ros_service_interfaces/include/capella_ros_service_interfaces/capella_ros_service_interfaces/msg/detail/hazard_detection_vector__rosidl_typesupport_fastrtps_c.h
+[23.667s] -- Installing: /opt/avoidance_tools/install/capella_ros_service_interfaces/include/capella_ros_service_interfaces/capella_ros_service_interfaces/msg/detail/hazard_detection__rosidl_typesupport_fastrtps_c.h
+[23.668s] -- Installing: /opt/avoidance_tools/install/capella_ros_service_interfaces/include/capella_ros_service_interfaces/capella_ros_service_interfaces/msg/detail/compressed_occupancy_grid__rosidl_typesupport_fastrtps_c.h
+[23.668s] -- Installing: /opt/avoidance_tools/install/capella_ros_service_interfaces/include/capella_ros_service_interfaces/capella_ros_service_interfaces/msg/detail/irsdk_data__rosidl_typesupport_fastrtps_c.h
+[23.668s] -- Installing: /opt/avoidance_tools/install/capella_ros_service_interfaces/include/capella_ros_service_interfaces/capella_ros_service_interfaces/msg/detail/irdetection_status__rosidl_typesupport_fastrtps_c.h
+[23.668s] -- Installing: /opt/avoidance_tools/install/capella_ros_service_interfaces/include/capella_ros_service_interfaces/capella_ros_service_interfaces/msg/rosidl_typesupport_fastrtps_c__visibility_control.h
+[23.668s] -- Up-to-date: /opt/avoidance_tools/install/capella_ros_service_interfaces/include/capella_ros_service_interfaces/capella_ros_service_interfaces/srv
+[23.668s] -- Up-to-date: /opt/avoidance_tools/install/capella_ros_service_interfaces/include/capella_ros_service_interfaces/capella_ros_service_interfaces/srv/detail
+[23.668s] -- Installing: /opt/avoidance_tools/install/capella_ros_service_interfaces/include/capella_ros_service_interfaces/capella_ros_service_interfaces/srv/detail/switch_mode__rosidl_typesupport_fastrtps_c.h
+[23.668s] -- Installing: /opt/avoidance_tools/install/capella_ros_service_interfaces/include/capella_ros_service_interfaces/capella_ros_service_interfaces/srv/detail/stop_detect_apriltag__rosidl_typesupport_fastrtps_c.h
+[23.669s] -- Installing: /opt/avoidance_tools/install/capella_ros_service_interfaces/include/capella_ros_service_interfaces/capella_ros_service_interfaces/srv/detail/is_in_charger_range__rosidl_typesupport_fastrtps_c.h
+[23.669s] -- Installing: /opt/avoidance_tools/install/capella_ros_service_interfaces/include/capella_ros_service_interfaces/capella_ros_service_interfaces/srv/detail/get_detect_apriltag_status__rosidl_typesupport_fastrtps_c.h
+[23.669s] -- Installing: /opt/avoidance_tools/install/capella_ros_service_interfaces/include/capella_ros_service_interfaces/capella_ros_service_interfaces/srv/detail/nav_launch_mode__rosidl_typesupport_fastrtps_c.h
+[23.669s] -- Installing: /opt/avoidance_tools/install/capella_ros_service_interfaces/include/capella_ros_service_interfaces/capella_ros_service_interfaces/srv/detail/dock_start__rosidl_typesupport_fastrtps_c.h
+[23.669s] -- Installing: /opt/avoidance_tools/install/capella_ros_service_interfaces/include/capella_ros_service_interfaces/capella_ros_service_interfaces/srv/detail/infrared_face_detection__rosidl_typesupport_fastrtps_c.h
+[23.669s] -- Installing: /opt/avoidance_tools/install/capella_ros_service_interfaces/include/capella_ros_service_interfaces/capella_ros_service_interfaces/srv/detail/switch_resolution__rosidl_typesupport_fastrtps_c.h
+[23.669s] -- Installing: /opt/avoidance_tools/install/capella_ros_service_interfaces/include/capella_ros_service_interfaces/capella_ros_service_interfaces/srv/detail/cartographer_mode__rosidl_typesupport_fastrtps_c.h
+[23.669s] -- Installing: /opt/avoidance_tools/install/capella_ros_service_interfaces/include/capella_ros_service_interfaces/capella_ros_service_interfaces/srv/detail/charge_start__rosidl_typesupport_fastrtps_c.h
+[23.669s] -- Installing: /opt/avoidance_tools/install/capella_ros_service_interfaces/include/capella_ros_service_interfaces/capella_ros_service_interfaces/srv/detail/start_detect_apriltag__rosidl_typesupport_fastrtps_c.h
+[23.669s] -- Installing: /opt/avoidance_tools/install/capella_ros_service_interfaces/include/capella_ros_service_interfaces/capella_ros_service_interfaces/srv/detail/stop_nav_and_carto__rosidl_typesupport_fastrtps_c.h
+[23.669s] -- Up-to-date: /opt/avoidance_tools/install/capella_ros_service_interfaces/include/capella_ros_service_interfaces/capella_ros_service_interfaces/action
+[23.670s] -- Up-to-date: /opt/avoidance_tools/install/capella_ros_service_interfaces/include/capella_ros_service_interfaces/capella_ros_service_interfaces/action/detail
+[23.670s] -- Installing: /opt/avoidance_tools/install/capella_ros_service_interfaces/include/capella_ros_service_interfaces/capella_ros_service_interfaces/action/detail/undock__rosidl_typesupport_fastrtps_c.h
+[23.670s] -- Installing: /opt/avoidance_tools/install/capella_ros_service_interfaces/lib/libcapella_ros_service_interfaces__rosidl_typesupport_fastrtps_c.so
+[23.670s] -- Set runtime path of "/opt/avoidance_tools/install/capella_ros_service_interfaces/lib/libcapella_ros_service_interfaces__rosidl_typesupport_fastrtps_c.so" to ""
+[23.670s] -- Up-to-date: /opt/avoidance_tools/install/capella_ros_service_interfaces/include/capella_ros_service_interfaces/capella_ros_service_interfaces
+[23.670s] -- Up-to-date: /opt/avoidance_tools/install/capella_ros_service_interfaces/include/capella_ros_service_interfaces/capella_ros_service_interfaces/msg
+[23.670s] -- Up-to-date: /opt/avoidance_tools/install/capella_ros_service_interfaces/include/capella_ros_service_interfaces/capella_ros_service_interfaces/msg/detail
+[23.670s] -- Installing: /opt/avoidance_tools/install/capella_ros_service_interfaces/include/capella_ros_service_interfaces/capella_ros_service_interfaces/msg/detail/hazard_detection__rosidl_typesupport_introspection_c.h
+[23.670s] -- Installing: /opt/avoidance_tools/install/capella_ros_service_interfaces/include/capella_ros_service_interfaces/capella_ros_service_interfaces/msg/detail/person_distance__rosidl_typesupport_introspection_c.h
+[23.670s] -- Installing: /opt/avoidance_tools/install/capella_ros_service_interfaces/include/capella_ros_service_interfaces/capella_ros_service_interfaces/msg/detail/mission_status__rosidl_typesupport_introspection_c.h
+[23.670s] -- Installing: /opt/avoidance_tools/install/capella_ros_service_interfaces/include/capella_ros_service_interfaces/capella_ros_service_interfaces/msg/detail/irtemperature_data__rosidl_typesupport_introspection_c.h
+[23.670s] -- Installing: /opt/avoidance_tools/install/capella_ros_service_interfaces/include/capella_ros_service_interfaces/capella_ros_service_interfaces/msg/detail/irsdk_data__rosidl_typesupport_introspection_c.h
+[23.670s] -- Installing: /opt/avoidance_tools/install/capella_ros_service_interfaces/include/capella_ros_service_interfaces/capella_ros_service_interfaces/msg/detail/irimage_data__type_support.c
+[23.671s] -- Installing: /opt/avoidance_tools/install/capella_ros_service_interfaces/include/capella_ros_service_interfaces/capella_ros_service_interfaces/msg/detail/sensor_data_status__type_support.c
+[23.671s] -- Installing: /opt/avoidance_tools/install/capella_ros_service_interfaces/include/capella_ros_service_interfaces/capella_ros_service_interfaces/msg/detail/hazard_detection__type_support.c
+[23.671s] -- Installing: /opt/avoidance_tools/install/capella_ros_service_interfaces/include/capella_ros_service_interfaces/capella_ros_service_interfaces/msg/detail/sensor_data_status__rosidl_typesupport_introspection_c.h
+[23.671s] -- Installing: /opt/avoidance_tools/install/capella_ros_service_interfaces/include/capella_ros_service_interfaces/capella_ros_service_interfaces/msg/detail/irtemperature_data__type_support.c
+[23.671s] -- Installing: /opt/avoidance_tools/install/capella_ros_service_interfaces/include/capella_ros_service_interfaces/capella_ros_service_interfaces/msg/detail/hazard_detection_vector__type_support.c
+[23.671s] -- Installing: /opt/avoidance_tools/install/capella_ros_service_interfaces/include/capella_ros_service_interfaces/capella_ros_service_interfaces/msg/detail/compressed_occupancy_grid__rosidl_typesupport_introspection_c.h
+[23.671s] -- Installing: /opt/avoidance_tools/install/capella_ros_service_interfaces/include/capella_ros_service_interfaces/capella_ros_service_interfaces/msg/detail/charge_marker_visible__type_support.c
+[23.671s] -- Installing: /opt/avoidance_tools/install/capella_ros_service_interfaces/include/capella_ros_service_interfaces/capella_ros_service_interfaces/msg/detail/rgb_camera_resolution__type_support.c
+[23.671s] -- Installing: /opt/avoidance_tools/install/capella_ros_service_interfaces/include/capella_ros_service_interfaces/capella_ros_service_interfaces/msg/detail/hazard_detection_vector__rosidl_typesupport_introspection_c.h
+[23.672s] -- Installing: /opt/avoidance_tools/install/capella_ros_service_interfaces/include/capella_ros_service_interfaces/capella_ros_service_interfaces/msg/detail/irsdk_data__type_support.c
+[23.672s] -- Installing: /opt/avoidance_tools/install/capella_ros_service_interfaces/include/capella_ros_service_interfaces/capella_ros_service_interfaces/msg/detail/rgb_camera_resolution__rosidl_typesupport_introspection_c.h
+[23.672s] -- Installing: /opt/avoidance_tools/install/capella_ros_service_interfaces/include/capella_ros_service_interfaces/capella_ros_service_interfaces/msg/detail/irdetection_status__rosidl_typesupport_introspection_c.h
+[23.672s] -- Installing: /opt/avoidance_tools/install/capella_ros_service_interfaces/include/capella_ros_service_interfaces/capella_ros_service_interfaces/msg/detail/person_distance__type_support.c
+[23.672s] -- Installing: /opt/avoidance_tools/install/capella_ros_service_interfaces/include/capella_ros_service_interfaces/capella_ros_service_interfaces/msg/detail/compressed_occupancy_grid__type_support.c
+[23.672s] -- Installing: /opt/avoidance_tools/install/capella_ros_service_interfaces/include/capella_ros_service_interfaces/capella_ros_service_interfaces/msg/detail/charge_marker_visible__rosidl_typesupport_introspection_c.h
+[23.672s] -- Installing: /opt/avoidance_tools/install/capella_ros_service_interfaces/include/capella_ros_service_interfaces/capella_ros_service_interfaces/msg/detail/mission_status__type_support.c
+[23.673s] -- Installing: /opt/avoidance_tools/install/capella_ros_service_interfaces/include/capella_ros_service_interfaces/capella_ros_service_interfaces/msg/detail/irdetection_status__type_support.c
+[23.673s] -- Installing: /opt/avoidance_tools/install/capella_ros_service_interfaces/include/capella_ros_service_interfaces/capella_ros_service_interfaces/msg/detail/irimage_data__rosidl_typesupport_introspection_c.h
+[23.673s] -- Installing: /opt/avoidance_tools/install/capella_ros_service_interfaces/include/capella_ros_service_interfaces/capella_ros_service_interfaces/msg/detail/charge_state__type_support.c
+[23.673s] -- Installing: /opt/avoidance_tools/install/capella_ros_service_interfaces/include/capella_ros_service_interfaces/capella_ros_service_interfaces/msg/detail/charge_state__rosidl_typesupport_introspection_c.h
+[23.673s] -- Installing: /opt/avoidance_tools/install/capella_ros_service_interfaces/include/capella_ros_service_interfaces/capella_ros_service_interfaces/msg/rosidl_typesupport_introspection_c__visibility_control.h
+[23.673s] -- Up-to-date: /opt/avoidance_tools/install/capella_ros_service_interfaces/include/capella_ros_service_interfaces/capella_ros_service_interfaces/srv
+[23.673s] -- Up-to-date: /opt/avoidance_tools/install/capella_ros_service_interfaces/include/capella_ros_service_interfaces/capella_ros_service_interfaces/srv/detail
+[23.673s] -- Installing: /opt/avoidance_tools/install/capella_ros_service_interfaces/include/capella_ros_service_interfaces/capella_ros_service_interfaces/srv/detail/get_detect_apriltag_status__type_support.c
+[23.673s] -- Installing: /opt/avoidance_tools/install/capella_ros_service_interfaces/include/capella_ros_service_interfaces/capella_ros_service_interfaces/srv/detail/stop_detect_apriltag__type_support.c
+[23.673s] -- Installing: /opt/avoidance_tools/install/capella_ros_service_interfaces/include/capella_ros_service_interfaces/capella_ros_service_interfaces/srv/detail/dock_start__rosidl_typesupport_introspection_c.h
+[23.673s] -- Installing: /opt/avoidance_tools/install/capella_ros_service_interfaces/include/capella_ros_service_interfaces/capella_ros_service_interfaces/srv/detail/nav_launch_mode__type_support.c
+[23.673s] -- Installing: /opt/avoidance_tools/install/capella_ros_service_interfaces/include/capella_ros_service_interfaces/capella_ros_service_interfaces/srv/detail/start_detect_apriltag__type_support.c
+[23.673s] -- Installing: /opt/avoidance_tools/install/capella_ros_service_interfaces/include/capella_ros_service_interfaces/capella_ros_service_interfaces/srv/detail/infrared_face_detection__rosidl_typesupport_introspection_c.h
+[23.674s] -- Installing: /opt/avoidance_tools/install/capella_ros_service_interfaces/include/capella_ros_service_interfaces/capella_ros_service_interfaces/srv/detail/stop_nav_and_carto__type_support.c
+[23.674s] -- Installing: /opt/avoidance_tools/install/capella_ros_service_interfaces/include/capella_ros_service_interfaces/capella_ros_service_interfaces/srv/detail/is_in_charger_range__rosidl_typesupport_introspection_c.h
+[23.674s] -- Installing: /opt/avoidance_tools/install/capella_ros_service_interfaces/include/capella_ros_service_interfaces/capella_ros_service_interfaces/srv/detail/cartographer_mode__rosidl_typesupport_introspection_c.h
+[23.674s] -- Installing: /opt/avoidance_tools/install/capella_ros_service_interfaces/include/capella_ros_service_interfaces/capella_ros_service_interfaces/srv/detail/stop_nav_and_carto__rosidl_typesupport_introspection_c.h
+[23.674s] -- Installing: /opt/avoidance_tools/install/capella_ros_service_interfaces/include/capella_ros_service_interfaces/capella_ros_service_interfaces/srv/detail/switch_resolution__type_support.c
+[23.674s] -- Installing: /opt/avoidance_tools/install/capella_ros_service_interfaces/include/capella_ros_service_interfaces/capella_ros_service_interfaces/srv/detail/cartographer_mode__type_support.c
+[23.674s] -- Installing: /opt/avoidance_tools/install/capella_ros_service_interfaces/include/capella_ros_service_interfaces/capella_ros_service_interfaces/srv/detail/is_in_charger_range__type_support.c
+[23.674s] -- Installing: /opt/avoidance_tools/install/capella_ros_service_interfaces/include/capella_ros_service_interfaces/capella_ros_service_interfaces/srv/detail/switch_mode__rosidl_typesupport_introspection_c.h
+[23.674s] -- Installing: /opt/avoidance_tools/install/capella_ros_service_interfaces/include/capella_ros_service_interfaces/capella_ros_service_interfaces/srv/detail/charge_start__type_support.c
+[23.674s] -- Installing: /opt/avoidance_tools/install/capella_ros_service_interfaces/include/capella_ros_service_interfaces/capella_ros_service_interfaces/srv/detail/infrared_face_detection__type_support.c
+[23.674s] -- Installing: /opt/avoidance_tools/install/capella_ros_service_interfaces/include/capella_ros_service_interfaces/capella_ros_service_interfaces/srv/detail/stop_detect_apriltag__rosidl_typesupport_introspection_c.h
+[23.675s] -- Installing: /opt/avoidance_tools/install/capella_ros_service_interfaces/include/capella_ros_service_interfaces/capella_ros_service_interfaces/srv/detail/dock_start__type_support.c
+[23.675s] -- Installing: /opt/avoidance_tools/install/capella_ros_service_interfaces/include/capella_ros_service_interfaces/capella_ros_service_interfaces/srv/detail/switch_mode__type_support.c
+[23.675s] -- Installing: /opt/avoidance_tools/install/capella_ros_service_interfaces/include/capella_ros_service_interfaces/capella_ros_service_interfaces/srv/detail/charge_start__rosidl_typesupport_introspection_c.h
+[23.675s] -- Installing: /opt/avoidance_tools/install/capella_ros_service_interfaces/include/capella_ros_service_interfaces/capella_ros_service_interfaces/srv/detail/switch_resolution__rosidl_typesupport_introspection_c.h
+[23.676s] -- Installing: /opt/avoidance_tools/install/capella_ros_service_interfaces/include/capella_ros_service_interfaces/capella_ros_service_interfaces/srv/detail/get_detect_apriltag_status__rosidl_typesupport_introspection_c.h
+[23.676s] -- Installing: /opt/avoidance_tools/install/capella_ros_service_interfaces/include/capella_ros_service_interfaces/capella_ros_service_interfaces/srv/detail/start_detect_apriltag__rosidl_typesupport_introspection_c.h
+[23.676s] -- Installing: /opt/avoidance_tools/install/capella_ros_service_interfaces/include/capella_ros_service_interfaces/capella_ros_service_interfaces/srv/detail/nav_launch_mode__rosidl_typesupport_introspection_c.h
+[23.676s] -- Up-to-date: /opt/avoidance_tools/install/capella_ros_service_interfaces/include/capella_ros_service_interfaces/capella_ros_service_interfaces/action
+[23.676s] -- Up-to-date: /opt/avoidance_tools/install/capella_ros_service_interfaces/include/capella_ros_service_interfaces/capella_ros_service_interfaces/action/detail
+[23.676s] -- Installing: /opt/avoidance_tools/install/capella_ros_service_interfaces/include/capella_ros_service_interfaces/capella_ros_service_interfaces/action/detail/undock__rosidl_typesupport_introspection_c.h
+[23.676s] -- Installing: /opt/avoidance_tools/install/capella_ros_service_interfaces/include/capella_ros_service_interfaces/capella_ros_service_interfaces/action/detail/undock__type_support.c
+[23.676s] -- Installing: /opt/avoidance_tools/install/capella_ros_service_interfaces/lib/libcapella_ros_service_interfaces__rosidl_typesupport_introspection_c.so
+[23.676s] -- Set runtime path of "/opt/avoidance_tools/install/capella_ros_service_interfaces/lib/libcapella_ros_service_interfaces__rosidl_typesupport_introspection_c.so" to ""
+[23.676s] -- Installing: /opt/avoidance_tools/install/capella_ros_service_interfaces/lib/libcapella_ros_service_interfaces__rosidl_typesupport_c.so
+[23.676s] -- Set runtime path of "/opt/avoidance_tools/install/capella_ros_service_interfaces/lib/libcapella_ros_service_interfaces__rosidl_typesupport_c.so" to ""
+[23.677s] -- Up-to-date: /opt/avoidance_tools/install/capella_ros_service_interfaces/include/capella_ros_service_interfaces/capella_ros_service_interfaces
+[23.677s] -- Up-to-date: /opt/avoidance_tools/install/capella_ros_service_interfaces/include/capella_ros_service_interfaces/capella_ros_service_interfaces/msg
+[23.677s] -- Installing: /opt/avoidance_tools/install/capella_ros_service_interfaces/include/capella_ros_service_interfaces/capella_ros_service_interfaces/msg/rgb_camera_resolution.hpp
+[23.677s] -- Installing: /opt/avoidance_tools/install/capella_ros_service_interfaces/include/capella_ros_service_interfaces/capella_ros_service_interfaces/msg/charge_state.hpp
+[23.677s] -- Installing: /opt/avoidance_tools/install/capella_ros_service_interfaces/include/capella_ros_service_interfaces/capella_ros_service_interfaces/msg/mission_status.hpp
+[23.677s] -- Installing: /opt/avoidance_tools/install/capella_ros_service_interfaces/include/capella_ros_service_interfaces/capella_ros_service_interfaces/msg/irimage_data.hpp
+[23.677s] -- Installing: /opt/avoidance_tools/install/capella_ros_service_interfaces/include/capella_ros_service_interfaces/capella_ros_service_interfaces/msg/irdetection_status.hpp
+[23.677s] -- Installing: /opt/avoidance_tools/install/capella_ros_service_interfaces/include/capella_ros_service_interfaces/capella_ros_service_interfaces/msg/compressed_occupancy_grid.hpp
+[23.678s] -- Installing: /opt/avoidance_tools/install/capella_ros_service_interfaces/include/capella_ros_service_interfaces/capella_ros_service_interfaces/msg/irtemperature_data.hpp
+[23.678s] -- Installing: /opt/avoidance_tools/install/capella_ros_service_interfaces/include/capella_ros_service_interfaces/capella_ros_service_interfaces/msg/charge_marker_visible.hpp
+[23.678s] -- Installing: /opt/avoidance_tools/install/capella_ros_service_interfaces/include/capella_ros_service_interfaces/capella_ros_service_interfaces/msg/person_distance.hpp
+[23.678s] -- Installing: /opt/avoidance_tools/install/capella_ros_service_interfaces/include/capella_ros_service_interfaces/capella_ros_service_interfaces/msg/hazard_detection_vector.hpp
+[23.678s] -- Up-to-date: /opt/avoidance_tools/install/capella_ros_service_interfaces/include/capella_ros_service_interfaces/capella_ros_service_interfaces/msg/detail
+[23.678s] -- Installing: /opt/avoidance_tools/install/capella_ros_service_interfaces/include/capella_ros_service_interfaces/capella_ros_service_interfaces/msg/detail/charge_marker_visible__struct.hpp
+[23.678s] -- Installing: /opt/avoidance_tools/install/capella_ros_service_interfaces/include/capella_ros_service_interfaces/capella_ros_service_interfaces/msg/detail/compressed_occupancy_grid__builder.hpp
+[23.678s] -- Installing: /opt/avoidance_tools/install/capella_ros_service_interfaces/include/capella_ros_service_interfaces/capella_ros_service_interfaces/msg/detail/charge_state__traits.hpp
+[23.678s] -- Installing: /opt/avoidance_tools/install/capella_ros_service_interfaces/include/capella_ros_service_interfaces/capella_ros_service_interfaces/msg/detail/hazard_detection_vector__traits.hpp
+[23.678s] -- Installing: /opt/avoidance_tools/install/capella_ros_service_interfaces/include/capella_ros_service_interfaces/capella_ros_service_interfaces/msg/detail/charge_marker_visible__builder.hpp
+[23.678s] -- Installing: /opt/avoidance_tools/install/capella_ros_service_interfaces/include/capella_ros_service_interfaces/capella_ros_service_interfaces/msg/detail/hazard_detection__traits.hpp
+[23.678s] -- Installing: /opt/avoidance_tools/install/capella_ros_service_interfaces/include/capella_ros_service_interfaces/capella_ros_service_interfaces/msg/detail/compressed_occupancy_grid__struct.hpp
+[23.679s] -- Installing: /opt/avoidance_tools/install/capella_ros_service_interfaces/include/capella_ros_service_interfaces/capella_ros_service_interfaces/msg/detail/person_distance__builder.hpp
+[23.679s] -- Installing: /opt/avoidance_tools/install/capella_ros_service_interfaces/include/capella_ros_service_interfaces/capella_ros_service_interfaces/msg/detail/sensor_data_status__traits.hpp
+[23.679s] -- Installing: /opt/avoidance_tools/install/capella_ros_service_interfaces/include/capella_ros_service_interfaces/capella_ros_service_interfaces/msg/detail/irtemperature_data__traits.hpp
+[23.679s] -- Installing: /opt/avoidance_tools/install/capella_ros_service_interfaces/include/capella_ros_service_interfaces/capella_ros_service_interfaces/msg/detail/irtemperature_data__struct.hpp
+[23.679s] -- Installing: /opt/avoidance_tools/install/capella_ros_service_interfaces/include/capella_ros_service_interfaces/capella_ros_service_interfaces/msg/detail/mission_status__struct.hpp
+[23.679s] -- Installing: /opt/avoidance_tools/install/capella_ros_service_interfaces/include/capella_ros_service_interfaces/capella_ros_service_interfaces/msg/detail/irimage_data__struct.hpp
+[23.679s] -- Installing: /opt/avoidance_tools/install/capella_ros_service_interfaces/include/capella_ros_service_interfaces/capella_ros_service_interfaces/msg/detail/person_distance__traits.hpp
+[23.679s] -- Installing: /opt/avoidance_tools/install/capella_ros_service_interfaces/include/capella_ros_service_interfaces/capella_ros_service_interfaces/msg/detail/irimage_data__builder.hpp
+[23.679s] -- Installing: /opt/avoidance_tools/install/capella_ros_service_interfaces/include/capella_ros_service_interfaces/capella_ros_service_interfaces/msg/detail/hazard_detection_vector__builder.hpp
+[23.679s] -- Installing: /opt/avoidance_tools/install/capella_ros_service_interfaces/include/capella_ros_service_interfaces/capella_ros_service_interfaces/msg/detail/irsdk_data__struct.hpp
+[23.679s] -- Installing: /opt/avoidance_tools/install/capella_ros_service_interfaces/include/capella_ros_service_interfaces/capella_ros_service_interfaces/msg/detail/person_distance__struct.hpp
+[23.679s] -- Installing: /opt/avoidance_tools/install/capella_ros_service_interfaces/include/capella_ros_service_interfaces/capella_ros_service_interfaces/msg/detail/compressed_occupancy_grid__traits.hpp
+[23.679s] -- Installing: /opt/avoidance_tools/install/capella_ros_service_interfaces/include/capella_ros_service_interfaces/capella_ros_service_interfaces/msg/detail/irtemperature_data__builder.hpp
+[23.679s] -- Installing: /opt/avoidance_tools/install/capella_ros_service_interfaces/include/capella_ros_service_interfaces/capella_ros_service_interfaces/msg/detail/charge_state__struct.hpp
+[23.679s] -- Installing: /opt/avoidance_tools/install/capella_ros_service_interfaces/include/capella_ros_service_interfaces/capella_ros_service_interfaces/msg/detail/irsdk_data__traits.hpp
+[23.679s] -- Installing: /opt/avoidance_tools/install/capella_ros_service_interfaces/include/capella_ros_service_interfaces/capella_ros_service_interfaces/msg/detail/rgb_camera_resolution__builder.hpp
+[23.680s] -- Installing: /opt/avoidance_tools/install/capella_ros_service_interfaces/include/capella_ros_service_interfaces/capella_ros_service_interfaces/msg/detail/sensor_data_status__builder.hpp
+[23.680s] -- Installing: /opt/avoidance_tools/install/capella_ros_service_interfaces/include/capella_ros_service_interfaces/capella_ros_service_interfaces/msg/detail/irsdk_data__builder.hpp
+[23.680s] -- Installing: /opt/avoidance_tools/install/capella_ros_service_interfaces/include/capella_ros_service_interfaces/capella_ros_service_interfaces/msg/detail/rgb_camera_resolution__struct.hpp
+[23.680s] -- Installing: /opt/avoidance_tools/install/capella_ros_service_interfaces/include/capella_ros_service_interfaces/capella_ros_service_interfaces/msg/detail/mission_status__builder.hpp
+[23.680s] -- Installing: /opt/avoidance_tools/install/capella_ros_service_interfaces/include/capella_ros_service_interfaces/capella_ros_service_interfaces/msg/detail/sensor_data_status__struct.hpp
+[23.680s] -- Installing: /opt/avoidance_tools/install/capella_ros_service_interfaces/include/capella_ros_service_interfaces/capella_ros_service_interfaces/msg/detail/hazard_detection__struct.hpp
+[23.680s] -- Installing: /opt/avoidance_tools/install/capella_ros_service_interfaces/include/capella_ros_service_interfaces/capella_ros_service_interfaces/msg/detail/irimage_data__traits.hpp
+[23.680s] -- Installing: /opt/avoidance_tools/install/capella_ros_service_interfaces/include/capella_ros_service_interfaces/capella_ros_service_interfaces/msg/detail/irdetection_status__traits.hpp
+[23.680s] -- Installing: /opt/avoidance_tools/install/capella_ros_service_interfaces/include/capella_ros_service_interfaces/capella_ros_service_interfaces/msg/detail/hazard_detection_vector__struct.hpp
+[23.680s] -- Installing: /opt/avoidance_tools/install/capella_ros_service_interfaces/include/capella_ros_service_interfaces/capella_ros_service_interfaces/msg/detail/rgb_camera_resolution__traits.hpp
+[23.680s] -- Installing: /opt/avoidance_tools/install/capella_ros_service_interfaces/include/capella_ros_service_interfaces/capella_ros_service_interfaces/msg/detail/irdetection_status__struct.hpp
+[23.680s] -- Installing: /opt/avoidance_tools/install/capella_ros_service_interfaces/include/capella_ros_service_interfaces/capella_ros_service_interfaces/msg/detail/mission_status__traits.hpp
+[23.680s] -- Installing: /opt/avoidance_tools/install/capella_ros_service_interfaces/include/capella_ros_service_interfaces/capella_ros_service_interfaces/msg/detail/hazard_detection__builder.hpp
+[23.680s] -- Installing: /opt/avoidance_tools/install/capella_ros_service_interfaces/include/capella_ros_service_interfaces/capella_ros_service_interfaces/msg/detail/charge_state__builder.hpp
+[23.681s] -- Installing: /opt/avoidance_tools/install/capella_ros_service_interfaces/include/capella_ros_service_interfaces/capella_ros_service_interfaces/msg/detail/charge_marker_visible__traits.hpp
+[23.681s] -- Installing: /opt/avoidance_tools/install/capella_ros_service_interfaces/include/capella_ros_service_interfaces/capella_ros_service_interfaces/msg/detail/irdetection_status__builder.hpp
+[23.681s] -- Installing: /opt/avoidance_tools/install/capella_ros_service_interfaces/include/capella_ros_service_interfaces/capella_ros_service_interfaces/msg/sensor_data_status.hpp
+[23.681s] -- Installing: /opt/avoidance_tools/install/capella_ros_service_interfaces/include/capella_ros_service_interfaces/capella_ros_service_interfaces/msg/hazard_detection.hpp
+[23.681s] -- Installing: /opt/avoidance_tools/install/capella_ros_service_interfaces/include/capella_ros_service_interfaces/capella_ros_service_interfaces/msg/irsdk_data.hpp
+[23.681s] -- Up-to-date: /opt/avoidance_tools/install/capella_ros_service_interfaces/include/capella_ros_service_interfaces/capella_ros_service_interfaces/srv
+[23.681s] -- Installing: /opt/avoidance_tools/install/capella_ros_service_interfaces/include/capella_ros_service_interfaces/capella_ros_service_interfaces/srv/stop_nav_and_carto.hpp
+[23.681s] -- Installing: /opt/avoidance_tools/install/capella_ros_service_interfaces/include/capella_ros_service_interfaces/capella_ros_service_interfaces/srv/cartographer_mode.hpp
+[23.682s] -- Installing: /opt/avoidance_tools/install/capella_ros_service_interfaces/include/capella_ros_service_interfaces/capella_ros_service_interfaces/srv/is_in_charger_range.hpp
+[23.682s] -- Installing: /opt/avoidance_tools/install/capella_ros_service_interfaces/include/capella_ros_service_interfaces/capella_ros_service_interfaces/srv/start_detect_apriltag.hpp
+[23.682s] -- Installing: /opt/avoidance_tools/install/capella_ros_service_interfaces/include/capella_ros_service_interfaces/capella_ros_service_interfaces/srv/charge_start.hpp
+[23.682s] -- Installing: /opt/avoidance_tools/install/capella_ros_service_interfaces/include/capella_ros_service_interfaces/capella_ros_service_interfaces/srv/nav_launch_mode.hpp
+[23.682s] -- Installing: /opt/avoidance_tools/install/capella_ros_service_interfaces/include/capella_ros_service_interfaces/capella_ros_service_interfaces/srv/infrared_face_detection.hpp
+[23.682s] -- Up-to-date: /opt/avoidance_tools/install/capella_ros_service_interfaces/include/capella_ros_service_interfaces/capella_ros_service_interfaces/srv/detail
+[23.682s] -- Installing: /opt/avoidance_tools/install/capella_ros_service_interfaces/include/capella_ros_service_interfaces/capella_ros_service_interfaces/srv/detail/get_detect_apriltag_status__traits.hpp
+[23.683s] -- Installing: /opt/avoidance_tools/install/capella_ros_service_interfaces/include/capella_ros_service_interfaces/capella_ros_service_interfaces/srv/detail/stop_detect_apriltag__struct.hpp
+[23.683s] -- Installing: /opt/avoidance_tools/install/capella_ros_service_interfaces/include/capella_ros_service_interfaces/capella_ros_service_interfaces/srv/detail/dock_start__traits.hpp
+[23.683s] -- Installing: /opt/avoidance_tools/install/capella_ros_service_interfaces/include/capella_ros_service_interfaces/capella_ros_service_interfaces/srv/detail/charge_start__builder.hpp
+[23.683s] -- Installing: /opt/avoidance_tools/install/capella_ros_service_interfaces/include/capella_ros_service_interfaces/capella_ros_service_interfaces/srv/detail/stop_nav_and_carto__builder.hpp
+[23.683s] -- Installing: /opt/avoidance_tools/install/capella_ros_service_interfaces/include/capella_ros_service_interfaces/capella_ros_service_interfaces/srv/detail/dock_start__builder.hpp
+[23.683s] -- Installing: /opt/avoidance_tools/install/capella_ros_service_interfaces/include/capella_ros_service_interfaces/capella_ros_service_interfaces/srv/detail/nav_launch_mode__struct.hpp
+[23.683s] -- Installing: /opt/avoidance_tools/install/capella_ros_service_interfaces/include/capella_ros_service_interfaces/capella_ros_service_interfaces/srv/detail/cartographer_mode__builder.hpp
+[23.683s] -- Installing: /opt/avoidance_tools/install/capella_ros_service_interfaces/include/capella_ros_service_interfaces/capella_ros_service_interfaces/srv/detail/cartographer_mode__struct.hpp
+[23.683s] -- Installing: /opt/avoidance_tools/install/capella_ros_service_interfaces/include/capella_ros_service_interfaces/capella_ros_service_interfaces/srv/detail/charge_start__struct.hpp
+[23.684s] -- Installing: /opt/avoidance_tools/install/capella_ros_service_interfaces/include/capella_ros_service_interfaces/capella_ros_service_interfaces/srv/detail/stop_nav_and_carto__struct.hpp
+[23.684s] -- Installing: /opt/avoidance_tools/install/capella_ros_service_interfaces/include/capella_ros_service_interfaces/capella_ros_service_interfaces/srv/detail/start_detect_apriltag__struct.hpp
+[23.684s] -- Installing: /opt/avoidance_tools/install/capella_ros_service_interfaces/include/capella_ros_service_interfaces/capella_ros_service_interfaces/srv/detail/switch_resolution__builder.hpp
+[23.684s] -- Installing: /opt/avoidance_tools/install/capella_ros_service_interfaces/include/capella_ros_service_interfaces/capella_ros_service_interfaces/srv/detail/switch_mode__struct.hpp
+[23.684s] -- Installing: /opt/avoidance_tools/install/capella_ros_service_interfaces/include/capella_ros_service_interfaces/capella_ros_service_interfaces/srv/detail/start_detect_apriltag__builder.hpp
+[23.684s] -- Installing: /opt/avoidance_tools/install/capella_ros_service_interfaces/include/capella_ros_service_interfaces/capella_ros_service_interfaces/srv/detail/stop_detect_apriltag__traits.hpp
+[23.685s] -- Installing: /opt/avoidance_tools/install/capella_ros_service_interfaces/include/capella_ros_service_interfaces/capella_ros_service_interfaces/srv/detail/switch_mode__builder.hpp
+[23.685s] -- Installing: /opt/avoidance_tools/install/capella_ros_service_interfaces/include/capella_ros_service_interfaces/capella_ros_service_interfaces/srv/detail/is_in_charger_range__traits.hpp
+[23.685s] -- Installing: /opt/avoidance_tools/install/capella_ros_service_interfaces/include/capella_ros_service_interfaces/capella_ros_service_interfaces/srv/detail/is_in_charger_range__builder.hpp
+[23.685s] -- Installing: /opt/avoidance_tools/install/capella_ros_service_interfaces/include/capella_ros_service_interfaces/capella_ros_service_interfaces/srv/detail/nav_launch_mode__traits.hpp
+[23.685s] -- Installing: /opt/avoidance_tools/install/capella_ros_service_interfaces/include/capella_ros_service_interfaces/capella_ros_service_interfaces/srv/detail/get_detect_apriltag_status__struct.hpp
+[23.685s] -- Installing: /opt/avoidance_tools/install/capella_ros_service_interfaces/include/capella_ros_service_interfaces/capella_ros_service_interfaces/srv/detail/switch_resolution__struct.hpp
+[23.685s] -- Installing: /opt/avoidance_tools/install/capella_ros_service_interfaces/include/capella_ros_service_interfaces/capella_ros_service_interfaces/srv/detail/dock_start__struct.hpp
+[23.685s] -- Installing: /opt/avoidance_tools/install/capella_ros_service_interfaces/include/capella_ros_service_interfaces/capella_ros_service_interfaces/srv/detail/get_detect_apriltag_status__builder.hpp
+[23.685s] -- Installing: /opt/avoidance_tools/install/capella_ros_service_interfaces/include/capella_ros_service_interfaces/capella_ros_service_interfaces/srv/detail/is_in_charger_range__struct.hpp
+[23.685s] -- Installing: /opt/avoidance_tools/install/capella_ros_service_interfaces/include/capella_ros_service_interfaces/capella_ros_service_interfaces/srv/detail/cartographer_mode__traits.hpp
+[23.685s] -- Installing: /opt/avoidance_tools/install/capella_ros_service_interfaces/include/capella_ros_service_interfaces/capella_ros_service_interfaces/srv/detail/stop_nav_and_carto__traits.hpp
+[23.685s] -- Installing: /opt/avoidance_tools/install/capella_ros_service_interfaces/include/capella_ros_service_interfaces/capella_ros_service_interfaces/srv/detail/infrared_face_detection__traits.hpp
+[23.686s] -- Installing: /opt/avoidance_tools/install/capella_ros_service_interfaces/include/capella_ros_service_interfaces/capella_ros_service_interfaces/srv/detail/switch_resolution__traits.hpp
+[23.686s] -- Installing: /opt/avoidance_tools/install/capella_ros_service_interfaces/include/capella_ros_service_interfaces/capella_ros_service_interfaces/srv/detail/switch_mode__traits.hpp
+[23.686s] -- Installing: /opt/avoidance_tools/install/capella_ros_service_interfaces/include/capella_ros_service_interfaces/capella_ros_service_interfaces/srv/detail/charge_start__traits.hpp
+[23.686s] -- Installing: /opt/avoidance_tools/install/capella_ros_service_interfaces/include/capella_ros_service_interfaces/capella_ros_service_interfaces/srv/detail/nav_launch_mode__builder.hpp
+[23.686s] -- Installing: /opt/avoidance_tools/install/capella_ros_service_interfaces/include/capella_ros_service_interfaces/capella_ros_service_interfaces/srv/detail/infrared_face_detection__builder.hpp
+[23.686s] -- Installing: /opt/avoidance_tools/install/capella_ros_service_interfaces/include/capella_ros_service_interfaces/capella_ros_service_interfaces/srv/detail/infrared_face_detection__struct.hpp
+[23.686s] -- Installing: /opt/avoidance_tools/install/capella_ros_service_interfaces/include/capella_ros_service_interfaces/capella_ros_service_interfaces/srv/detail/stop_detect_apriltag__builder.hpp
+[23.686s] -- Installing: /opt/avoidance_tools/install/capella_ros_service_interfaces/include/capella_ros_service_interfaces/capella_ros_service_interfaces/srv/detail/start_detect_apriltag__traits.hpp
+[23.686s] -- Installing: /opt/avoidance_tools/install/capella_ros_service_interfaces/include/capella_ros_service_interfaces/capella_ros_service_interfaces/srv/get_detect_apriltag_status.hpp
+[23.686s] -- Installing: /opt/avoidance_tools/install/capella_ros_service_interfaces/include/capella_ros_service_interfaces/capella_ros_service_interfaces/srv/stop_detect_apriltag.hpp
+[23.686s] -- Installing: /opt/avoidance_tools/install/capella_ros_service_interfaces/include/capella_ros_service_interfaces/capella_ros_service_interfaces/srv/switch_resolution.hpp
+[23.687s] -- Installing: /opt/avoidance_tools/install/capella_ros_service_interfaces/include/capella_ros_service_interfaces/capella_ros_service_interfaces/srv/switch_mode.hpp
+[23.687s] -- Installing: /opt/avoidance_tools/install/capella_ros_service_interfaces/include/capella_ros_service_interfaces/capella_ros_service_interfaces/srv/dock_start.hpp
+[23.688s] -- Up-to-date: /opt/avoidance_tools/install/capella_ros_service_interfaces/include/capella_ros_service_interfaces/capella_ros_service_interfaces/action
+[23.688s] -- Installing: /opt/avoidance_tools/install/capella_ros_service_interfaces/include/capella_ros_service_interfaces/capella_ros_service_interfaces/action/undock.hpp
+[23.688s] -- Up-to-date: /opt/avoidance_tools/install/capella_ros_service_interfaces/include/capella_ros_service_interfaces/capella_ros_service_interfaces/action/detail
+[23.688s] -- Installing: /opt/avoidance_tools/install/capella_ros_service_interfaces/include/capella_ros_service_interfaces/capella_ros_service_interfaces/action/detail/undock__builder.hpp
+[23.688s] -- Installing: /opt/avoidance_tools/install/capella_ros_service_interfaces/include/capella_ros_service_interfaces/capella_ros_service_interfaces/action/detail/undock__traits.hpp
+[23.688s] -- Installing: /opt/avoidance_tools/install/capella_ros_service_interfaces/include/capella_ros_service_interfaces/capella_ros_service_interfaces/action/detail/undock__struct.hpp
+[23.688s] -- Up-to-date: /opt/avoidance_tools/install/capella_ros_service_interfaces/include/capella_ros_service_interfaces/capella_ros_service_interfaces
+[23.688s] -- Up-to-date: /opt/avoidance_tools/install/capella_ros_service_interfaces/include/capella_ros_service_interfaces/capella_ros_service_interfaces/msg
+[23.688s] -- Up-to-date: /opt/avoidance_tools/install/capella_ros_service_interfaces/include/capella_ros_service_interfaces/capella_ros_service_interfaces/msg/detail
+[23.689s] -- Installing: /opt/avoidance_tools/install/capella_ros_service_interfaces/include/capella_ros_service_interfaces/capella_ros_service_interfaces/msg/detail/sensor_data_status__rosidl_typesupport_fastrtps_cpp.hpp
+[23.689s] -- Installing: /opt/avoidance_tools/install/capella_ros_service_interfaces/include/capella_ros_service_interfaces/capella_ros_service_interfaces/msg/detail/rgb_camera_resolution__rosidl_typesupport_fastrtps_cpp.hpp
+[23.689s] -- Installing: /opt/avoidance_tools/install/capella_ros_service_interfaces/include/capella_ros_service_interfaces/capella_ros_service_interfaces/msg/detail/irimage_data__rosidl_typesupport_fastrtps_cpp.hpp
+[23.689s] -- Installing: /opt/avoidance_tools/install/capella_ros_service_interfaces/include/capella_ros_service_interfaces/capella_ros_service_interfaces/msg/detail/compressed_occupancy_grid__rosidl_typesupport_fastrtps_cpp.hpp
+[23.689s] -- Installing: /opt/avoidance_tools/install/capella_ros_service_interfaces/include/capella_ros_service_interfaces/capella_ros_service_interfaces/msg/detail/charge_state__rosidl_typesupport_fastrtps_cpp.hpp
+[23.689s] -- Installing: /opt/avoidance_tools/install/capella_ros_service_interfaces/include/capella_ros_service_interfaces/capella_ros_service_interfaces/msg/detail/irsdk_data__rosidl_typesupport_fastrtps_cpp.hpp
+[23.689s] -- Installing: /opt/avoidance_tools/install/capella_ros_service_interfaces/include/capella_ros_service_interfaces/capella_ros_service_interfaces/msg/detail/dds_fastrtps
+[23.689s] -- Installing: /opt/avoidance_tools/install/capella_ros_service_interfaces/include/capella_ros_service_interfaces/capella_ros_service_interfaces/msg/detail/person_distance__rosidl_typesupport_fastrtps_cpp.hpp
+[23.689s] -- Installing: /opt/avoidance_tools/install/capella_ros_service_interfaces/include/capella_ros_service_interfaces/capella_ros_service_interfaces/msg/detail/hazard_detection__rosidl_typesupport_fastrtps_cpp.hpp
+[23.689s] -- Installing: /opt/avoidance_tools/install/capella_ros_service_interfaces/include/capella_ros_service_interfaces/capella_ros_service_interfaces/msg/detail/irdetection_status__rosidl_typesupport_fastrtps_cpp.hpp
+[23.689s] -- Installing: /opt/avoidance_tools/install/capella_ros_service_interfaces/include/capella_ros_service_interfaces/capella_ros_service_interfaces/msg/detail/charge_marker_visible__rosidl_typesupport_fastrtps_cpp.hpp
+[23.690s] -- Installing: /opt/avoidance_tools/install/capella_ros_service_interfaces/include/capella_ros_service_interfaces/capella_ros_service_interfaces/msg/detail/mission_status__rosidl_typesupport_fastrtps_cpp.hpp
+[23.690s] -- Installing: /opt/avoidance_tools/install/capella_ros_service_interfaces/include/capella_ros_service_interfaces/capella_ros_service_interfaces/msg/detail/irtemperature_data__rosidl_typesupport_fastrtps_cpp.hpp
+[23.690s] -- Installing: /opt/avoidance_tools/install/capella_ros_service_interfaces/include/capella_ros_service_interfaces/capella_ros_service_interfaces/msg/detail/hazard_detection_vector__rosidl_typesupport_fastrtps_cpp.hpp
+[23.690s] -- Installing: /opt/avoidance_tools/install/capella_ros_service_interfaces/include/capella_ros_service_interfaces/capella_ros_service_interfaces/msg/rosidl_typesupport_fastrtps_cpp__visibility_control.h
+[23.690s] -- Up-to-date: /opt/avoidance_tools/install/capella_ros_service_interfaces/include/capella_ros_service_interfaces/capella_ros_service_interfaces/srv
+[23.690s] -- Up-to-date: /opt/avoidance_tools/install/capella_ros_service_interfaces/include/capella_ros_service_interfaces/capella_ros_service_interfaces/srv/detail
+[23.690s] -- Installing: /opt/avoidance_tools/install/capella_ros_service_interfaces/include/capella_ros_service_interfaces/capella_ros_service_interfaces/srv/detail/stop_detect_apriltag__rosidl_typesupport_fastrtps_cpp.hpp
+[23.690s] -- Installing: /opt/avoidance_tools/install/capella_ros_service_interfaces/include/capella_ros_service_interfaces/capella_ros_service_interfaces/srv/detail/stop_nav_and_carto__rosidl_typesupport_fastrtps_cpp.hpp
+[23.690s] -- Installing: /opt/avoidance_tools/install/capella_ros_service_interfaces/include/capella_ros_service_interfaces/capella_ros_service_interfaces/srv/detail/cartographer_mode__rosidl_typesupport_fastrtps_cpp.hpp
+[23.690s] -- Installing: /opt/avoidance_tools/install/capella_ros_service_interfaces/include/capella_ros_service_interfaces/capella_ros_service_interfaces/srv/detail/charge_start__rosidl_typesupport_fastrtps_cpp.hpp
+[23.690s] -- Installing: /opt/avoidance_tools/install/capella_ros_service_interfaces/include/capella_ros_service_interfaces/capella_ros_service_interfaces/srv/detail/is_in_charger_range__rosidl_typesupport_fastrtps_cpp.hpp
+[23.690s] -- Installing: /opt/avoidance_tools/install/capella_ros_service_interfaces/include/capella_ros_service_interfaces/capella_ros_service_interfaces/srv/detail/dds_fastrtps
+[23.690s] -- Installing: /opt/avoidance_tools/install/capella_ros_service_interfaces/include/capella_ros_service_interfaces/capella_ros_service_interfaces/srv/detail/start_detect_apriltag__rosidl_typesupport_fastrtps_cpp.hpp
+[23.690s] -- Installing: /opt/avoidance_tools/install/capella_ros_service_interfaces/include/capella_ros_service_interfaces/capella_ros_service_interfaces/srv/detail/dock_start__rosidl_typesupport_fastrtps_cpp.hpp
+[23.691s] -- Installing: /opt/avoidance_tools/install/capella_ros_service_interfaces/include/capella_ros_service_interfaces/capella_ros_service_interfaces/srv/detail/get_detect_apriltag_status__rosidl_typesupport_fastrtps_cpp.hpp
+[23.691s] -- Installing: /opt/avoidance_tools/install/capella_ros_service_interfaces/include/capella_ros_service_interfaces/capella_ros_service_interfaces/srv/detail/switch_resolution__rosidl_typesupport_fastrtps_cpp.hpp
+[23.691s] -- Installing: /opt/avoidance_tools/install/capella_ros_service_interfaces/include/capella_ros_service_interfaces/capella_ros_service_interfaces/srv/detail/infrared_face_detection__rosidl_typesupport_fastrtps_cpp.hpp
+[23.691s] -- Installing: /opt/avoidance_tools/install/capella_ros_service_interfaces/include/capella_ros_service_interfaces/capella_ros_service_interfaces/srv/detail/nav_launch_mode__rosidl_typesupport_fastrtps_cpp.hpp
+[23.691s] -- Installing: /opt/avoidance_tools/install/capella_ros_service_interfaces/include/capella_ros_service_interfaces/capella_ros_service_interfaces/srv/detail/switch_mode__rosidl_typesupport_fastrtps_cpp.hpp
+[23.691s] -- Up-to-date: /opt/avoidance_tools/install/capella_ros_service_interfaces/include/capella_ros_service_interfaces/capella_ros_service_interfaces/action
+[23.691s] -- Up-to-date: /opt/avoidance_tools/install/capella_ros_service_interfaces/include/capella_ros_service_interfaces/capella_ros_service_interfaces/action/detail
+[23.691s] -- Installing: /opt/avoidance_tools/install/capella_ros_service_interfaces/include/capella_ros_service_interfaces/capella_ros_service_interfaces/action/detail/dds_fastrtps
+[23.691s] -- Installing: /opt/avoidance_tools/install/capella_ros_service_interfaces/include/capella_ros_service_interfaces/capella_ros_service_interfaces/action/detail/undock__rosidl_typesupport_fastrtps_cpp.hpp
+[23.691s] -- Installing: /opt/avoidance_tools/install/capella_ros_service_interfaces/lib/libcapella_ros_service_interfaces__rosidl_typesupport_fastrtps_cpp.so
+[23.691s] -- Set runtime path of "/opt/avoidance_tools/install/capella_ros_service_interfaces/lib/libcapella_ros_service_interfaces__rosidl_typesupport_fastrtps_cpp.so" to ""
+[23.692s] -- Up-to-date: /opt/avoidance_tools/install/capella_ros_service_interfaces/include/capella_ros_service_interfaces/capella_ros_service_interfaces
+[23.692s] -- Up-to-date: /opt/avoidance_tools/install/capella_ros_service_interfaces/include/capella_ros_service_interfaces/capella_ros_service_interfaces/msg
+[23.692s] -- Up-to-date: /opt/avoidance_tools/install/capella_ros_service_interfaces/include/capella_ros_service_interfaces/capella_ros_service_interfaces/msg/detail
+[23.692s] -- Installing: /opt/avoidance_tools/install/capella_ros_service_interfaces/include/capella_ros_service_interfaces/capella_ros_service_interfaces/msg/detail/sensor_data_status__rosidl_typesupport_introspection_cpp.hpp
+[23.692s] -- Installing: /opt/avoidance_tools/install/capella_ros_service_interfaces/include/capella_ros_service_interfaces/capella_ros_service_interfaces/msg/detail/sensor_data_status__type_support.cpp
+[23.692s] -- Installing: /opt/avoidance_tools/install/capella_ros_service_interfaces/include/capella_ros_service_interfaces/capella_ros_service_interfaces/msg/detail/compressed_occupancy_grid__type_support.cpp
+[23.692s] -- Installing: /opt/avoidance_tools/install/capella_ros_service_interfaces/include/capella_ros_service_interfaces/capella_ros_service_interfaces/msg/detail/mission_status__type_support.cpp
+[23.692s] -- Installing: /opt/avoidance_tools/install/capella_ros_service_interfaces/include/capella_ros_service_interfaces/capella_ros_service_interfaces/msg/detail/irsdk_data__type_support.cpp
+[23.692s] -- Installing: /opt/avoidance_tools/install/capella_ros_service_interfaces/include/capella_ros_service_interfaces/capella_ros_service_interfaces/msg/detail/rgb_camera_resolution__type_support.cpp
+[23.692s] -- Installing: /opt/avoidance_tools/install/capella_ros_service_interfaces/include/capella_ros_service_interfaces/capella_ros_service_interfaces/msg/detail/mission_status__rosidl_typesupport_introspection_cpp.hpp
+[23.692s] -- Installing: /opt/avoidance_tools/install/capella_ros_service_interfaces/include/capella_ros_service_interfaces/capella_ros_service_interfaces/msg/detail/hazard_detection_vector__rosidl_typesupport_introspection_cpp.hpp
+[23.692s] -- Installing: /opt/avoidance_tools/install/capella_ros_service_interfaces/include/capella_ros_service_interfaces/capella_ros_service_interfaces/msg/detail/rgb_camera_resolution__rosidl_typesupport_introspection_cpp.hpp
+[23.692s] -- Installing: /opt/avoidance_tools/install/capella_ros_service_interfaces/include/capella_ros_service_interfaces/capella_ros_service_interfaces/msg/detail/charge_marker_visible__rosidl_typesupport_introspection_cpp.hpp
+[23.693s] -- Installing: /opt/avoidance_tools/install/capella_ros_service_interfaces/include/capella_ros_service_interfaces/capella_ros_service_interfaces/msg/detail/irtemperature_data__type_support.cpp
+[23.693s] -- Installing: /opt/avoidance_tools/install/capella_ros_service_interfaces/include/capella_ros_service_interfaces/capella_ros_service_interfaces/msg/detail/irdetection_status__rosidl_typesupport_introspection_cpp.hpp
+[23.693s] -- Installing: /opt/avoidance_tools/install/capella_ros_service_interfaces/include/capella_ros_service_interfaces/capella_ros_service_interfaces/msg/detail/irimage_data__rosidl_typesupport_introspection_cpp.hpp
+[23.693s] -- Installing: /opt/avoidance_tools/install/capella_ros_service_interfaces/include/capella_ros_service_interfaces/capella_ros_service_interfaces/msg/detail/irdetection_status__type_support.cpp
+[23.693s] -- Installing: /opt/avoidance_tools/install/capella_ros_service_interfaces/include/capella_ros_service_interfaces/capella_ros_service_interfaces/msg/detail/person_distance__type_support.cpp
+[23.693s] -- Installing: /opt/avoidance_tools/install/capella_ros_service_interfaces/include/capella_ros_service_interfaces/capella_ros_service_interfaces/msg/detail/hazard_detection_vector__type_support.cpp
+[23.693s] -- Installing: /opt/avoidance_tools/install/capella_ros_service_interfaces/include/capella_ros_service_interfaces/capella_ros_service_interfaces/msg/detail/hazard_detection__rosidl_typesupport_introspection_cpp.hpp
+[23.693s] -- Installing: /opt/avoidance_tools/install/capella_ros_service_interfaces/include/capella_ros_service_interfaces/capella_ros_service_interfaces/msg/detail/charge_state__rosidl_typesupport_introspection_cpp.hpp
+[23.693s] -- Installing: /opt/avoidance_tools/install/capella_ros_service_interfaces/include/capella_ros_service_interfaces/capella_ros_service_interfaces/msg/detail/irtemperature_data__rosidl_typesupport_introspection_cpp.hpp
+[23.693s] -- Installing: /opt/avoidance_tools/install/capella_ros_service_interfaces/include/capella_ros_service_interfaces/capella_ros_service_interfaces/msg/detail/charge_marker_visible__type_support.cpp
+[23.693s] -- Installing: /opt/avoidance_tools/install/capella_ros_service_interfaces/include/capella_ros_service_interfaces/capella_ros_service_interfaces/msg/detail/person_distance__rosidl_typesupport_introspection_cpp.hpp
+[23.693s] -- Installing: /opt/avoidance_tools/install/capella_ros_service_interfaces/include/capella_ros_service_interfaces/capella_ros_service_interfaces/msg/detail/compressed_occupancy_grid__rosidl_typesupport_introspection_cpp.hpp
+[23.694s] -- Installing: /opt/avoidance_tools/install/capella_ros_service_interfaces/include/capella_ros_service_interfaces/capella_ros_service_interfaces/msg/detail/irimage_data__type_support.cpp
+[23.694s] -- Installing: /opt/avoidance_tools/install/capella_ros_service_interfaces/include/capella_ros_service_interfaces/capella_ros_service_interfaces/msg/detail/charge_state__type_support.cpp
+[23.694s] -- Installing: /opt/avoidance_tools/install/capella_ros_service_interfaces/include/capella_ros_service_interfaces/capella_ros_service_interfaces/msg/detail/irsdk_data__rosidl_typesupport_introspection_cpp.hpp
+[23.694s] -- Installing: /opt/avoidance_tools/install/capella_ros_service_interfaces/include/capella_ros_service_interfaces/capella_ros_service_interfaces/msg/detail/hazard_detection__type_support.cpp
+[23.694s] -- Up-to-date: /opt/avoidance_tools/install/capella_ros_service_interfaces/include/capella_ros_service_interfaces/capella_ros_service_interfaces/srv
+[23.694s] -- Up-to-date: /opt/avoidance_tools/install/capella_ros_service_interfaces/include/capella_ros_service_interfaces/capella_ros_service_interfaces/srv/detail
+[23.694s] -- Installing: /opt/avoidance_tools/install/capella_ros_service_interfaces/include/capella_ros_service_interfaces/capella_ros_service_interfaces/srv/detail/infrared_face_detection__rosidl_typesupport_introspection_cpp.hpp
+[23.694s] -- Installing: /opt/avoidance_tools/install/capella_ros_service_interfaces/include/capella_ros_service_interfaces/capella_ros_service_interfaces/srv/detail/is_in_charger_range__type_support.cpp
+[23.694s] -- Installing: /opt/avoidance_tools/install/capella_ros_service_interfaces/include/capella_ros_service_interfaces/capella_ros_service_interfaces/srv/detail/dock_start__rosidl_typesupport_introspection_cpp.hpp
+[23.694s] -- Installing: /opt/avoidance_tools/install/capella_ros_service_interfaces/include/capella_ros_service_interfaces/capella_ros_service_interfaces/srv/detail/charge_start__type_support.cpp
+[23.694s] -- Installing: /opt/avoidance_tools/install/capella_ros_service_interfaces/include/capella_ros_service_interfaces/capella_ros_service_interfaces/srv/detail/is_in_charger_range__rosidl_typesupport_introspection_cpp.hpp
+[23.694s] -- Installing: /opt/avoidance_tools/install/capella_ros_service_interfaces/include/capella_ros_service_interfaces/capella_ros_service_interfaces/srv/detail/charge_start__rosidl_typesupport_introspection_cpp.hpp
+[23.694s] -- Installing: /opt/avoidance_tools/install/capella_ros_service_interfaces/include/capella_ros_service_interfaces/capella_ros_service_interfaces/srv/detail/get_detect_apriltag_status__rosidl_typesupport_introspection_cpp.hpp
+[23.694s] -- Installing: /opt/avoidance_tools/install/capella_ros_service_interfaces/include/capella_ros_service_interfaces/capella_ros_service_interfaces/srv/detail/switch_mode__rosidl_typesupport_introspection_cpp.hpp
+[23.695s] -- Installing: /opt/avoidance_tools/install/capella_ros_service_interfaces/include/capella_ros_service_interfaces/capella_ros_service_interfaces/srv/detail/switch_resolution__rosidl_typesupport_introspection_cpp.hpp
+[23.695s] -- Installing: /opt/avoidance_tools/install/capella_ros_service_interfaces/include/capella_ros_service_interfaces/capella_ros_service_interfaces/srv/detail/cartographer_mode__rosidl_typesupport_introspection_cpp.hpp
+[23.695s] -- Installing: /opt/avoidance_tools/install/capella_ros_service_interfaces/include/capella_ros_service_interfaces/capella_ros_service_interfaces/srv/detail/stop_detect_apriltag__rosidl_typesupport_introspection_cpp.hpp
+[23.695s] -- Installing: /opt/avoidance_tools/install/capella_ros_service_interfaces/include/capella_ros_service_interfaces/capella_ros_service_interfaces/srv/detail/stop_detect_apriltag__type_support.cpp
+[23.695s] -- Installing: /opt/avoidance_tools/install/capella_ros_service_interfaces/include/capella_ros_service_interfaces/capella_ros_service_interfaces/srv/detail/start_detect_apriltag__type_support.cpp
+[23.695s] -- Installing: /opt/avoidance_tools/install/capella_ros_service_interfaces/include/capella_ros_service_interfaces/capella_ros_service_interfaces/srv/detail/nav_launch_mode__rosidl_typesupport_introspection_cpp.hpp
+[23.695s] -- Installing: /opt/avoidance_tools/install/capella_ros_service_interfaces/include/capella_ros_service_interfaces/capella_ros_service_interfaces/srv/detail/dock_start__type_support.cpp
+[23.695s] -- Installing: /opt/avoidance_tools/install/capella_ros_service_interfaces/include/capella_ros_service_interfaces/capella_ros_service_interfaces/srv/detail/switch_mode__type_support.cpp
+[23.695s] -- Installing: /opt/avoidance_tools/install/capella_ros_service_interfaces/include/capella_ros_service_interfaces/capella_ros_service_interfaces/srv/detail/stop_nav_and_carto__rosidl_typesupport_introspection_cpp.hpp
+[23.695s] -- Installing: /opt/avoidance_tools/install/capella_ros_service_interfaces/include/capella_ros_service_interfaces/capella_ros_service_interfaces/srv/detail/switch_resolution__type_support.cpp
+[23.695s] -- Installing: /opt/avoidance_tools/install/capella_ros_service_interfaces/include/capella_ros_service_interfaces/capella_ros_service_interfaces/srv/detail/nav_launch_mode__type_support.cpp
+[23.695s] -- Installing: /opt/avoidance_tools/install/capella_ros_service_interfaces/include/capella_ros_service_interfaces/capella_ros_service_interfaces/srv/detail/cartographer_mode__type_support.cpp
+[23.695s] -- Installing: /opt/avoidance_tools/install/capella_ros_service_interfaces/include/capella_ros_service_interfaces/capella_ros_service_interfaces/srv/detail/start_detect_apriltag__rosidl_typesupport_introspection_cpp.hpp
+[23.695s] -- Installing: /opt/avoidance_tools/install/capella_ros_service_interfaces/include/capella_ros_service_interfaces/capella_ros_service_interfaces/srv/detail/infrared_face_detection__type_support.cpp
+[23.695s] -- Installing: /opt/avoidance_tools/install/capella_ros_service_interfaces/include/capella_ros_service_interfaces/capella_ros_service_interfaces/srv/detail/get_detect_apriltag_status__type_support.cpp
+[23.696s] -- Installing: /opt/avoidance_tools/install/capella_ros_service_interfaces/include/capella_ros_service_interfaces/capella_ros_service_interfaces/srv/detail/stop_nav_and_carto__type_support.cpp
+[23.696s] -- Up-to-date: /opt/avoidance_tools/install/capella_ros_service_interfaces/include/capella_ros_service_interfaces/capella_ros_service_interfaces/action
+[23.696s] -- Up-to-date: /opt/avoidance_tools/install/capella_ros_service_interfaces/include/capella_ros_service_interfaces/capella_ros_service_interfaces/action/detail
+[23.696s] -- Installing: /opt/avoidance_tools/install/capella_ros_service_interfaces/include/capella_ros_service_interfaces/capella_ros_service_interfaces/action/detail/undock__rosidl_typesupport_introspection_cpp.hpp
+[23.696s] -- Installing: /opt/avoidance_tools/install/capella_ros_service_interfaces/include/capella_ros_service_interfaces/capella_ros_service_interfaces/action/detail/undock__type_support.cpp
+[23.696s] -- Installing: /opt/avoidance_tools/install/capella_ros_service_interfaces/lib/libcapella_ros_service_interfaces__rosidl_typesupport_introspection_cpp.so
+[23.696s] -- Set runtime path of "/opt/avoidance_tools/install/capella_ros_service_interfaces/lib/libcapella_ros_service_interfaces__rosidl_typesupport_introspection_cpp.so" to ""
+[23.696s] -- Installing: /opt/avoidance_tools/install/capella_ros_service_interfaces/lib/libcapella_ros_service_interfaces__rosidl_typesupport_cpp.so
+[23.696s] -- Set runtime path of "/opt/avoidance_tools/install/capella_ros_service_interfaces/lib/libcapella_ros_service_interfaces__rosidl_typesupport_cpp.so" to ""
+[23.696s] -- Installing: /opt/avoidance_tools/install/capella_ros_service_interfaces/share/capella_ros_service_interfaces/environment/pythonpath.sh
+[23.697s] -- Installing: /opt/avoidance_tools/install/capella_ros_service_interfaces/share/capella_ros_service_interfaces/environment/pythonpath.dsv
+[23.697s] -- Installing: /opt/avoidance_tools/install/capella_ros_service_interfaces/local/lib/python3.10/dist-packages/capella_ros_service_interfaces-0.0.0-py3.10.egg-info
+[23.697s] -- Installing: /opt/avoidance_tools/install/capella_ros_service_interfaces/local/lib/python3.10/dist-packages/capella_ros_service_interfaces-0.0.0-py3.10.egg-info/SOURCES.txt
+[23.697s] -- Installing: /opt/avoidance_tools/install/capella_ros_service_interfaces/local/lib/python3.10/dist-packages/capella_ros_service_interfaces-0.0.0-py3.10.egg-info/dependency_links.txt
+[23.697s] -- Installing: /opt/avoidance_tools/install/capella_ros_service_interfaces/local/lib/python3.10/dist-packages/capella_ros_service_interfaces-0.0.0-py3.10.egg-info/top_level.txt
+[23.697s] -- Installing: /opt/avoidance_tools/install/capella_ros_service_interfaces/local/lib/python3.10/dist-packages/capella_ros_service_interfaces-0.0.0-py3.10.egg-info/PKG-INFO
+[23.697s] -- Installing: /opt/avoidance_tools/install/capella_ros_service_interfaces/local/lib/python3.10/dist-packages/capella_ros_service_interfaces
+[23.697s] -- Installing: /opt/avoidance_tools/install/capella_ros_service_interfaces/local/lib/python3.10/dist-packages/capella_ros_service_interfaces/capella_ros_service_interfaces_s__rosidl_typesupport_introspection_c.cpython-310-x86_64-linux-gnu.so
+[23.697s] -- Installing: /opt/avoidance_tools/install/capella_ros_service_interfaces/local/lib/python3.10/dist-packages/capella_ros_service_interfaces/libcapella_ros_service_interfaces__rosidl_generator_py.so
+[23.697s] -- Installing: /opt/avoidance_tools/install/capella_ros_service_interfaces/local/lib/python3.10/dist-packages/capella_ros_service_interfaces/capella_ros_service_interfaces_s__rosidl_typesupport_fastrtps_c.cpython-310-x86_64-linux-gnu.so
+[23.697s] -- Installing: /opt/avoidance_tools/install/capella_ros_service_interfaces/local/lib/python3.10/dist-packages/capella_ros_service_interfaces/_capella_ros_service_interfaces_s.ep.rosidl_typesupport_fastrtps_c.c
+[23.697s] -- Installing: /opt/avoidance_tools/install/capella_ros_service_interfaces/local/lib/python3.10/dist-packages/capella_ros_service_interfaces/_capella_ros_service_interfaces_s.ep.rosidl_typesupport_introspection_c.c
+[23.697s] -- Installing: /opt/avoidance_tools/install/capella_ros_service_interfaces/local/lib/python3.10/dist-packages/capella_ros_service_interfaces/capella_ros_service_interfaces_s__rosidl_typesupport_c.cpython-310-x86_64-linux-gnu.so
+[23.697s] -- Installing: /opt/avoidance_tools/install/capella_ros_service_interfaces/local/lib/python3.10/dist-packages/capella_ros_service_interfaces/_capella_ros_service_interfaces_s.ep.rosidl_typesupport_c.c
+[23.697s] -- Installing: /opt/avoidance_tools/install/capella_ros_service_interfaces/local/lib/python3.10/dist-packages/capella_ros_service_interfaces/msg
+[23.697s] -- Installing: /opt/avoidance_tools/install/capella_ros_service_interfaces/local/lib/python3.10/dist-packages/capella_ros_service_interfaces/msg/_charge_state_s.c
+[23.697s] -- Installing: /opt/avoidance_tools/install/capella_ros_service_interfaces/local/lib/python3.10/dist-packages/capella_ros_service_interfaces/msg/_irimage_data_s.c
+[23.697s] -- Installing: /opt/avoidance_tools/install/capella_ros_service_interfaces/local/lib/python3.10/dist-packages/capella_ros_service_interfaces/msg/_mission_status.py
+[23.698s] -- Installing: /opt/avoidance_tools/install/capella_ros_service_interfaces/local/lib/python3.10/dist-packages/capella_ros_service_interfaces/msg/_sensor_data_status_s.c
+[23.698s] -- Installing: /opt/avoidance_tools/install/capella_ros_service_interfaces/local/lib/python3.10/dist-packages/capella_ros_service_interfaces/msg/_irimage_data.py
+[23.698s] -- Installing: /opt/avoidance_tools/install/capella_ros_service_interfaces/local/lib/python3.10/dist-packages/capella_ros_service_interfaces/msg/_hazard_detection_s.c
+[23.698s] -- Installing: /opt/avoidance_tools/install/capella_ros_service_interfaces/local/lib/python3.10/dist-packages/capella_ros_service_interfaces/msg/_irdetection_status.py
+[23.698s] -- Installing: /opt/avoidance_tools/install/capella_ros_service_interfaces/local/lib/python3.10/dist-packages/capella_ros_service_interfaces/msg/_irdetection_status_s.c
+[23.698s] -- Installing: /opt/avoidance_tools/install/capella_ros_service_interfaces/local/lib/python3.10/dist-packages/capella_ros_service_interfaces/msg/_compressed_occupancy_grid_s.c
+[23.698s] -- Installing: /opt/avoidance_tools/install/capella_ros_service_interfaces/local/lib/python3.10/dist-packages/capella_ros_service_interfaces/msg/_person_distance_s.c
+[23.698s] -- Installing: /opt/avoidance_tools/install/capella_ros_service_interfaces/local/lib/python3.10/dist-packages/capella_ros_service_interfaces/msg/_compressed_occupancy_grid.py
+[23.698s] -- Installing: /opt/avoidance_tools/install/capella_ros_service_interfaces/local/lib/python3.10/dist-packages/capella_ros_service_interfaces/msg/_rgb_camera_resolution.py
+[23.698s] -- Installing: /opt/avoidance_tools/install/capella_ros_service_interfaces/local/lib/python3.10/dist-packages/capella_ros_service_interfaces/msg/_irsdk_data.py
+[23.698s] -- Installing: /opt/avoidance_tools/install/capella_ros_service_interfaces/local/lib/python3.10/dist-packages/capella_ros_service_interfaces/msg/_hazard_detection_vector_s.c
+[23.698s] -- Installing: /opt/avoidance_tools/install/capella_ros_service_interfaces/local/lib/python3.10/dist-packages/capella_ros_service_interfaces/msg/_irtemperature_data_s.c
+[23.699s] -- Installing: /opt/avoidance_tools/install/capella_ros_service_interfaces/local/lib/python3.10/dist-packages/capella_ros_service_interfaces/msg/_charge_marker_visible_s.c
+[23.699s] -- Installing: /opt/avoidance_tools/install/capella_ros_service_interfaces/local/lib/python3.10/dist-packages/capella_ros_service_interfaces/msg/_person_distance.py
+[23.699s] -- Installing: /opt/avoidance_tools/install/capella_ros_service_interfaces/local/lib/python3.10/dist-packages/capella_ros_service_interfaces/msg/_mission_status_s.c
+[23.699s] -- Installing: /opt/avoidance_tools/install/capella_ros_service_interfaces/local/lib/python3.10/dist-packages/capella_ros_service_interfaces/msg/_irtemperature_data.py
+[23.699s] -- Installing: /opt/avoidance_tools/install/capella_ros_service_interfaces/local/lib/python3.10/dist-packages/capella_ros_service_interfaces/msg/_charge_marker_visible.py
+[23.699s] -- Installing: /opt/avoidance_tools/install/capella_ros_service_interfaces/local/lib/python3.10/dist-packages/capella_ros_service_interfaces/msg/_charge_state.py
+[23.699s] -- Installing: /opt/avoidance_tools/install/capella_ros_service_interfaces/local/lib/python3.10/dist-packages/capella_ros_service_interfaces/msg/_hazard_detection.py
+[23.699s] -- Installing: /opt/avoidance_tools/install/capella_ros_service_interfaces/local/lib/python3.10/dist-packages/capella_ros_service_interfaces/msg/_irsdk_data_s.c
+[23.699s] -- Installing: /opt/avoidance_tools/install/capella_ros_service_interfaces/local/lib/python3.10/dist-packages/capella_ros_service_interfaces/msg/_sensor_data_status.py
+[23.699s] -- Installing: /opt/avoidance_tools/install/capella_ros_service_interfaces/local/lib/python3.10/dist-packages/capella_ros_service_interfaces/msg/_hazard_detection_vector.py
+[23.699s] -- Installing: /opt/avoidance_tools/install/capella_ros_service_interfaces/local/lib/python3.10/dist-packages/capella_ros_service_interfaces/msg/__init__.py
+[23.700s] -- Installing: /opt/avoidance_tools/install/capella_ros_service_interfaces/local/lib/python3.10/dist-packages/capella_ros_service_interfaces/msg/_rgb_camera_resolution_s.c
+[23.700s] -- Installing: /opt/avoidance_tools/install/capella_ros_service_interfaces/local/lib/python3.10/dist-packages/capella_ros_service_interfaces/srv
+[23.700s] -- Installing: /opt/avoidance_tools/install/capella_ros_service_interfaces/local/lib/python3.10/dist-packages/capella_ros_service_interfaces/srv/_dock_start_s.c
+[23.700s] -- Installing: /opt/avoidance_tools/install/capella_ros_service_interfaces/local/lib/python3.10/dist-packages/capella_ros_service_interfaces/srv/_switch_mode_s.c
+[23.700s] -- Installing: /opt/avoidance_tools/install/capella_ros_service_interfaces/local/lib/python3.10/dist-packages/capella_ros_service_interfaces/srv/_charge_start_s.c
+[23.700s] -- Installing: /opt/avoidance_tools/install/capella_ros_service_interfaces/local/lib/python3.10/dist-packages/capella_ros_service_interfaces/srv/_infrared_face_detection.py
+[23.700s] -- Installing: /opt/avoidance_tools/install/capella_ros_service_interfaces/local/lib/python3.10/dist-packages/capella_ros_service_interfaces/srv/_cartographer_mode.py
+[23.700s] -- Installing: /opt/avoidance_tools/install/capella_ros_service_interfaces/local/lib/python3.10/dist-packages/capella_ros_service_interfaces/srv/_is_in_charger_range.py
+[23.700s] -- Installing: /opt/avoidance_tools/install/capella_ros_service_interfaces/local/lib/python3.10/dist-packages/capella_ros_service_interfaces/srv/_start_detect_apriltag.py
+[23.700s] -- Installing: /opt/avoidance_tools/install/capella_ros_service_interfaces/local/lib/python3.10/dist-packages/capella_ros_service_interfaces/srv/_stop_nav_and_carto_s.c
+[23.700s] -- Installing: /opt/avoidance_tools/install/capella_ros_service_interfaces/local/lib/python3.10/dist-packages/capella_ros_service_interfaces/srv/_charge_start.py
+[23.700s] -- Installing: /opt/avoidance_tools/install/capella_ros_service_interfaces/local/lib/python3.10/dist-packages/capella_ros_service_interfaces/srv/_cartographer_mode_s.c
+[23.700s] -- Installing: /opt/avoidance_tools/install/capella_ros_service_interfaces/local/lib/python3.10/dist-packages/capella_ros_service_interfaces/srv/_switch_resolution.py
+[23.700s] -- Installing: /opt/avoidance_tools/install/capella_ros_service_interfaces/local/lib/python3.10/dist-packages/capella_ros_service_interfaces/srv/_stop_detect_apriltag_s.c
+[23.700s] -- Installing: /opt/avoidance_tools/install/capella_ros_service_interfaces/local/lib/python3.10/dist-packages/capella_ros_service_interfaces/srv/_get_detect_apriltag_status.py
+[23.700s] -- Installing: /opt/avoidance_tools/install/capella_ros_service_interfaces/local/lib/python3.10/dist-packages/capella_ros_service_interfaces/srv/_infrared_face_detection_s.c
+[23.700s] -- Installing: /opt/avoidance_tools/install/capella_ros_service_interfaces/local/lib/python3.10/dist-packages/capella_ros_service_interfaces/srv/_is_in_charger_range_s.c
+[23.700s] -- Installing: /opt/avoidance_tools/install/capella_ros_service_interfaces/local/lib/python3.10/dist-packages/capella_ros_service_interfaces/srv/_get_detect_apriltag_status_s.c
+[23.700s] -- Installing: /opt/avoidance_tools/install/capella_ros_service_interfaces/local/lib/python3.10/dist-packages/capella_ros_service_interfaces/srv/_switch_mode.py
+[23.700s] -- Installing: /opt/avoidance_tools/install/capella_ros_service_interfaces/local/lib/python3.10/dist-packages/capella_ros_service_interfaces/srv/_dock_start.py
+[23.700s] -- Installing: /opt/avoidance_tools/install/capella_ros_service_interfaces/local/lib/python3.10/dist-packages/capella_ros_service_interfaces/srv/_switch_resolution_s.c
+[23.700s] -- Installing: /opt/avoidance_tools/install/capella_ros_service_interfaces/local/lib/python3.10/dist-packages/capella_ros_service_interfaces/srv/_stop_nav_and_carto.py
+[23.700s] -- Installing: /opt/avoidance_tools/install/capella_ros_service_interfaces/local/lib/python3.10/dist-packages/capella_ros_service_interfaces/srv/_start_detect_apriltag_s.c
+[23.700s] -- Installing: /opt/avoidance_tools/install/capella_ros_service_interfaces/local/lib/python3.10/dist-packages/capella_ros_service_interfaces/srv/_nav_launch_mode_s.c
+[23.700s] -- Installing: /opt/avoidance_tools/install/capella_ros_service_interfaces/local/lib/python3.10/dist-packages/capella_ros_service_interfaces/srv/__init__.py
+[23.700s] -- Installing: /opt/avoidance_tools/install/capella_ros_service_interfaces/local/lib/python3.10/dist-packages/capella_ros_service_interfaces/srv/_stop_detect_apriltag.py
+[23.701s] -- Installing: /opt/avoidance_tools/install/capella_ros_service_interfaces/local/lib/python3.10/dist-packages/capella_ros_service_interfaces/srv/_nav_launch_mode.py
+[23.701s] -- Installing: /opt/avoidance_tools/install/capella_ros_service_interfaces/local/lib/python3.10/dist-packages/capella_ros_service_interfaces/__init__.py
+[23.701s] -- Installing: /opt/avoidance_tools/install/capella_ros_service_interfaces/local/lib/python3.10/dist-packages/capella_ros_service_interfaces/action
+[23.701s] -- Installing: /opt/avoidance_tools/install/capella_ros_service_interfaces/local/lib/python3.10/dist-packages/capella_ros_service_interfaces/action/_undock_s.c
+[23.701s] -- Installing: /opt/avoidance_tools/install/capella_ros_service_interfaces/local/lib/python3.10/dist-packages/capella_ros_service_interfaces/action/_undock.py
+[23.701s] -- Installing: /opt/avoidance_tools/install/capella_ros_service_interfaces/local/lib/python3.10/dist-packages/capella_ros_service_interfaces/action/__init__.py
+[23.741s] Listing '/opt/avoidance_tools/install/capella_ros_service_interfaces/local/lib/python3.10/dist-packages/capella_ros_service_interfaces'...
+[23.741s] Compiling '/opt/avoidance_tools/install/capella_ros_service_interfaces/local/lib/python3.10/dist-packages/capella_ros_service_interfaces/__init__.py'...
+[23.741s] Listing '/opt/avoidance_tools/install/capella_ros_service_interfaces/local/lib/python3.10/dist-packages/capella_ros_service_interfaces/action'...
+[23.741s] Compiling '/opt/avoidance_tools/install/capella_ros_service_interfaces/local/lib/python3.10/dist-packages/capella_ros_service_interfaces/action/__init__.py'...
+[23.741s] Compiling '/opt/avoidance_tools/install/capella_ros_service_interfaces/local/lib/python3.10/dist-packages/capella_ros_service_interfaces/action/_undock.py'...
+[23.741s] Listing '/opt/avoidance_tools/install/capella_ros_service_interfaces/local/lib/python3.10/dist-packages/capella_ros_service_interfaces/msg'...
+[23.741s] Compiling '/opt/avoidance_tools/install/capella_ros_service_interfaces/local/lib/python3.10/dist-packages/capella_ros_service_interfaces/msg/__init__.py'...
+[23.741s] Compiling '/opt/avoidance_tools/install/capella_ros_service_interfaces/local/lib/python3.10/dist-packages/capella_ros_service_interfaces/msg/_charge_marker_visible.py'...
+[23.741s] Compiling '/opt/avoidance_tools/install/capella_ros_service_interfaces/local/lib/python3.10/dist-packages/capella_ros_service_interfaces/msg/_charge_state.py'...
+[23.741s] Compiling '/opt/avoidance_tools/install/capella_ros_service_interfaces/local/lib/python3.10/dist-packages/capella_ros_service_interfaces/msg/_compressed_occupancy_grid.py'...
+[23.741s] Compiling '/opt/avoidance_tools/install/capella_ros_service_interfaces/local/lib/python3.10/dist-packages/capella_ros_service_interfaces/msg/_hazard_detection.py'...
+[23.741s] Compiling '/opt/avoidance_tools/install/capella_ros_service_interfaces/local/lib/python3.10/dist-packages/capella_ros_service_interfaces/msg/_hazard_detection_vector.py'...
+[23.741s] Compiling '/opt/avoidance_tools/install/capella_ros_service_interfaces/local/lib/python3.10/dist-packages/capella_ros_service_interfaces/msg/_irdetection_status.py'...
+[23.741s] Compiling '/opt/avoidance_tools/install/capella_ros_service_interfaces/local/lib/python3.10/dist-packages/capella_ros_service_interfaces/msg/_irimage_data.py'...
+[23.741s] Compiling '/opt/avoidance_tools/install/capella_ros_service_interfaces/local/lib/python3.10/dist-packages/capella_ros_service_interfaces/msg/_irsdk_data.py'...
+[23.741s] Compiling '/opt/avoidance_tools/install/capella_ros_service_interfaces/local/lib/python3.10/dist-packages/capella_ros_service_interfaces/msg/_irtemperature_data.py'...
+[23.741s] Compiling '/opt/avoidance_tools/install/capella_ros_service_interfaces/local/lib/python3.10/dist-packages/capella_ros_service_interfaces/msg/_mission_status.py'...
+[23.741s] Compiling '/opt/avoidance_tools/install/capella_ros_service_interfaces/local/lib/python3.10/dist-packages/capella_ros_service_interfaces/msg/_person_distance.py'...
+[23.741s] Compiling '/opt/avoidance_tools/install/capella_ros_service_interfaces/local/lib/python3.10/dist-packages/capella_ros_service_interfaces/msg/_rgb_camera_resolution.py'...
+[23.741s] Compiling '/opt/avoidance_tools/install/capella_ros_service_interfaces/local/lib/python3.10/dist-packages/capella_ros_service_interfaces/msg/_sensor_data_status.py'...
+[23.741s] Listing '/opt/avoidance_tools/install/capella_ros_service_interfaces/local/lib/python3.10/dist-packages/capella_ros_service_interfaces/srv'...
+[23.741s] Compiling '/opt/avoidance_tools/install/capella_ros_service_interfaces/local/lib/python3.10/dist-packages/capella_ros_service_interfaces/srv/__init__.py'...
+[23.741s] Compiling '/opt/avoidance_tools/install/capella_ros_service_interfaces/local/lib/python3.10/dist-packages/capella_ros_service_interfaces/srv/_cartographer_mode.py'...
+[23.741s] Compiling '/opt/avoidance_tools/install/capella_ros_service_interfaces/local/lib/python3.10/dist-packages/capella_ros_service_interfaces/srv/_charge_start.py'...
+[23.741s] Compiling '/opt/avoidance_tools/install/capella_ros_service_interfaces/local/lib/python3.10/dist-packages/capella_ros_service_interfaces/srv/_dock_start.py'...
+[23.741s] Compiling '/opt/avoidance_tools/install/capella_ros_service_interfaces/local/lib/python3.10/dist-packages/capella_ros_service_interfaces/srv/_get_detect_apriltag_status.py'...
+[23.741s] Compiling '/opt/avoidance_tools/install/capella_ros_service_interfaces/local/lib/python3.10/dist-packages/capella_ros_service_interfaces/srv/_infrared_face_detection.py'...
+[23.741s] Compiling '/opt/avoidance_tools/install/capella_ros_service_interfaces/local/lib/python3.10/dist-packages/capella_ros_service_interfaces/srv/_is_in_charger_range.py'...
+[23.741s] Compiling '/opt/avoidance_tools/install/capella_ros_service_interfaces/local/lib/python3.10/dist-packages/capella_ros_service_interfaces/srv/_nav_launch_mode.py'...
+[23.741s] Compiling '/opt/avoidance_tools/install/capella_ros_service_interfaces/local/lib/python3.10/dist-packages/capella_ros_service_interfaces/srv/_start_detect_apriltag.py'...
+[23.741s] Compiling '/opt/avoidance_tools/install/capella_ros_service_interfaces/local/lib/python3.10/dist-packages/capella_ros_service_interfaces/srv/_stop_detect_apriltag.py'...
+[23.741s] Compiling '/opt/avoidance_tools/install/capella_ros_service_interfaces/local/lib/python3.10/dist-packages/capella_ros_service_interfaces/srv/_stop_nav_and_carto.py'...
+[23.741s] Compiling '/opt/avoidance_tools/install/capella_ros_service_interfaces/local/lib/python3.10/dist-packages/capella_ros_service_interfaces/srv/_switch_mode.py'...
+[23.742s] Compiling '/opt/avoidance_tools/install/capella_ros_service_interfaces/local/lib/python3.10/dist-packages/capella_ros_service_interfaces/srv/_switch_resolution.py'...
+[23.744s] -- Installing: /opt/avoidance_tools/install/capella_ros_service_interfaces/local/lib/python3.10/dist-packages/capella_ros_service_interfaces/capella_ros_service_interfaces_s__rosidl_typesupport_fastrtps_c.cpython-310-x86_64-linux-gnu.so
+[23.744s] -- Set runtime path of "/opt/avoidance_tools/install/capella_ros_service_interfaces/local/lib/python3.10/dist-packages/capella_ros_service_interfaces/capella_ros_service_interfaces_s__rosidl_typesupport_fastrtps_c.cpython-310-x86_64-linux-gnu.so" to ""
+[23.744s] -- Installing: /opt/avoidance_tools/install/capella_ros_service_interfaces/local/lib/python3.10/dist-packages/capella_ros_service_interfaces/capella_ros_service_interfaces_s__rosidl_typesupport_introspection_c.cpython-310-x86_64-linux-gnu.so
+[23.745s] -- Set runtime path of "/opt/avoidance_tools/install/capella_ros_service_interfaces/local/lib/python3.10/dist-packages/capella_ros_service_interfaces/capella_ros_service_interfaces_s__rosidl_typesupport_introspection_c.cpython-310-x86_64-linux-gnu.so" to ""
+[23.745s] -- Installing: /opt/avoidance_tools/install/capella_ros_service_interfaces/local/lib/python3.10/dist-packages/capella_ros_service_interfaces/capella_ros_service_interfaces_s__rosidl_typesupport_c.cpython-310-x86_64-linux-gnu.so
+[23.745s] -- Set runtime path of "/opt/avoidance_tools/install/capella_ros_service_interfaces/local/lib/python3.10/dist-packages/capella_ros_service_interfaces/capella_ros_service_interfaces_s__rosidl_typesupport_c.cpython-310-x86_64-linux-gnu.so" to ""
+[23.745s] -- Installing: /opt/avoidance_tools/install/capella_ros_service_interfaces/lib/libcapella_ros_service_interfaces__rosidl_generator_py.so
+[23.745s] -- Set runtime path of "/opt/avoidance_tools/install/capella_ros_service_interfaces/lib/libcapella_ros_service_interfaces__rosidl_generator_py.so" to ""
+[23.746s] -- Installing: /opt/avoidance_tools/install/capella_ros_service_interfaces/share/capella_ros_service_interfaces/srv/SwitchMode.idl
+[23.746s] -- Installing: /opt/avoidance_tools/install/capella_ros_service_interfaces/share/capella_ros_service_interfaces/srv/SwitchResolution.idl
+[23.746s] -- Installing: /opt/avoidance_tools/install/capella_ros_service_interfaces/share/capella_ros_service_interfaces/srv/CartographerMode.idl
+[23.746s] -- Installing: /opt/avoidance_tools/install/capella_ros_service_interfaces/share/capella_ros_service_interfaces/srv/NavLaunchMode.idl
+[23.746s] -- Installing: /opt/avoidance_tools/install/capella_ros_service_interfaces/share/capella_ros_service_interfaces/srv/StopNavAndCarto.idl
+[23.746s] -- Installing: /opt/avoidance_tools/install/capella_ros_service_interfaces/share/capella_ros_service_interfaces/msg/MissionStatus.idl
+[23.746s] -- Installing: /opt/avoidance_tools/install/capella_ros_service_interfaces/share/capella_ros_service_interfaces/msg/RgbCameraResolution.idl
+[23.747s] -- Installing: /opt/avoidance_tools/install/capella_ros_service_interfaces/share/capella_ros_service_interfaces/msg/PersonDistance.idl
+[23.747s] -- Installing: /opt/avoidance_tools/install/capella_ros_service_interfaces/share/capella_ros_service_interfaces/msg/CompressedOccupancyGrid.idl
+[23.747s] -- Installing: /opt/avoidance_tools/install/capella_ros_service_interfaces/share/capella_ros_service_interfaces/msg/IrimageData.idl
+[23.747s] -- Installing: /opt/avoidance_tools/install/capella_ros_service_interfaces/share/capella_ros_service_interfaces/msg/IrtemperatureData.idl
+[23.747s] -- Installing: /opt/avoidance_tools/install/capella_ros_service_interfaces/share/capella_ros_service_interfaces/msg/IrsdkData.idl
+[23.748s] -- Installing: /opt/avoidance_tools/install/capella_ros_service_interfaces/share/capella_ros_service_interfaces/srv/InfraredFaceDetection.idl
+[23.748s] -- Installing: /opt/avoidance_tools/install/capella_ros_service_interfaces/share/capella_ros_service_interfaces/msg/ChargeState.idl
+[23.748s] -- Installing: /opt/avoidance_tools/install/capella_ros_service_interfaces/share/capella_ros_service_interfaces/msg/IrdetectionStatus.idl
+[23.748s] -- Installing: /opt/avoidance_tools/install/capella_ros_service_interfaces/share/capella_ros_service_interfaces/msg/ChargeMarkerVisible.idl
+[23.748s] -- Installing: /opt/avoidance_tools/install/capella_ros_service_interfaces/share/capella_ros_service_interfaces/msg/HazardDetection.idl
+[23.748s] -- Installing: /opt/avoidance_tools/install/capella_ros_service_interfaces/share/capella_ros_service_interfaces/msg/HazardDetectionVector.idl
+[23.748s] -- Installing: /opt/avoidance_tools/install/capella_ros_service_interfaces/share/capella_ros_service_interfaces/msg/SensorDataStatus.idl
+[23.748s] -- Installing: /opt/avoidance_tools/install/capella_ros_service_interfaces/share/capella_ros_service_interfaces/action/Undock.idl
+[23.748s] -- Installing: /opt/avoidance_tools/install/capella_ros_service_interfaces/share/capella_ros_service_interfaces/srv/IsInChargerRange.idl
+[23.748s] -- Installing: /opt/avoidance_tools/install/capella_ros_service_interfaces/share/capella_ros_service_interfaces/srv/StartDetectApriltag.idl
+[23.748s] -- Installing: /opt/avoidance_tools/install/capella_ros_service_interfaces/share/capella_ros_service_interfaces/srv/StopDetectApriltag.idl
+[23.748s] -- Installing: /opt/avoidance_tools/install/capella_ros_service_interfaces/share/capella_ros_service_interfaces/srv/GetDetectApriltagStatus.idl
+[23.749s] -- Installing: /opt/avoidance_tools/install/capella_ros_service_interfaces/share/capella_ros_service_interfaces/srv/ChargeStart.idl
+[23.749s] -- Installing: /opt/avoidance_tools/install/capella_ros_service_interfaces/share/capella_ros_service_interfaces/srv/DockStart.idl
+[23.749s] -- Installing: /opt/avoidance_tools/install/capella_ros_service_interfaces/share/capella_ros_service_interfaces/srv/SwitchMode.srv
+[23.749s] -- Installing: /opt/avoidance_tools/install/capella_ros_service_interfaces/share/capella_ros_service_interfaces/srv/SwitchMode_Request.msg
+[23.749s] -- Installing: /opt/avoidance_tools/install/capella_ros_service_interfaces/share/capella_ros_service_interfaces/srv/SwitchMode_Response.msg
+[23.749s] -- Installing: /opt/avoidance_tools/install/capella_ros_service_interfaces/share/capella_ros_service_interfaces/srv/SwitchResolution.srv
+[23.749s] -- Installing: /opt/avoidance_tools/install/capella_ros_service_interfaces/share/capella_ros_service_interfaces/srv/SwitchResolution_Request.msg
+[23.749s] -- Installing: /opt/avoidance_tools/install/capella_ros_service_interfaces/share/capella_ros_service_interfaces/srv/SwitchResolution_Response.msg
+[23.749s] -- Installing: /opt/avoidance_tools/install/capella_ros_service_interfaces/share/capella_ros_service_interfaces/srv/CartographerMode.srv
+[23.749s] -- Installing: /opt/avoidance_tools/install/capella_ros_service_interfaces/share/capella_ros_service_interfaces/srv/CartographerMode_Request.msg
+[23.749s] -- Installing: /opt/avoidance_tools/install/capella_ros_service_interfaces/share/capella_ros_service_interfaces/srv/CartographerMode_Response.msg
+[23.750s] -- Installing: /opt/avoidance_tools/install/capella_ros_service_interfaces/share/capella_ros_service_interfaces/srv/NavLaunchMode.srv
+[23.750s] -- Installing: /opt/avoidance_tools/install/capella_ros_service_interfaces/share/capella_ros_service_interfaces/srv/NavLaunchMode_Request.msg
+[23.750s] -- Installing: /opt/avoidance_tools/install/capella_ros_service_interfaces/share/capella_ros_service_interfaces/srv/NavLaunchMode_Response.msg
+[23.750s] -- Installing: /opt/avoidance_tools/install/capella_ros_service_interfaces/share/capella_ros_service_interfaces/srv/StopNavAndCarto.srv
+[23.750s] -- Installing: /opt/avoidance_tools/install/capella_ros_service_interfaces/share/capella_ros_service_interfaces/srv/StopNavAndCarto_Request.msg
+[23.750s] -- Installing: /opt/avoidance_tools/install/capella_ros_service_interfaces/share/capella_ros_service_interfaces/srv/StopNavAndCarto_Response.msg
+[23.750s] -- Installing: /opt/avoidance_tools/install/capella_ros_service_interfaces/share/capella_ros_service_interfaces/msg/MissionStatus.msg
+[23.750s] -- Installing: /opt/avoidance_tools/install/capella_ros_service_interfaces/share/capella_ros_service_interfaces/msg/RgbCameraResolution.msg
+[23.750s] -- Installing: /opt/avoidance_tools/install/capella_ros_service_interfaces/share/capella_ros_service_interfaces/msg/PersonDistance.msg
+[23.750s] -- Installing: /opt/avoidance_tools/install/capella_ros_service_interfaces/share/capella_ros_service_interfaces/msg/CompressedOccupancyGrid.msg
+[23.750s] -- Installing: /opt/avoidance_tools/install/capella_ros_service_interfaces/share/capella_ros_service_interfaces/msg/IrimageData.msg
+[23.751s] -- Installing: /opt/avoidance_tools/install/capella_ros_service_interfaces/share/capella_ros_service_interfaces/msg/IrtemperatureData.msg
+[23.751s] -- Installing: /opt/avoidance_tools/install/capella_ros_service_interfaces/share/capella_ros_service_interfaces/msg/IrsdkData.msg
+[23.751s] -- Installing: /opt/avoidance_tools/install/capella_ros_service_interfaces/share/capella_ros_service_interfaces/srv/InfraredFaceDetection.srv
+[23.751s] -- Installing: /opt/avoidance_tools/install/capella_ros_service_interfaces/share/capella_ros_service_interfaces/srv/InfraredFaceDetection_Request.msg
+[23.751s] -- Installing: /opt/avoidance_tools/install/capella_ros_service_interfaces/share/capella_ros_service_interfaces/srv/InfraredFaceDetection_Response.msg
+[23.751s] -- Installing: /opt/avoidance_tools/install/capella_ros_service_interfaces/share/capella_ros_service_interfaces/msg/ChargeState.msg
+[23.751s] -- Installing: /opt/avoidance_tools/install/capella_ros_service_interfaces/share/capella_ros_service_interfaces/msg/IrdetectionStatus.msg
+[23.752s] -- Installing: /opt/avoidance_tools/install/capella_ros_service_interfaces/share/capella_ros_service_interfaces/msg/ChargeMarkerVisible.msg
+[23.752s] -- Installing: /opt/avoidance_tools/install/capella_ros_service_interfaces/share/capella_ros_service_interfaces/msg/HazardDetection.msg
+[23.752s] -- Installing: /opt/avoidance_tools/install/capella_ros_service_interfaces/share/capella_ros_service_interfaces/msg/HazardDetectionVector.msg
+[23.752s] -- Installing: /opt/avoidance_tools/install/capella_ros_service_interfaces/share/capella_ros_service_interfaces/msg/SensorDataStatus.msg
+[23.752s] -- Installing: /opt/avoidance_tools/install/capella_ros_service_interfaces/share/capella_ros_service_interfaces/action/Undock.action
+[23.752s] -- Installing: /opt/avoidance_tools/install/capella_ros_service_interfaces/share/capella_ros_service_interfaces/srv/IsInChargerRange.srv
+[23.752s] -- Installing: /opt/avoidance_tools/install/capella_ros_service_interfaces/share/capella_ros_service_interfaces/srv/IsInChargerRange_Request.msg
+[23.752s] -- Installing: /opt/avoidance_tools/install/capella_ros_service_interfaces/share/capella_ros_service_interfaces/srv/IsInChargerRange_Response.msg
+[23.752s] -- Installing: /opt/avoidance_tools/install/capella_ros_service_interfaces/share/capella_ros_service_interfaces/srv/StartDetectApriltag.srv
+[23.753s] -- Installing: /opt/avoidance_tools/install/capella_ros_service_interfaces/share/capella_ros_service_interfaces/srv/StartDetectApriltag_Request.msg
+[23.753s] -- Installing: /opt/avoidance_tools/install/capella_ros_service_interfaces/share/capella_ros_service_interfaces/srv/StartDetectApriltag_Response.msg
+[23.753s] -- Installing: /opt/avoidance_tools/install/capella_ros_service_interfaces/share/capella_ros_service_interfaces/srv/StopDetectApriltag.srv
+[23.753s] -- Installing: /opt/avoidance_tools/install/capella_ros_service_interfaces/share/capella_ros_service_interfaces/srv/StopDetectApriltag_Request.msg
+[23.753s] -- Installing: /opt/avoidance_tools/install/capella_ros_service_interfaces/share/capella_ros_service_interfaces/srv/StopDetectApriltag_Response.msg
+[23.753s] -- Installing: /opt/avoidance_tools/install/capella_ros_service_interfaces/share/capella_ros_service_interfaces/srv/GetDetectApriltagStatus.srv
+[23.753s] -- Installing: /opt/avoidance_tools/install/capella_ros_service_interfaces/share/capella_ros_service_interfaces/srv/GetDetectApriltagStatus_Request.msg
+[23.753s] -- Installing: /opt/avoidance_tools/install/capella_ros_service_interfaces/share/capella_ros_service_interfaces/srv/GetDetectApriltagStatus_Response.msg
+[23.754s] -- Installing: /opt/avoidance_tools/install/capella_ros_service_interfaces/share/capella_ros_service_interfaces/srv/ChargeStart.srv
+[23.754s] -- Installing: /opt/avoidance_tools/install/capella_ros_service_interfaces/share/capella_ros_service_interfaces/srv/ChargeStart_Request.msg
+[23.754s] -- Installing: /opt/avoidance_tools/install/capella_ros_service_interfaces/share/capella_ros_service_interfaces/srv/ChargeStart_Response.msg
+[23.754s] -- Installing: /opt/avoidance_tools/install/capella_ros_service_interfaces/share/capella_ros_service_interfaces/srv/DockStart.srv
+[23.754s] -- Installing: /opt/avoidance_tools/install/capella_ros_service_interfaces/share/capella_ros_service_interfaces/srv/DockStart_Request.msg
+[23.754s] -- Installing: /opt/avoidance_tools/install/capella_ros_service_interfaces/share/capella_ros_service_interfaces/srv/DockStart_Response.msg
+[23.755s] -- Installing: /opt/avoidance_tools/install/capella_ros_service_interfaces/share/ament_index/resource_index/package_run_dependencies/capella_ros_service_interfaces
+[23.755s] -- Installing: /opt/avoidance_tools/install/capella_ros_service_interfaces/share/ament_index/resource_index/parent_prefix_path/capella_ros_service_interfaces
+[23.755s] -- Installing: /opt/avoidance_tools/install/capella_ros_service_interfaces/share/capella_ros_service_interfaces/environment/ament_prefix_path.sh
+[23.755s] -- Installing: /opt/avoidance_tools/install/capella_ros_service_interfaces/share/capella_ros_service_interfaces/environment/ament_prefix_path.dsv
+[23.755s] -- Installing: /opt/avoidance_tools/install/capella_ros_service_interfaces/share/capella_ros_service_interfaces/environment/path.sh
+[23.755s] -- Installing: /opt/avoidance_tools/install/capella_ros_service_interfaces/share/capella_ros_service_interfaces/environment/path.dsv
+[23.755s] -- Installing: /opt/avoidance_tools/install/capella_ros_service_interfaces/share/capella_ros_service_interfaces/local_setup.bash
+[23.756s] -- Installing: /opt/avoidance_tools/install/capella_ros_service_interfaces/share/capella_ros_service_interfaces/local_setup.sh
+[23.756s] -- Installing: /opt/avoidance_tools/install/capella_ros_service_interfaces/share/capella_ros_service_interfaces/local_setup.zsh
+[23.756s] -- Installing: /opt/avoidance_tools/install/capella_ros_service_interfaces/share/capella_ros_service_interfaces/local_setup.dsv
+[23.756s] -- Installing: /opt/avoidance_tools/install/capella_ros_service_interfaces/share/capella_ros_service_interfaces/package.dsv
+[23.756s] -- Installing: /opt/avoidance_tools/install/capella_ros_service_interfaces/share/ament_index/resource_index/packages/capella_ros_service_interfaces
+[23.756s] -- Installing: /opt/avoidance_tools/install/capella_ros_service_interfaces/share/capella_ros_service_interfaces/cmake/export_capella_ros_service_interfaces__rosidl_generator_cExport.cmake
+[23.757s] -- Installing: /opt/avoidance_tools/install/capella_ros_service_interfaces/share/capella_ros_service_interfaces/cmake/export_capella_ros_service_interfaces__rosidl_generator_cExport-release.cmake
+[23.757s] -- Installing: /opt/avoidance_tools/install/capella_ros_service_interfaces/share/capella_ros_service_interfaces/cmake/export_capella_ros_service_interfaces__rosidl_typesupport_fastrtps_cExport.cmake
+[23.757s] -- Installing: /opt/avoidance_tools/install/capella_ros_service_interfaces/share/capella_ros_service_interfaces/cmake/export_capella_ros_service_interfaces__rosidl_typesupport_fastrtps_cExport-release.cmake
+[23.757s] -- Installing: /opt/avoidance_tools/install/capella_ros_service_interfaces/share/capella_ros_service_interfaces/cmake/capella_ros_service_interfaces__rosidl_typesupport_introspection_cExport.cmake
+[23.757s] -- Installing: /opt/avoidance_tools/install/capella_ros_service_interfaces/share/capella_ros_service_interfaces/cmake/capella_ros_service_interfaces__rosidl_typesupport_introspection_cExport-release.cmake
+[23.758s] -- Installing: /opt/avoidance_tools/install/capella_ros_service_interfaces/share/capella_ros_service_interfaces/cmake/capella_ros_service_interfaces__rosidl_typesupport_cExport.cmake
+[23.758s] -- Installing: /opt/avoidance_tools/install/capella_ros_service_interfaces/share/capella_ros_service_interfaces/cmake/capella_ros_service_interfaces__rosidl_typesupport_cExport-release.cmake
+[23.758s] -- Installing: /opt/avoidance_tools/install/capella_ros_service_interfaces/share/capella_ros_service_interfaces/cmake/export_capella_ros_service_interfaces__rosidl_generator_cppExport.cmake
+[23.758s] -- Installing: /opt/avoidance_tools/install/capella_ros_service_interfaces/share/capella_ros_service_interfaces/cmake/export_capella_ros_service_interfaces__rosidl_typesupport_fastrtps_cppExport.cmake
+[23.758s] -- Installing: /opt/avoidance_tools/install/capella_ros_service_interfaces/share/capella_ros_service_interfaces/cmake/export_capella_ros_service_interfaces__rosidl_typesupport_fastrtps_cppExport-release.cmake
+[23.758s] -- Installing: /opt/avoidance_tools/install/capella_ros_service_interfaces/share/capella_ros_service_interfaces/cmake/capella_ros_service_interfaces__rosidl_typesupport_introspection_cppExport.cmake
+[23.758s] -- Installing: /opt/avoidance_tools/install/capella_ros_service_interfaces/share/capella_ros_service_interfaces/cmake/capella_ros_service_interfaces__rosidl_typesupport_introspection_cppExport-release.cmake
+[23.759s] -- Installing: /opt/avoidance_tools/install/capella_ros_service_interfaces/share/capella_ros_service_interfaces/cmake/capella_ros_service_interfaces__rosidl_typesupport_cppExport.cmake
+[23.759s] -- Installing: /opt/avoidance_tools/install/capella_ros_service_interfaces/share/capella_ros_service_interfaces/cmake/capella_ros_service_interfaces__rosidl_typesupport_cppExport-release.cmake
+[23.759s] -- Installing: /opt/avoidance_tools/install/capella_ros_service_interfaces/share/capella_ros_service_interfaces/cmake/export_capella_ros_service_interfaces__rosidl_generator_pyExport.cmake
+[23.759s] -- Installing: /opt/avoidance_tools/install/capella_ros_service_interfaces/share/capella_ros_service_interfaces/cmake/export_capella_ros_service_interfaces__rosidl_generator_pyExport-release.cmake
+[23.759s] -- Installing: /opt/avoidance_tools/install/capella_ros_service_interfaces/share/capella_ros_service_interfaces/cmake/rosidl_cmake-extras.cmake
+[23.759s] -- Installing: /opt/avoidance_tools/install/capella_ros_service_interfaces/share/capella_ros_service_interfaces/cmake/ament_cmake_export_dependencies-extras.cmake
+[23.759s] -- Installing: /opt/avoidance_tools/install/capella_ros_service_interfaces/share/capella_ros_service_interfaces/cmake/ament_cmake_export_include_directories-extras.cmake
+[23.759s] -- Installing: /opt/avoidance_tools/install/capella_ros_service_interfaces/share/capella_ros_service_interfaces/cmake/ament_cmake_export_libraries-extras.cmake
+[23.760s] -- Installing: /opt/avoidance_tools/install/capella_ros_service_interfaces/share/capella_ros_service_interfaces/cmake/ament_cmake_export_targets-extras.cmake
+[23.760s] -- Installing: /opt/avoidance_tools/install/capella_ros_service_interfaces/share/capella_ros_service_interfaces/cmake/rosidl_cmake_export_typesupport_targets-extras.cmake
+[23.760s] -- Installing: /opt/avoidance_tools/install/capella_ros_service_interfaces/share/capella_ros_service_interfaces/cmake/rosidl_cmake_export_typesupport_libraries-extras.cmake
+[23.760s] -- Installing: /opt/avoidance_tools/install/capella_ros_service_interfaces/share/capella_ros_service_interfaces/cmake/capella_ros_service_interfacesConfig.cmake
+[23.760s] -- Installing: /opt/avoidance_tools/install/capella_ros_service_interfaces/share/capella_ros_service_interfaces/cmake/capella_ros_service_interfacesConfig-version.cmake
+[23.760s] -- Installing: /opt/avoidance_tools/install/capella_ros_service_interfaces/share/capella_ros_service_interfaces/package.xml
+[23.762s] Invoked command in '/opt/avoidance_tools/build/capella_ros_service_interfaces' returned '0': CMAKE_PREFIX_PATH=/opt/ros/humble:${CMAKE_PREFIX_PATH} /usr/bin/cmake --install /opt/avoidance_tools/build/capella_ros_service_interfaces

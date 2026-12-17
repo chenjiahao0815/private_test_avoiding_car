@@ -1,0 +1,880 @@
+[0.170s] DEBUG:colcon:Command line arguments: ['/usr/bin/colcon', 'build', '--base-paths', 'src', '--parallel-workers', '2', '--cmake-args', '-DBUILD_TESTING=OFF', '-DCMAKE_BUILD_TYPE=Release']
+[0.170s] DEBUG:colcon:Parsed command line arguments: Namespace(log_base=None, log_level=None, verb_name='build', build_base='build', install_base='install', merge_install=False, symlink_install=False, test_result_base=None, continue_on_error=False, executor='parallel', parallel_workers=2, event_handlers=None, ignore_user_meta=False, metas=['./colcon.meta'], base_paths=['src'], packages_ignore=None, packages_ignore_regex=None, paths=None, packages_up_to=None, packages_up_to_regex=None, packages_above=None, packages_above_and_dependencies=None, packages_above_depth=None, packages_select_by_dep=None, packages_skip_by_dep=None, packages_skip_up_to=None, packages_select_build_failed=False, packages_skip_build_finished=False, packages_select_test_failures=False, packages_skip_test_passed=False, packages_select=None, packages_skip=None, packages_select_regex=None, packages_skip_regex=None, packages_start=None, packages_end=None, cmake_args=['-DBUILD_TESTING=OFF', '-DCMAKE_BUILD_TYPE=Release'], cmake_target=None, cmake_target_skip_unavailable=False, cmake_clean_cache=False, cmake_clean_first=False, cmake_force_configure=False, ament_cmake_args=None, catkin_cmake_args=None, catkin_skip_building_tests=False, mixin_files=None, mixin=None, verb_parser=<colcon_mixin.mixin.mixin_argument.MixinArgumentDecorator object at 0x7ed636e961d0>, verb_extension=<colcon_core.verb.build.BuildVerb object at 0x7ed637029210>, main=<bound method BuildVerb.main of <colcon_core.verb.build.BuildVerb object at 0x7ed637029210>>, mixin_verb=('build',))
+[0.464s] Level 1:colcon.colcon_core.package_discovery:discover_packages(colcon_meta) check parameters
+[0.464s] Level 1:colcon.colcon_core.package_discovery:discover_packages(recursive) check parameters
+[0.464s] Level 1:colcon.colcon_core.package_discovery:discover_packages(ignore) check parameters
+[0.465s] Level 1:colcon.colcon_core.package_discovery:discover_packages(path) check parameters
+[0.465s] Level 1:colcon.colcon_core.package_discovery:discover_packages(recursive) discover
+[0.465s] INFO:colcon.colcon_core.package_discovery:Crawling recursively for packages in '/opt/avoidance_tools/src'
+[0.465s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extensions ['ignore', 'ignore_ament_install']
+[0.465s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extension 'ignore'
+[0.465s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extension 'ignore_ament_install'
+[0.465s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extensions ['colcon_pkg']
+[0.465s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extension 'colcon_pkg'
+[0.465s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extensions ['colcon_meta']
+[0.465s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extension 'colcon_meta'
+[0.465s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extensions ['ros']
+[0.465s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extension 'ros'
+[0.477s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extensions ['cmake', 'python']
+[0.477s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extension 'cmake'
+[0.477s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extension 'python'
+[0.477s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extensions ['python_setup_py']
+[0.477s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extension 'python_setup_py'
+[0.477s] Level 1:colcon.colcon_core.package_identification:_identify(src/capella_msgs) by extensions ['ignore', 'ignore_ament_install']
+[0.477s] Level 1:colcon.colcon_core.package_identification:_identify(src/capella_msgs) by extension 'ignore'
+[0.477s] Level 1:colcon.colcon_core.package_identification:_identify(src/capella_msgs) by extension 'ignore_ament_install'
+[0.477s] Level 1:colcon.colcon_core.package_identification:_identify(src/capella_msgs) by extensions ['colcon_pkg']
+[0.477s] Level 1:colcon.colcon_core.package_identification:_identify(src/capella_msgs) by extension 'colcon_pkg'
+[0.477s] Level 1:colcon.colcon_core.package_identification:_identify(src/capella_msgs) by extensions ['colcon_meta']
+[0.477s] Level 1:colcon.colcon_core.package_identification:_identify(src/capella_msgs) by extension 'colcon_meta'
+[0.477s] Level 1:colcon.colcon_core.package_identification:_identify(src/capella_msgs) by extensions ['ros']
+[0.477s] Level 1:colcon.colcon_core.package_identification:_identify(src/capella_msgs) by extension 'ros'
+[0.477s] Level 1:colcon.colcon_core.package_identification:_identify(src/capella_msgs) by extensions ['cmake', 'python']
+[0.477s] Level 1:colcon.colcon_core.package_identification:_identify(src/capella_msgs) by extension 'cmake'
+[0.477s] Level 1:colcon.colcon_core.package_identification:_identify(src/capella_msgs) by extension 'python'
+[0.477s] Level 1:colcon.colcon_core.package_identification:_identify(src/capella_msgs) by extensions ['python_setup_py']
+[0.477s] Level 1:colcon.colcon_core.package_identification:_identify(src/capella_msgs) by extension 'python_setup_py'
+[0.477s] Level 1:colcon.colcon_core.package_identification:_identify(src/capella_msgs/capella_ros_msg) by extensions ['ignore', 'ignore_ament_install']
+[0.477s] Level 1:colcon.colcon_core.package_identification:_identify(src/capella_msgs/capella_ros_msg) by extension 'ignore'
+[0.477s] Level 1:colcon.colcon_core.package_identification:_identify(src/capella_msgs/capella_ros_msg) by extension 'ignore_ament_install'
+[0.477s] Level 1:colcon.colcon_core.package_identification:_identify(src/capella_msgs/capella_ros_msg) by extensions ['colcon_pkg']
+[0.477s] Level 1:colcon.colcon_core.package_identification:_identify(src/capella_msgs/capella_ros_msg) by extension 'colcon_pkg'
+[0.477s] Level 1:colcon.colcon_core.package_identification:_identify(src/capella_msgs/capella_ros_msg) by extensions ['colcon_meta']
+[0.477s] Level 1:colcon.colcon_core.package_identification:_identify(src/capella_msgs/capella_ros_msg) by extension 'colcon_meta'
+[0.478s] Level 1:colcon.colcon_core.package_identification:_identify(src/capella_msgs/capella_ros_msg) by extensions ['ros']
+[0.478s] Level 1:colcon.colcon_core.package_identification:_identify(src/capella_msgs/capella_ros_msg) by extension 'ros'
+[0.480s] DEBUG:colcon.colcon_core.package_identification:Package 'src/capella_msgs/capella_ros_msg' with type 'ros.ament_cmake' and name 'capella_ros_msg'
+[0.480s] Level 1:colcon.colcon_core.package_identification:_identify(src/capella_msgs/capella_ros_service_interfaces) by extensions ['ignore', 'ignore_ament_install']
+[0.480s] Level 1:colcon.colcon_core.package_identification:_identify(src/capella_msgs/capella_ros_service_interfaces) by extension 'ignore'
+[0.480s] Level 1:colcon.colcon_core.package_identification:_identify(src/capella_msgs/capella_ros_service_interfaces) by extension 'ignore_ament_install'
+[0.481s] Level 1:colcon.colcon_core.package_identification:_identify(src/capella_msgs/capella_ros_service_interfaces) by extensions ['colcon_pkg']
+[0.481s] Level 1:colcon.colcon_core.package_identification:_identify(src/capella_msgs/capella_ros_service_interfaces) by extension 'colcon_pkg'
+[0.481s] Level 1:colcon.colcon_core.package_identification:_identify(src/capella_msgs/capella_ros_service_interfaces) by extensions ['colcon_meta']
+[0.481s] Level 1:colcon.colcon_core.package_identification:_identify(src/capella_msgs/capella_ros_service_interfaces) by extension 'colcon_meta'
+[0.481s] Level 1:colcon.colcon_core.package_identification:_identify(src/capella_msgs/capella_ros_service_interfaces) by extensions ['ros']
+[0.481s] Level 1:colcon.colcon_core.package_identification:_identify(src/capella_msgs/capella_ros_service_interfaces) by extension 'ros'
+[0.481s] DEBUG:colcon.colcon_core.package_identification:Package 'src/capella_msgs/capella_ros_service_interfaces' with type 'ros.ament_cmake' and name 'capella_ros_service_interfaces'
+[0.481s] Level 1:colcon.colcon_core.package_identification:_identify(src/capella_msgs/garage_utils_msgs) by extensions ['ignore', 'ignore_ament_install']
+[0.481s] Level 1:colcon.colcon_core.package_identification:_identify(src/capella_msgs/garage_utils_msgs) by extension 'ignore'
+[0.481s] Level 1:colcon.colcon_core.package_identification:_identify(src/capella_msgs/garage_utils_msgs) by extension 'ignore_ament_install'
+[0.481s] Level 1:colcon.colcon_core.package_identification:_identify(src/capella_msgs/garage_utils_msgs) by extensions ['colcon_pkg']
+[0.481s] Level 1:colcon.colcon_core.package_identification:_identify(src/capella_msgs/garage_utils_msgs) by extension 'colcon_pkg'
+[0.482s] Level 1:colcon.colcon_core.package_identification:_identify(src/capella_msgs/garage_utils_msgs) by extensions ['colcon_meta']
+[0.482s] Level 1:colcon.colcon_core.package_identification:_identify(src/capella_msgs/garage_utils_msgs) by extension 'colcon_meta'
+[0.482s] Level 1:colcon.colcon_core.package_identification:_identify(src/capella_msgs/garage_utils_msgs) by extensions ['ros']
+[0.482s] Level 1:colcon.colcon_core.package_identification:_identify(src/capella_msgs/garage_utils_msgs) by extension 'ros'
+[0.482s] DEBUG:colcon.colcon_core.package_identification:Package 'src/capella_msgs/garage_utils_msgs' with type 'ros.ament_cmake' and name 'garage_utils_msgs'
+[0.482s] Level 1:colcon.colcon_core.package_identification:_identify(src/find_free_space) by extensions ['ignore', 'ignore_ament_install']
+[0.482s] Level 1:colcon.colcon_core.package_identification:_identify(src/find_free_space) by extension 'ignore'
+[0.482s] Level 1:colcon.colcon_core.package_identification:_identify(src/find_free_space) by extension 'ignore_ament_install'
+[0.482s] Level 1:colcon.colcon_core.package_identification:_identify(src/find_free_space) by extensions ['colcon_pkg']
+[0.482s] Level 1:colcon.colcon_core.package_identification:_identify(src/find_free_space) by extension 'colcon_pkg'
+[0.482s] Level 1:colcon.colcon_core.package_identification:_identify(src/find_free_space) by extensions ['colcon_meta']
+[0.482s] Level 1:colcon.colcon_core.package_identification:_identify(src/find_free_space) by extension 'colcon_meta'
+[0.482s] Level 1:colcon.colcon_core.package_identification:_identify(src/find_free_space) by extensions ['ros']
+[0.482s] Level 1:colcon.colcon_core.package_identification:_identify(src/find_free_space) by extension 'ros'
+[0.483s] DEBUG:colcon.colcon_core.package_identification:Package 'src/find_free_space' with type 'ros.ament_cmake' and name 'find_free_space'
+[0.483s] Level 1:colcon.colcon_core.package_identification:_identify(src/garage_avoidance_pkg) by extensions ['ignore', 'ignore_ament_install']
+[0.483s] Level 1:colcon.colcon_core.package_identification:_identify(src/garage_avoidance_pkg) by extension 'ignore'
+[0.483s] Level 1:colcon.colcon_core.package_identification:_identify(src/garage_avoidance_pkg) by extension 'ignore_ament_install'
+[0.483s] Level 1:colcon.colcon_core.package_identification:_identify(src/garage_avoidance_pkg) by extensions ['colcon_pkg']
+[0.483s] Level 1:colcon.colcon_core.package_identification:_identify(src/garage_avoidance_pkg) by extension 'colcon_pkg'
+[0.483s] Level 1:colcon.colcon_core.package_identification:_identify(src/garage_avoidance_pkg) by extensions ['colcon_meta']
+[0.483s] Level 1:colcon.colcon_core.package_identification:_identify(src/garage_avoidance_pkg) by extension 'colcon_meta'
+[0.483s] Level 1:colcon.colcon_core.package_identification:_identify(src/garage_avoidance_pkg) by extensions ['ros']
+[0.483s] Level 1:colcon.colcon_core.package_identification:_identify(src/garage_avoidance_pkg) by extension 'ros'
+[0.483s] Level 1:colcon.colcon_core.package_identification:_identify(src/garage_avoidance_pkg) by extensions ['cmake', 'python']
+[0.483s] Level 1:colcon.colcon_core.package_identification:_identify(src/garage_avoidance_pkg) by extension 'cmake'
+[0.483s] Level 1:colcon.colcon_core.package_identification:_identify(src/garage_avoidance_pkg) by extension 'python'
+[0.483s] Level 1:colcon.colcon_core.package_identification:_identify(src/garage_avoidance_pkg) by extensions ['python_setup_py']
+[0.483s] Level 1:colcon.colcon_core.package_identification:_identify(src/garage_avoidance_pkg) by extension 'python_setup_py'
+[0.483s] Level 1:colcon.colcon_core.package_identification:_identify(src/garage_avoidance_pkg/garage_behavior_tree) by extensions ['ignore', 'ignore_ament_install']
+[0.483s] Level 1:colcon.colcon_core.package_identification:_identify(src/garage_avoidance_pkg/garage_behavior_tree) by extension 'ignore'
+[0.483s] Level 1:colcon.colcon_core.package_identification:_identify(src/garage_avoidance_pkg/garage_behavior_tree) by extension 'ignore_ament_install'
+[0.483s] Level 1:colcon.colcon_core.package_identification:_identify(src/garage_avoidance_pkg/garage_behavior_tree) by extensions ['colcon_pkg']
+[0.483s] Level 1:colcon.colcon_core.package_identification:_identify(src/garage_avoidance_pkg/garage_behavior_tree) by extension 'colcon_pkg'
+[0.483s] Level 1:colcon.colcon_core.package_identification:_identify(src/garage_avoidance_pkg/garage_behavior_tree) by extensions ['colcon_meta']
+[0.483s] Level 1:colcon.colcon_core.package_identification:_identify(src/garage_avoidance_pkg/garage_behavior_tree) by extension 'colcon_meta'
+[0.484s] Level 1:colcon.colcon_core.package_identification:_identify(src/garage_avoidance_pkg/garage_behavior_tree) by extensions ['ros']
+[0.484s] Level 1:colcon.colcon_core.package_identification:_identify(src/garage_avoidance_pkg/garage_behavior_tree) by extension 'ros'
+[0.484s] DEBUG:colcon.colcon_core.package_identification:Package 'src/garage_avoidance_pkg/garage_behavior_tree' with type 'ros.ament_cmake' and name 'garage_behavior_tree'
+[0.484s] Level 1:colcon.colcon_core.package_identification:_identify(src/garage_avoidance_pkg/garage_navigator) by extensions ['ignore', 'ignore_ament_install']
+[0.484s] Level 1:colcon.colcon_core.package_identification:_identify(src/garage_avoidance_pkg/garage_navigator) by extension 'ignore'
+[0.484s] Level 1:colcon.colcon_core.package_identification:_identify(src/garage_avoidance_pkg/garage_navigator) by extension 'ignore_ament_install'
+[0.484s] Level 1:colcon.colcon_core.package_identification:_identify(src/garage_avoidance_pkg/garage_navigator) by extensions ['colcon_pkg']
+[0.484s] Level 1:colcon.colcon_core.package_identification:_identify(src/garage_avoidance_pkg/garage_navigator) by extension 'colcon_pkg'
+[0.484s] Level 1:colcon.colcon_core.package_identification:_identify(src/garage_avoidance_pkg/garage_navigator) by extensions ['colcon_meta']
+[0.484s] Level 1:colcon.colcon_core.package_identification:_identify(src/garage_avoidance_pkg/garage_navigator) by extension 'colcon_meta'
+[0.484s] Level 1:colcon.colcon_core.package_identification:_identify(src/garage_avoidance_pkg/garage_navigator) by extensions ['ros']
+[0.484s] Level 1:colcon.colcon_core.package_identification:_identify(src/garage_avoidance_pkg/garage_navigator) by extension 'ros'
+[0.485s] DEBUG:colcon.colcon_core.package_identification:Package 'src/garage_avoidance_pkg/garage_navigator' with type 'ros.ament_cmake' and name 'garage_navigator'
+[0.485s] Level 1:colcon.colcon_core.package_identification:_identify(src/garage_avoidance_pkg/garage_road_model) by extensions ['ignore', 'ignore_ament_install']
+[0.485s] Level 1:colcon.colcon_core.package_identification:_identify(src/garage_avoidance_pkg/garage_road_model) by extension 'ignore'
+[0.485s] Level 1:colcon.colcon_core.package_identification:_identify(src/garage_avoidance_pkg/garage_road_model) by extension 'ignore_ament_install'
+[0.485s] Level 1:colcon.colcon_core.package_identification:_identify(src/garage_avoidance_pkg/garage_road_model) by extensions ['colcon_pkg']
+[0.485s] Level 1:colcon.colcon_core.package_identification:_identify(src/garage_avoidance_pkg/garage_road_model) by extension 'colcon_pkg'
+[0.485s] Level 1:colcon.colcon_core.package_identification:_identify(src/garage_avoidance_pkg/garage_road_model) by extensions ['colcon_meta']
+[0.485s] Level 1:colcon.colcon_core.package_identification:_identify(src/garage_avoidance_pkg/garage_road_model) by extension 'colcon_meta'
+[0.485s] Level 1:colcon.colcon_core.package_identification:_identify(src/garage_avoidance_pkg/garage_road_model) by extensions ['ros']
+[0.485s] Level 1:colcon.colcon_core.package_identification:_identify(src/garage_avoidance_pkg/garage_road_model) by extension 'ros'
+[0.486s] DEBUG:colcon.colcon_core.package_identification:Package 'src/garage_avoidance_pkg/garage_road_model' with type 'ros.ament_cmake' and name 'garage_road_model'
+[0.486s] Level 1:colcon.colcon_core.package_identification:_identify(src/garage_avoidance_pkg/garage_utils) by extensions ['ignore', 'ignore_ament_install']
+[0.486s] Level 1:colcon.colcon_core.package_identification:_identify(src/garage_avoidance_pkg/garage_utils) by extension 'ignore'
+[0.486s] Level 1:colcon.colcon_core.package_identification:_identify(src/garage_avoidance_pkg/garage_utils) by extension 'ignore_ament_install'
+[0.486s] Level 1:colcon.colcon_core.package_identification:_identify(src/garage_avoidance_pkg/garage_utils) by extensions ['colcon_pkg']
+[0.486s] Level 1:colcon.colcon_core.package_identification:_identify(src/garage_avoidance_pkg/garage_utils) by extension 'colcon_pkg'
+[0.486s] Level 1:colcon.colcon_core.package_identification:_identify(src/garage_avoidance_pkg/garage_utils) by extensions ['colcon_meta']
+[0.486s] Level 1:colcon.colcon_core.package_identification:_identify(src/garage_avoidance_pkg/garage_utils) by extension 'colcon_meta'
+[0.486s] Level 1:colcon.colcon_core.package_identification:_identify(src/garage_avoidance_pkg/garage_utils) by extensions ['ros']
+[0.486s] Level 1:colcon.colcon_core.package_identification:_identify(src/garage_avoidance_pkg/garage_utils) by extension 'ros'
+[0.487s] DEBUG:colcon.colcon_core.package_identification:Package 'src/garage_avoidance_pkg/garage_utils' with type 'ros.ament_cmake' and name 'garage_utils'
+[0.487s] Level 1:colcon.colcon_core.package_identification:_identify(src/garage_vehicle_rviz) by extensions ['ignore', 'ignore_ament_install']
+[0.487s] Level 1:colcon.colcon_core.package_identification:_identify(src/garage_vehicle_rviz) by extension 'ignore'
+[0.487s] Level 1:colcon.colcon_core.package_identification:_identify(src/garage_vehicle_rviz) by extension 'ignore_ament_install'
+[0.487s] Level 1:colcon.colcon_core.package_identification:_identify(src/garage_vehicle_rviz) by extensions ['colcon_pkg']
+[0.487s] Level 1:colcon.colcon_core.package_identification:_identify(src/garage_vehicle_rviz) by extension 'colcon_pkg'
+[0.487s] Level 1:colcon.colcon_core.package_identification:_identify(src/garage_vehicle_rviz) by extensions ['colcon_meta']
+[0.487s] Level 1:colcon.colcon_core.package_identification:_identify(src/garage_vehicle_rviz) by extension 'colcon_meta'
+[0.487s] Level 1:colcon.colcon_core.package_identification:_identify(src/garage_vehicle_rviz) by extensions ['ros']
+[0.487s] Level 1:colcon.colcon_core.package_identification:_identify(src/garage_vehicle_rviz) by extension 'ros'
+[0.488s] DEBUG:colcon.colcon_core.package_identification:Package 'src/garage_vehicle_rviz' with type 'ros.ament_cmake' and name 'garage_vehicle_rviz'
+[0.488s] Level 1:colcon.colcon_core.package_identification:_identify(src/robot_avoidance) by extensions ['ignore', 'ignore_ament_install']
+[0.488s] Level 1:colcon.colcon_core.package_identification:_identify(src/robot_avoidance) by extension 'ignore'
+[0.488s] Level 1:colcon.colcon_core.package_identification:_identify(src/robot_avoidance) by extension 'ignore_ament_install'
+[0.488s] Level 1:colcon.colcon_core.package_identification:_identify(src/robot_avoidance) by extensions ['colcon_pkg']
+[0.488s] Level 1:colcon.colcon_core.package_identification:_identify(src/robot_avoidance) by extension 'colcon_pkg'
+[0.488s] Level 1:colcon.colcon_core.package_identification:_identify(src/robot_avoidance) by extensions ['colcon_meta']
+[0.488s] Level 1:colcon.colcon_core.package_identification:_identify(src/robot_avoidance) by extension 'colcon_meta'
+[0.488s] Level 1:colcon.colcon_core.package_identification:_identify(src/robot_avoidance) by extensions ['ros']
+[0.488s] Level 1:colcon.colcon_core.package_identification:_identify(src/robot_avoidance) by extension 'ros'
+[0.489s] DEBUG:colcon.colcon_core.package_identification:Package 'src/robot_avoidance' with type 'ros.ament_cmake' and name 'robot_avoidance'
+[0.489s] Level 1:colcon.colcon_core.package_identification:_identify(src/welt_model) by extensions ['ignore', 'ignore_ament_install']
+[0.489s] Level 1:colcon.colcon_core.package_identification:_identify(src/welt_model) by extension 'ignore'
+[0.489s] Level 1:colcon.colcon_core.package_identification:_identify(src/welt_model) by extension 'ignore_ament_install'
+[0.489s] Level 1:colcon.colcon_core.package_identification:_identify(src/welt_model) by extensions ['colcon_pkg']
+[0.489s] Level 1:colcon.colcon_core.package_identification:_identify(src/welt_model) by extension 'colcon_pkg'
+[0.489s] Level 1:colcon.colcon_core.package_identification:_identify(src/welt_model) by extensions ['colcon_meta']
+[0.489s] Level 1:colcon.colcon_core.package_identification:_identify(src/welt_model) by extension 'colcon_meta'
+[0.489s] Level 1:colcon.colcon_core.package_identification:_identify(src/welt_model) by extensions ['ros']
+[0.489s] Level 1:colcon.colcon_core.package_identification:_identify(src/welt_model) by extension 'ros'
+[0.489s] DEBUG:colcon.colcon_core.package_identification:Package 'src/welt_model' with type 'ros.ament_cmake' and name 'welt_model'
+[0.489s] Level 1:colcon.colcon_core.package_discovery:discover_packages(recursive) using defaults
+[0.523s] Level 5:colcon.colcon_core.verb:set package 'capella_ros_msg' build argument 'cmake_args' from command line to '['-DBUILD_TESTING=OFF', '-DCMAKE_BUILD_TYPE=Release']'
+[0.523s] Level 5:colcon.colcon_core.verb:set package 'capella_ros_msg' build argument 'cmake_target' from command line to 'None'
+[0.523s] Level 5:colcon.colcon_core.verb:set package 'capella_ros_msg' build argument 'cmake_target_skip_unavailable' from command line to 'False'
+[0.523s] Level 5:colcon.colcon_core.verb:set package 'capella_ros_msg' build argument 'cmake_clean_cache' from command line to 'False'
+[0.523s] Level 5:colcon.colcon_core.verb:set package 'capella_ros_msg' build argument 'cmake_clean_first' from command line to 'False'
+[0.523s] Level 5:colcon.colcon_core.verb:set package 'capella_ros_msg' build argument 'cmake_force_configure' from command line to 'False'
+[0.523s] Level 5:colcon.colcon_core.verb:set package 'capella_ros_msg' build argument 'ament_cmake_args' from command line to 'None'
+[0.523s] Level 5:colcon.colcon_core.verb:set package 'capella_ros_msg' build argument 'catkin_cmake_args' from command line to 'None'
+[0.523s] Level 5:colcon.colcon_core.verb:set package 'capella_ros_msg' build argument 'catkin_skip_building_tests' from command line to 'False'
+[0.523s] DEBUG:colcon.colcon_core.verb:Building package 'capella_ros_msg' with the following arguments: {'ament_cmake_args': None, 'build_base': '/opt/avoidance_tools/build/capella_ros_msg', 'catkin_cmake_args': None, 'catkin_skip_building_tests': False, 'cmake_args': ['-DBUILD_TESTING=OFF', '-DCMAKE_BUILD_TYPE=Release'], 'cmake_clean_cache': False, 'cmake_clean_first': False, 'cmake_force_configure': False, 'cmake_target': None, 'cmake_target_skip_unavailable': False, 'install_base': '/opt/avoidance_tools/install/capella_ros_msg', 'merge_install': False, 'path': '/opt/avoidance_tools/src/capella_msgs/capella_ros_msg', 'symlink_install': False, 'test_result_base': None}
+[0.523s] Level 5:colcon.colcon_core.verb:set package 'capella_ros_service_interfaces' build argument 'cmake_args' from command line to '['-DBUILD_TESTING=OFF', '-DCMAKE_BUILD_TYPE=Release']'
+[0.523s] Level 5:colcon.colcon_core.verb:set package 'capella_ros_service_interfaces' build argument 'cmake_target' from command line to 'None'
+[0.523s] Level 5:colcon.colcon_core.verb:set package 'capella_ros_service_interfaces' build argument 'cmake_target_skip_unavailable' from command line to 'False'
+[0.523s] Level 5:colcon.colcon_core.verb:set package 'capella_ros_service_interfaces' build argument 'cmake_clean_cache' from command line to 'False'
+[0.523s] Level 5:colcon.colcon_core.verb:set package 'capella_ros_service_interfaces' build argument 'cmake_clean_first' from command line to 'False'
+[0.523s] Level 5:colcon.colcon_core.verb:set package 'capella_ros_service_interfaces' build argument 'cmake_force_configure' from command line to 'False'
+[0.523s] Level 5:colcon.colcon_core.verb:set package 'capella_ros_service_interfaces' build argument 'ament_cmake_args' from command line to 'None'
+[0.523s] Level 5:colcon.colcon_core.verb:set package 'capella_ros_service_interfaces' build argument 'catkin_cmake_args' from command line to 'None'
+[0.523s] Level 5:colcon.colcon_core.verb:set package 'capella_ros_service_interfaces' build argument 'catkin_skip_building_tests' from command line to 'False'
+[0.523s] DEBUG:colcon.colcon_core.verb:Building package 'capella_ros_service_interfaces' with the following arguments: {'ament_cmake_args': None, 'build_base': '/opt/avoidance_tools/build/capella_ros_service_interfaces', 'catkin_cmake_args': None, 'catkin_skip_building_tests': False, 'cmake_args': ['-DBUILD_TESTING=OFF', '-DCMAKE_BUILD_TYPE=Release'], 'cmake_clean_cache': False, 'cmake_clean_first': False, 'cmake_force_configure': False, 'cmake_target': None, 'cmake_target_skip_unavailable': False, 'install_base': '/opt/avoidance_tools/install/capella_ros_service_interfaces', 'merge_install': False, 'path': '/opt/avoidance_tools/src/capella_msgs/capella_ros_service_interfaces', 'symlink_install': False, 'test_result_base': None}
+[0.524s] Level 5:colcon.colcon_core.verb:set package 'garage_utils_msgs' build argument 'cmake_args' from command line to '['-DBUILD_TESTING=OFF', '-DCMAKE_BUILD_TYPE=Release']'
+[0.524s] Level 5:colcon.colcon_core.verb:set package 'garage_utils_msgs' build argument 'cmake_target' from command line to 'None'
+[0.524s] Level 5:colcon.colcon_core.verb:set package 'garage_utils_msgs' build argument 'cmake_target_skip_unavailable' from command line to 'False'
+[0.524s] Level 5:colcon.colcon_core.verb:set package 'garage_utils_msgs' build argument 'cmake_clean_cache' from command line to 'False'
+[0.524s] Level 5:colcon.colcon_core.verb:set package 'garage_utils_msgs' build argument 'cmake_clean_first' from command line to 'False'
+[0.524s] Level 5:colcon.colcon_core.verb:set package 'garage_utils_msgs' build argument 'cmake_force_configure' from command line to 'False'
+[0.524s] Level 5:colcon.colcon_core.verb:set package 'garage_utils_msgs' build argument 'ament_cmake_args' from command line to 'None'
+[0.524s] Level 5:colcon.colcon_core.verb:set package 'garage_utils_msgs' build argument 'catkin_cmake_args' from command line to 'None'
+[0.524s] Level 5:colcon.colcon_core.verb:set package 'garage_utils_msgs' build argument 'catkin_skip_building_tests' from command line to 'False'
+[0.524s] DEBUG:colcon.colcon_core.verb:Building package 'garage_utils_msgs' with the following arguments: {'ament_cmake_args': None, 'build_base': '/opt/avoidance_tools/build/garage_utils_msgs', 'catkin_cmake_args': None, 'catkin_skip_building_tests': False, 'cmake_args': ['-DBUILD_TESTING=OFF', '-DCMAKE_BUILD_TYPE=Release'], 'cmake_clean_cache': False, 'cmake_clean_first': False, 'cmake_force_configure': False, 'cmake_target': None, 'cmake_target_skip_unavailable': False, 'install_base': '/opt/avoidance_tools/install/garage_utils_msgs', 'merge_install': False, 'path': '/opt/avoidance_tools/src/capella_msgs/garage_utils_msgs', 'symlink_install': False, 'test_result_base': None}
+[0.524s] Level 5:colcon.colcon_core.verb:set package 'garage_vehicle_rviz' build argument 'cmake_args' from command line to '['-DBUILD_TESTING=OFF', '-DCMAKE_BUILD_TYPE=Release']'
+[0.524s] Level 5:colcon.colcon_core.verb:set package 'garage_vehicle_rviz' build argument 'cmake_target' from command line to 'None'
+[0.524s] Level 5:colcon.colcon_core.verb:set package 'garage_vehicle_rviz' build argument 'cmake_target_skip_unavailable' from command line to 'False'
+[0.524s] Level 5:colcon.colcon_core.verb:set package 'garage_vehicle_rviz' build argument 'cmake_clean_cache' from command line to 'False'
+[0.524s] Level 5:colcon.colcon_core.verb:set package 'garage_vehicle_rviz' build argument 'cmake_clean_first' from command line to 'False'
+[0.524s] Level 5:colcon.colcon_core.verb:set package 'garage_vehicle_rviz' build argument 'cmake_force_configure' from command line to 'False'
+[0.524s] Level 5:colcon.colcon_core.verb:set package 'garage_vehicle_rviz' build argument 'ament_cmake_args' from command line to 'None'
+[0.524s] Level 5:colcon.colcon_core.verb:set package 'garage_vehicle_rviz' build argument 'catkin_cmake_args' from command line to 'None'
+[0.524s] Level 5:colcon.colcon_core.verb:set package 'garage_vehicle_rviz' build argument 'catkin_skip_building_tests' from command line to 'False'
+[0.524s] DEBUG:colcon.colcon_core.verb:Building package 'garage_vehicle_rviz' with the following arguments: {'ament_cmake_args': None, 'build_base': '/opt/avoidance_tools/build/garage_vehicle_rviz', 'catkin_cmake_args': None, 'catkin_skip_building_tests': False, 'cmake_args': ['-DBUILD_TESTING=OFF', '-DCMAKE_BUILD_TYPE=Release'], 'cmake_clean_cache': False, 'cmake_clean_first': False, 'cmake_force_configure': False, 'cmake_target': None, 'cmake_target_skip_unavailable': False, 'install_base': '/opt/avoidance_tools/install/garage_vehicle_rviz', 'merge_install': False, 'path': '/opt/avoidance_tools/src/garage_vehicle_rviz', 'symlink_install': False, 'test_result_base': None}
+[0.524s] Level 5:colcon.colcon_core.verb:set package 'welt_model' build argument 'cmake_args' from command line to '['-DBUILD_TESTING=OFF', '-DCMAKE_BUILD_TYPE=Release']'
+[0.524s] Level 5:colcon.colcon_core.verb:set package 'welt_model' build argument 'cmake_target' from command line to 'None'
+[0.524s] Level 5:colcon.colcon_core.verb:set package 'welt_model' build argument 'cmake_target_skip_unavailable' from command line to 'False'
+[0.524s] Level 5:colcon.colcon_core.verb:set package 'welt_model' build argument 'cmake_clean_cache' from command line to 'False'
+[0.524s] Level 5:colcon.colcon_core.verb:set package 'welt_model' build argument 'cmake_clean_first' from command line to 'False'
+[0.524s] Level 5:colcon.colcon_core.verb:set package 'welt_model' build argument 'cmake_force_configure' from command line to 'False'
+[0.524s] Level 5:colcon.colcon_core.verb:set package 'welt_model' build argument 'ament_cmake_args' from command line to 'None'
+[0.524s] Level 5:colcon.colcon_core.verb:set package 'welt_model' build argument 'catkin_cmake_args' from command line to 'None'
+[0.524s] Level 5:colcon.colcon_core.verb:set package 'welt_model' build argument 'catkin_skip_building_tests' from command line to 'False'
+[0.524s] DEBUG:colcon.colcon_core.verb:Building package 'welt_model' with the following arguments: {'ament_cmake_args': None, 'build_base': '/opt/avoidance_tools/build/welt_model', 'catkin_cmake_args': None, 'catkin_skip_building_tests': False, 'cmake_args': ['-DBUILD_TESTING=OFF', '-DCMAKE_BUILD_TYPE=Release'], 'cmake_clean_cache': False, 'cmake_clean_first': False, 'cmake_force_configure': False, 'cmake_target': None, 'cmake_target_skip_unavailable': False, 'install_base': '/opt/avoidance_tools/install/welt_model', 'merge_install': False, 'path': '/opt/avoidance_tools/src/welt_model', 'symlink_install': False, 'test_result_base': None}
+[0.524s] Level 5:colcon.colcon_core.verb:set package 'garage_behavior_tree' build argument 'cmake_args' from command line to '['-DBUILD_TESTING=OFF', '-DCMAKE_BUILD_TYPE=Release']'
+[0.524s] Level 5:colcon.colcon_core.verb:set package 'garage_behavior_tree' build argument 'cmake_target' from command line to 'None'
+[0.524s] Level 5:colcon.colcon_core.verb:set package 'garage_behavior_tree' build argument 'cmake_target_skip_unavailable' from command line to 'False'
+[0.524s] Level 5:colcon.colcon_core.verb:set package 'garage_behavior_tree' build argument 'cmake_clean_cache' from command line to 'False'
+[0.524s] Level 5:colcon.colcon_core.verb:set package 'garage_behavior_tree' build argument 'cmake_clean_first' from command line to 'False'
+[0.524s] Level 5:colcon.colcon_core.verb:set package 'garage_behavior_tree' build argument 'cmake_force_configure' from command line to 'False'
+[0.524s] Level 5:colcon.colcon_core.verb:set package 'garage_behavior_tree' build argument 'ament_cmake_args' from command line to 'None'
+[0.524s] Level 5:colcon.colcon_core.verb:set package 'garage_behavior_tree' build argument 'catkin_cmake_args' from command line to 'None'
+[0.524s] Level 5:colcon.colcon_core.verb:set package 'garage_behavior_tree' build argument 'catkin_skip_building_tests' from command line to 'False'
+[0.524s] DEBUG:colcon.colcon_core.verb:Building package 'garage_behavior_tree' with the following arguments: {'ament_cmake_args': None, 'build_base': '/opt/avoidance_tools/build/garage_behavior_tree', 'catkin_cmake_args': None, 'catkin_skip_building_tests': False, 'cmake_args': ['-DBUILD_TESTING=OFF', '-DCMAKE_BUILD_TYPE=Release'], 'cmake_clean_cache': False, 'cmake_clean_first': False, 'cmake_force_configure': False, 'cmake_target': None, 'cmake_target_skip_unavailable': False, 'install_base': '/opt/avoidance_tools/install/garage_behavior_tree', 'merge_install': False, 'path': '/opt/avoidance_tools/src/garage_avoidance_pkg/garage_behavior_tree', 'symlink_install': False, 'test_result_base': None}
+[0.525s] Level 5:colcon.colcon_core.verb:set package 'garage_road_model' build argument 'cmake_args' from command line to '['-DBUILD_TESTING=OFF', '-DCMAKE_BUILD_TYPE=Release']'
+[0.525s] Level 5:colcon.colcon_core.verb:set package 'garage_road_model' build argument 'cmake_target' from command line to 'None'
+[0.525s] Level 5:colcon.colcon_core.verb:set package 'garage_road_model' build argument 'cmake_target_skip_unavailable' from command line to 'False'
+[0.525s] Level 5:colcon.colcon_core.verb:set package 'garage_road_model' build argument 'cmake_clean_cache' from command line to 'False'
+[0.525s] Level 5:colcon.colcon_core.verb:set package 'garage_road_model' build argument 'cmake_clean_first' from command line to 'False'
+[0.525s] Level 5:colcon.colcon_core.verb:set package 'garage_road_model' build argument 'cmake_force_configure' from command line to 'False'
+[0.525s] Level 5:colcon.colcon_core.verb:set package 'garage_road_model' build argument 'ament_cmake_args' from command line to 'None'
+[0.525s] Level 5:colcon.colcon_core.verb:set package 'garage_road_model' build argument 'catkin_cmake_args' from command line to 'None'
+[0.525s] Level 5:colcon.colcon_core.verb:set package 'garage_road_model' build argument 'catkin_skip_building_tests' from command line to 'False'
+[0.525s] DEBUG:colcon.colcon_core.verb:Building package 'garage_road_model' with the following arguments: {'ament_cmake_args': None, 'build_base': '/opt/avoidance_tools/build/garage_road_model', 'catkin_cmake_args': None, 'catkin_skip_building_tests': False, 'cmake_args': ['-DBUILD_TESTING=OFF', '-DCMAKE_BUILD_TYPE=Release'], 'cmake_clean_cache': False, 'cmake_clean_first': False, 'cmake_force_configure': False, 'cmake_target': None, 'cmake_target_skip_unavailable': False, 'install_base': '/opt/avoidance_tools/install/garage_road_model', 'merge_install': False, 'path': '/opt/avoidance_tools/src/garage_avoidance_pkg/garage_road_model', 'symlink_install': False, 'test_result_base': None}
+[0.525s] Level 5:colcon.colcon_core.verb:set package 'find_free_space' build argument 'cmake_args' from command line to '['-DBUILD_TESTING=OFF', '-DCMAKE_BUILD_TYPE=Release']'
+[0.525s] Level 5:colcon.colcon_core.verb:set package 'find_free_space' build argument 'cmake_target' from command line to 'None'
+[0.525s] Level 5:colcon.colcon_core.verb:set package 'find_free_space' build argument 'cmake_target_skip_unavailable' from command line to 'False'
+[0.525s] Level 5:colcon.colcon_core.verb:set package 'find_free_space' build argument 'cmake_clean_cache' from command line to 'False'
+[0.525s] Level 5:colcon.colcon_core.verb:set package 'find_free_space' build argument 'cmake_clean_first' from command line to 'False'
+[0.525s] Level 5:colcon.colcon_core.verb:set package 'find_free_space' build argument 'cmake_force_configure' from command line to 'False'
+[0.525s] Level 5:colcon.colcon_core.verb:set package 'find_free_space' build argument 'ament_cmake_args' from command line to 'None'
+[0.525s] Level 5:colcon.colcon_core.verb:set package 'find_free_space' build argument 'catkin_cmake_args' from command line to 'None'
+[0.525s] Level 5:colcon.colcon_core.verb:set package 'find_free_space' build argument 'catkin_skip_building_tests' from command line to 'False'
+[0.525s] DEBUG:colcon.colcon_core.verb:Building package 'find_free_space' with the following arguments: {'ament_cmake_args': None, 'build_base': '/opt/avoidance_tools/build/find_free_space', 'catkin_cmake_args': None, 'catkin_skip_building_tests': False, 'cmake_args': ['-DBUILD_TESTING=OFF', '-DCMAKE_BUILD_TYPE=Release'], 'cmake_clean_cache': False, 'cmake_clean_first': False, 'cmake_force_configure': False, 'cmake_target': None, 'cmake_target_skip_unavailable': False, 'install_base': '/opt/avoidance_tools/install/find_free_space', 'merge_install': False, 'path': '/opt/avoidance_tools/src/find_free_space', 'symlink_install': False, 'test_result_base': None}
+[0.525s] Level 5:colcon.colcon_core.verb:set package 'garage_navigator' build argument 'cmake_args' from command line to '['-DBUILD_TESTING=OFF', '-DCMAKE_BUILD_TYPE=Release']'
+[0.525s] Level 5:colcon.colcon_core.verb:set package 'garage_navigator' build argument 'cmake_target' from command line to 'None'
+[0.525s] Level 5:colcon.colcon_core.verb:set package 'garage_navigator' build argument 'cmake_target_skip_unavailable' from command line to 'False'
+[0.525s] Level 5:colcon.colcon_core.verb:set package 'garage_navigator' build argument 'cmake_clean_cache' from command line to 'False'
+[0.525s] Level 5:colcon.colcon_core.verb:set package 'garage_navigator' build argument 'cmake_clean_first' from command line to 'False'
+[0.525s] Level 5:colcon.colcon_core.verb:set package 'garage_navigator' build argument 'cmake_force_configure' from command line to 'False'
+[0.525s] Level 5:colcon.colcon_core.verb:set package 'garage_navigator' build argument 'ament_cmake_args' from command line to 'None'
+[0.525s] Level 5:colcon.colcon_core.verb:set package 'garage_navigator' build argument 'catkin_cmake_args' from command line to 'None'
+[0.525s] Level 5:colcon.colcon_core.verb:set package 'garage_navigator' build argument 'catkin_skip_building_tests' from command line to 'False'
+[0.525s] DEBUG:colcon.colcon_core.verb:Building package 'garage_navigator' with the following arguments: {'ament_cmake_args': None, 'build_base': '/opt/avoidance_tools/build/garage_navigator', 'catkin_cmake_args': None, 'catkin_skip_building_tests': False, 'cmake_args': ['-DBUILD_TESTING=OFF', '-DCMAKE_BUILD_TYPE=Release'], 'cmake_clean_cache': False, 'cmake_clean_first': False, 'cmake_force_configure': False, 'cmake_target': None, 'cmake_target_skip_unavailable': False, 'install_base': '/opt/avoidance_tools/install/garage_navigator', 'merge_install': False, 'path': '/opt/avoidance_tools/src/garage_avoidance_pkg/garage_navigator', 'symlink_install': False, 'test_result_base': None}
+[0.525s] Level 5:colcon.colcon_core.verb:set package 'garage_utils' build argument 'cmake_args' from command line to '['-DBUILD_TESTING=OFF', '-DCMAKE_BUILD_TYPE=Release']'
+[0.525s] Level 5:colcon.colcon_core.verb:set package 'garage_utils' build argument 'cmake_target' from command line to 'None'
+[0.525s] Level 5:colcon.colcon_core.verb:set package 'garage_utils' build argument 'cmake_target_skip_unavailable' from command line to 'False'
+[0.525s] Level 5:colcon.colcon_core.verb:set package 'garage_utils' build argument 'cmake_clean_cache' from command line to 'False'
+[0.525s] Level 5:colcon.colcon_core.verb:set package 'garage_utils' build argument 'cmake_clean_first' from command line to 'False'
+[0.525s] Level 5:colcon.colcon_core.verb:set package 'garage_utils' build argument 'cmake_force_configure' from command line to 'False'
+[0.525s] Level 5:colcon.colcon_core.verb:set package 'garage_utils' build argument 'ament_cmake_args' from command line to 'None'
+[0.525s] Level 5:colcon.colcon_core.verb:set package 'garage_utils' build argument 'catkin_cmake_args' from command line to 'None'
+[0.526s] Level 5:colcon.colcon_core.verb:set package 'garage_utils' build argument 'catkin_skip_building_tests' from command line to 'False'
+[0.526s] DEBUG:colcon.colcon_core.verb:Building package 'garage_utils' with the following arguments: {'ament_cmake_args': None, 'build_base': '/opt/avoidance_tools/build/garage_utils', 'catkin_cmake_args': None, 'catkin_skip_building_tests': False, 'cmake_args': ['-DBUILD_TESTING=OFF', '-DCMAKE_BUILD_TYPE=Release'], 'cmake_clean_cache': False, 'cmake_clean_first': False, 'cmake_force_configure': False, 'cmake_target': None, 'cmake_target_skip_unavailable': False, 'install_base': '/opt/avoidance_tools/install/garage_utils', 'merge_install': False, 'path': '/opt/avoidance_tools/src/garage_avoidance_pkg/garage_utils', 'symlink_install': False, 'test_result_base': None}
+[0.526s] Level 5:colcon.colcon_core.verb:set package 'robot_avoidance' build argument 'cmake_args' from command line to '['-DBUILD_TESTING=OFF', '-DCMAKE_BUILD_TYPE=Release']'
+[0.526s] Level 5:colcon.colcon_core.verb:set package 'robot_avoidance' build argument 'cmake_target' from command line to 'None'
+[0.526s] Level 5:colcon.colcon_core.verb:set package 'robot_avoidance' build argument 'cmake_target_skip_unavailable' from command line to 'False'
+[0.526s] Level 5:colcon.colcon_core.verb:set package 'robot_avoidance' build argument 'cmake_clean_cache' from command line to 'False'
+[0.526s] Level 5:colcon.colcon_core.verb:set package 'robot_avoidance' build argument 'cmake_clean_first' from command line to 'False'
+[0.526s] Level 5:colcon.colcon_core.verb:set package 'robot_avoidance' build argument 'cmake_force_configure' from command line to 'False'
+[0.526s] Level 5:colcon.colcon_core.verb:set package 'robot_avoidance' build argument 'ament_cmake_args' from command line to 'None'
+[0.526s] Level 5:colcon.colcon_core.verb:set package 'robot_avoidance' build argument 'catkin_cmake_args' from command line to 'None'
+[0.526s] Level 5:colcon.colcon_core.verb:set package 'robot_avoidance' build argument 'catkin_skip_building_tests' from command line to 'False'
+[0.526s] DEBUG:colcon.colcon_core.verb:Building package 'robot_avoidance' with the following arguments: {'ament_cmake_args': None, 'build_base': '/opt/avoidance_tools/build/robot_avoidance', 'catkin_cmake_args': None, 'catkin_skip_building_tests': False, 'cmake_args': ['-DBUILD_TESTING=OFF', '-DCMAKE_BUILD_TYPE=Release'], 'cmake_clean_cache': False, 'cmake_clean_first': False, 'cmake_force_configure': False, 'cmake_target': None, 'cmake_target_skip_unavailable': False, 'install_base': '/opt/avoidance_tools/install/robot_avoidance', 'merge_install': False, 'path': '/opt/avoidance_tools/src/robot_avoidance', 'symlink_install': False, 'test_result_base': None}
+[0.526s] INFO:colcon.colcon_core.executor:Executing jobs using 'parallel' executor
+[0.527s] DEBUG:colcon.colcon_parallel_executor.executor.parallel:run_until_complete
+[0.527s] INFO:colcon.colcon_ros.task.ament_cmake.build:Building ROS package in '/opt/avoidance_tools/src/capella_msgs/capella_ros_msg' with build type 'ament_cmake'
+[0.527s] INFO:colcon.colcon_cmake.task.cmake.build:Building CMake package in '/opt/avoidance_tools/src/capella_msgs/capella_ros_msg'
+[0.532s] INFO:colcon.colcon_core.plugin_system:Skipping extension 'colcon_core.shell.bat': Not used on non-Windows systems
+[0.532s] INFO:colcon.colcon_core.shell:Skip shell extension 'powershell' for command environment: Not usable outside of PowerShell
+[0.532s] DEBUG:colcon.colcon_core.shell:Skip shell extension 'dsv' for command environment
+[0.542s] INFO:colcon.colcon_ros.task.ament_cmake.build:Building ROS package in '/opt/avoidance_tools/src/capella_msgs/capella_ros_service_interfaces' with build type 'ament_cmake'
+[0.542s] INFO:colcon.colcon_cmake.task.cmake.build:Building CMake package in '/opt/avoidance_tools/src/capella_msgs/capella_ros_service_interfaces'
+[0.542s] INFO:colcon.colcon_core.shell:Skip shell extension 'powershell' for command environment: Not usable outside of PowerShell
+[0.542s] DEBUG:colcon.colcon_core.shell:Skip shell extension 'dsv' for command environment
+[0.549s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoking command in '/opt/avoidance_tools/build/capella_ros_msg': CMAKE_PREFIX_PATH=/opt/ros/humble:${CMAKE_PREFIX_PATH} /usr/bin/cmake /opt/avoidance_tools/src/capella_msgs/capella_ros_msg -DBUILD_TESTING=OFF -DCMAKE_BUILD_TYPE=Release -DCMAKE_INSTALL_PREFIX=/opt/avoidance_tools/install/capella_ros_msg
+[0.550s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoking command in '/opt/avoidance_tools/build/capella_ros_service_interfaces': CMAKE_PREFIX_PATH=/opt/ros/humble:${CMAKE_PREFIX_PATH} /usr/bin/cmake /opt/avoidance_tools/src/capella_msgs/capella_ros_service_interfaces -DBUILD_TESTING=OFF -DCMAKE_BUILD_TYPE=Release -DCMAKE_INSTALL_PREFIX=/opt/avoidance_tools/install/capella_ros_service_interfaces
+[2.090s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoked command in '/opt/avoidance_tools/build/capella_ros_service_interfaces' returned '0': CMAKE_PREFIX_PATH=/opt/ros/humble:${CMAKE_PREFIX_PATH} /usr/bin/cmake /opt/avoidance_tools/src/capella_msgs/capella_ros_service_interfaces -DBUILD_TESTING=OFF -DCMAKE_BUILD_TYPE=Release -DCMAKE_INSTALL_PREFIX=/opt/avoidance_tools/install/capella_ros_service_interfaces
+[2.091s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoking command in '/opt/avoidance_tools/build/capella_ros_service_interfaces': CMAKE_PREFIX_PATH=/opt/ros/humble:${CMAKE_PREFIX_PATH} /usr/bin/cmake --build /opt/avoidance_tools/build/capella_ros_service_interfaces
+[2.235s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoked command in '/opt/avoidance_tools/build/capella_ros_msg' returned '0': CMAKE_PREFIX_PATH=/opt/ros/humble:${CMAKE_PREFIX_PATH} /usr/bin/cmake /opt/avoidance_tools/src/capella_msgs/capella_ros_msg -DBUILD_TESTING=OFF -DCMAKE_BUILD_TYPE=Release -DCMAKE_INSTALL_PREFIX=/opt/avoidance_tools/install/capella_ros_msg
+[2.236s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoking command in '/opt/avoidance_tools/build/capella_ros_msg': CMAKE_PREFIX_PATH=/opt/ros/humble:${CMAKE_PREFIX_PATH} /usr/bin/cmake --build /opt/avoidance_tools/build/capella_ros_msg
+[23.828s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoked command in '/opt/avoidance_tools/build/capella_ros_service_interfaces' returned '0': CMAKE_PREFIX_PATH=/opt/ros/humble:${CMAKE_PREFIX_PATH} /usr/bin/cmake --build /opt/avoidance_tools/build/capella_ros_service_interfaces
+[24.191s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoking command in '/opt/avoidance_tools/build/capella_ros_service_interfaces': CMAKE_PREFIX_PATH=/opt/ros/humble:${CMAKE_PREFIX_PATH} /usr/bin/cmake --install /opt/avoidance_tools/build/capella_ros_service_interfaces
+[24.304s] Level 1:colcon.colcon_core.environment:create_environment_scripts_only(capella_ros_service_interfaces)
+[24.305s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoked command in '/opt/avoidance_tools/build/capella_ros_service_interfaces' returned '0': CMAKE_PREFIX_PATH=/opt/ros/humble:${CMAKE_PREFIX_PATH} /usr/bin/cmake --install /opt/avoidance_tools/build/capella_ros_service_interfaces
+[24.309s] Level 1:colcon.colcon_core.environment:checking '/opt/avoidance_tools/install/capella_ros_service_interfaces' for CMake module files
+[24.310s] Level 1:colcon.colcon_core.environment:checking '/opt/avoidance_tools/install/capella_ros_service_interfaces' for CMake config files
+[24.310s] Level 1:colcon.colcon_core.shell:create_environment_hook('capella_ros_service_interfaces', 'cmake_prefix_path')
+[24.310s] INFO:colcon.colcon_core.shell:Creating environment hook '/opt/avoidance_tools/install/capella_ros_service_interfaces/share/capella_ros_service_interfaces/hook/cmake_prefix_path.ps1'
+[24.311s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/opt/avoidance_tools/install/capella_ros_service_interfaces/share/capella_ros_service_interfaces/hook/cmake_prefix_path.dsv'
+[24.311s] INFO:colcon.colcon_core.shell:Creating environment hook '/opt/avoidance_tools/install/capella_ros_service_interfaces/share/capella_ros_service_interfaces/hook/cmake_prefix_path.sh'
+[24.312s] Level 1:colcon.colcon_core.environment:checking '/opt/avoidance_tools/install/capella_ros_service_interfaces/lib'
+[24.312s] Level 1:colcon.colcon_core.shell:create_environment_hook('capella_ros_service_interfaces', 'ld_library_path_lib')
+[24.312s] INFO:colcon.colcon_core.shell:Creating environment hook '/opt/avoidance_tools/install/capella_ros_service_interfaces/share/capella_ros_service_interfaces/hook/ld_library_path_lib.ps1'
+[24.312s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/opt/avoidance_tools/install/capella_ros_service_interfaces/share/capella_ros_service_interfaces/hook/ld_library_path_lib.dsv'
+[24.312s] INFO:colcon.colcon_core.shell:Creating environment hook '/opt/avoidance_tools/install/capella_ros_service_interfaces/share/capella_ros_service_interfaces/hook/ld_library_path_lib.sh'
+[24.313s] Level 1:colcon.colcon_core.environment:checking '/opt/avoidance_tools/install/capella_ros_service_interfaces/bin'
+[24.313s] Level 1:colcon.colcon_core.environment:checking '/opt/avoidance_tools/install/capella_ros_service_interfaces/lib/pkgconfig/capella_ros_service_interfaces.pc'
+[24.314s] Level 1:colcon.colcon_core.environment:checking '/opt/avoidance_tools/install/capella_ros_service_interfaces/lib/python3.10/site-packages'
+[24.314s] Level 1:colcon.colcon_core.environment:checking '/opt/avoidance_tools/install/capella_ros_service_interfaces/bin'
+[24.314s] INFO:colcon.colcon_core.shell:Creating package script '/opt/avoidance_tools/install/capella_ros_service_interfaces/share/capella_ros_service_interfaces/package.ps1'
+[24.314s] INFO:colcon.colcon_core.shell:Creating package descriptor '/opt/avoidance_tools/install/capella_ros_service_interfaces/share/capella_ros_service_interfaces/package.dsv'
+[24.315s] INFO:colcon.colcon_core.shell:Creating package script '/opt/avoidance_tools/install/capella_ros_service_interfaces/share/capella_ros_service_interfaces/package.sh'
+[24.315s] INFO:colcon.colcon_core.shell:Creating package script '/opt/avoidance_tools/install/capella_ros_service_interfaces/share/capella_ros_service_interfaces/package.bash'
+[24.316s] INFO:colcon.colcon_core.shell:Creating package script '/opt/avoidance_tools/install/capella_ros_service_interfaces/share/capella_ros_service_interfaces/package.zsh'
+[24.316s] Level 1:colcon.colcon_core.environment:create_file_with_runtime_dependencies(/opt/avoidance_tools/install/capella_ros_service_interfaces/share/colcon-core/packages/capella_ros_service_interfaces)
+[24.652s] Level 1:colcon.colcon_core.environment:create_environment_scripts_only(capella_ros_service_interfaces)
+[24.652s] Level 1:colcon.colcon_core.environment:checking '/opt/avoidance_tools/install/capella_ros_service_interfaces' for CMake module files
+[24.653s] Level 1:colcon.colcon_core.environment:checking '/opt/avoidance_tools/install/capella_ros_service_interfaces' for CMake config files
+[24.653s] Level 1:colcon.colcon_core.shell:create_environment_hook('capella_ros_service_interfaces', 'cmake_prefix_path')
+[24.653s] INFO:colcon.colcon_core.shell:Creating environment hook '/opt/avoidance_tools/install/capella_ros_service_interfaces/share/capella_ros_service_interfaces/hook/cmake_prefix_path.ps1'
+[24.653s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/opt/avoidance_tools/install/capella_ros_service_interfaces/share/capella_ros_service_interfaces/hook/cmake_prefix_path.dsv'
+[24.653s] INFO:colcon.colcon_core.shell:Creating environment hook '/opt/avoidance_tools/install/capella_ros_service_interfaces/share/capella_ros_service_interfaces/hook/cmake_prefix_path.sh'
+[24.654s] Level 1:colcon.colcon_core.environment:checking '/opt/avoidance_tools/install/capella_ros_service_interfaces/lib'
+[24.654s] Level 1:colcon.colcon_core.shell:create_environment_hook('capella_ros_service_interfaces', 'ld_library_path_lib')
+[24.654s] INFO:colcon.colcon_core.shell:Creating environment hook '/opt/avoidance_tools/install/capella_ros_service_interfaces/share/capella_ros_service_interfaces/hook/ld_library_path_lib.ps1'
+[24.654s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/opt/avoidance_tools/install/capella_ros_service_interfaces/share/capella_ros_service_interfaces/hook/ld_library_path_lib.dsv'
+[24.654s] INFO:colcon.colcon_core.shell:Creating environment hook '/opt/avoidance_tools/install/capella_ros_service_interfaces/share/capella_ros_service_interfaces/hook/ld_library_path_lib.sh'
+[24.654s] Level 1:colcon.colcon_core.environment:checking '/opt/avoidance_tools/install/capella_ros_service_interfaces/bin'
+[24.654s] Level 1:colcon.colcon_core.environment:checking '/opt/avoidance_tools/install/capella_ros_service_interfaces/lib/pkgconfig/capella_ros_service_interfaces.pc'
+[24.654s] Level 1:colcon.colcon_core.environment:checking '/opt/avoidance_tools/install/capella_ros_service_interfaces/lib/python3.10/site-packages'
+[24.654s] Level 1:colcon.colcon_core.environment:checking '/opt/avoidance_tools/install/capella_ros_service_interfaces/bin'
+[24.655s] INFO:colcon.colcon_core.shell:Creating package script '/opt/avoidance_tools/install/capella_ros_service_interfaces/share/capella_ros_service_interfaces/package.ps1'
+[24.655s] INFO:colcon.colcon_core.shell:Creating package descriptor '/opt/avoidance_tools/install/capella_ros_service_interfaces/share/capella_ros_service_interfaces/package.dsv'
+[24.655s] INFO:colcon.colcon_core.shell:Creating package script '/opt/avoidance_tools/install/capella_ros_service_interfaces/share/capella_ros_service_interfaces/package.sh'
+[24.655s] INFO:colcon.colcon_core.shell:Creating package script '/opt/avoidance_tools/install/capella_ros_service_interfaces/share/capella_ros_service_interfaces/package.bash'
+[24.656s] INFO:colcon.colcon_core.shell:Creating package script '/opt/avoidance_tools/install/capella_ros_service_interfaces/share/capella_ros_service_interfaces/package.zsh'
+[24.656s] Level 1:colcon.colcon_core.environment:create_file_with_runtime_dependencies(/opt/avoidance_tools/install/capella_ros_service_interfaces/share/colcon-core/packages/capella_ros_service_interfaces)
+[61.631s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoked command in '/opt/avoidance_tools/build/capella_ros_msg' returned '0': CMAKE_PREFIX_PATH=/opt/ros/humble:${CMAKE_PREFIX_PATH} /usr/bin/cmake --build /opt/avoidance_tools/build/capella_ros_msg
+[62.432s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoking command in '/opt/avoidance_tools/build/capella_ros_msg': CMAKE_PREFIX_PATH=/opt/ros/humble:${CMAKE_PREFIX_PATH} /usr/bin/cmake --install /opt/avoidance_tools/build/capella_ros_msg
+[62.650s] Level 1:colcon.colcon_core.environment:create_environment_scripts_only(capella_ros_msg)
+[62.651s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoked command in '/opt/avoidance_tools/build/capella_ros_msg' returned '0': CMAKE_PREFIX_PATH=/opt/ros/humble:${CMAKE_PREFIX_PATH} /usr/bin/cmake --install /opt/avoidance_tools/build/capella_ros_msg
+[62.651s] Level 1:colcon.colcon_core.environment:checking '/opt/avoidance_tools/install/capella_ros_msg' for CMake module files
+[62.651s] Level 1:colcon.colcon_core.environment:checking '/opt/avoidance_tools/install/capella_ros_msg' for CMake config files
+[62.651s] Level 1:colcon.colcon_core.shell:create_environment_hook('capella_ros_msg', 'cmake_prefix_path')
+[62.651s] INFO:colcon.colcon_core.shell:Creating environment hook '/opt/avoidance_tools/install/capella_ros_msg/share/capella_ros_msg/hook/cmake_prefix_path.ps1'
+[62.652s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/opt/avoidance_tools/install/capella_ros_msg/share/capella_ros_msg/hook/cmake_prefix_path.dsv'
+[62.652s] INFO:colcon.colcon_core.shell:Creating environment hook '/opt/avoidance_tools/install/capella_ros_msg/share/capella_ros_msg/hook/cmake_prefix_path.sh'
+[62.652s] Level 1:colcon.colcon_core.environment:checking '/opt/avoidance_tools/install/capella_ros_msg/lib'
+[62.652s] Level 1:colcon.colcon_core.shell:create_environment_hook('capella_ros_msg', 'ld_library_path_lib')
+[62.652s] INFO:colcon.colcon_core.shell:Creating environment hook '/opt/avoidance_tools/install/capella_ros_msg/share/capella_ros_msg/hook/ld_library_path_lib.ps1'
+[62.653s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/opt/avoidance_tools/install/capella_ros_msg/share/capella_ros_msg/hook/ld_library_path_lib.dsv'
+[62.653s] INFO:colcon.colcon_core.shell:Creating environment hook '/opt/avoidance_tools/install/capella_ros_msg/share/capella_ros_msg/hook/ld_library_path_lib.sh'
+[62.653s] Level 1:colcon.colcon_core.environment:checking '/opt/avoidance_tools/install/capella_ros_msg/bin'
+[62.653s] Level 1:colcon.colcon_core.environment:checking '/opt/avoidance_tools/install/capella_ros_msg/lib/pkgconfig/capella_ros_msg.pc'
+[62.653s] Level 1:colcon.colcon_core.environment:checking '/opt/avoidance_tools/install/capella_ros_msg/lib/python3.10/site-packages'
+[62.653s] Level 1:colcon.colcon_core.environment:checking '/opt/avoidance_tools/install/capella_ros_msg/bin'
+[62.653s] INFO:colcon.colcon_core.shell:Creating package script '/opt/avoidance_tools/install/capella_ros_msg/share/capella_ros_msg/package.ps1'
+[62.654s] INFO:colcon.colcon_core.shell:Creating package descriptor '/opt/avoidance_tools/install/capella_ros_msg/share/capella_ros_msg/package.dsv'
+[62.654s] INFO:colcon.colcon_core.shell:Creating package script '/opt/avoidance_tools/install/capella_ros_msg/share/capella_ros_msg/package.sh'
+[62.654s] INFO:colcon.colcon_core.shell:Creating package script '/opt/avoidance_tools/install/capella_ros_msg/share/capella_ros_msg/package.bash'
+[62.654s] INFO:colcon.colcon_core.shell:Creating package script '/opt/avoidance_tools/install/capella_ros_msg/share/capella_ros_msg/package.zsh'
+[62.654s] Level 1:colcon.colcon_core.environment:create_file_with_runtime_dependencies(/opt/avoidance_tools/install/capella_ros_msg/share/colcon-core/packages/capella_ros_msg)
+[63.435s] Level 1:colcon.colcon_core.environment:create_environment_scripts_only(capella_ros_msg)
+[63.435s] Level 1:colcon.colcon_core.environment:checking '/opt/avoidance_tools/install/capella_ros_msg' for CMake module files
+[63.436s] Level 1:colcon.colcon_core.environment:checking '/opt/avoidance_tools/install/capella_ros_msg' for CMake config files
+[63.436s] Level 1:colcon.colcon_core.shell:create_environment_hook('capella_ros_msg', 'cmake_prefix_path')
+[63.436s] INFO:colcon.colcon_core.shell:Creating environment hook '/opt/avoidance_tools/install/capella_ros_msg/share/capella_ros_msg/hook/cmake_prefix_path.ps1'
+[63.436s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/opt/avoidance_tools/install/capella_ros_msg/share/capella_ros_msg/hook/cmake_prefix_path.dsv'
+[63.436s] INFO:colcon.colcon_core.shell:Creating environment hook '/opt/avoidance_tools/install/capella_ros_msg/share/capella_ros_msg/hook/cmake_prefix_path.sh'
+[63.436s] Level 1:colcon.colcon_core.environment:checking '/opt/avoidance_tools/install/capella_ros_msg/lib'
+[63.437s] Level 1:colcon.colcon_core.shell:create_environment_hook('capella_ros_msg', 'ld_library_path_lib')
+[63.437s] INFO:colcon.colcon_core.shell:Creating environment hook '/opt/avoidance_tools/install/capella_ros_msg/share/capella_ros_msg/hook/ld_library_path_lib.ps1'
+[63.437s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/opt/avoidance_tools/install/capella_ros_msg/share/capella_ros_msg/hook/ld_library_path_lib.dsv'
+[63.437s] INFO:colcon.colcon_core.shell:Creating environment hook '/opt/avoidance_tools/install/capella_ros_msg/share/capella_ros_msg/hook/ld_library_path_lib.sh'
+[63.437s] Level 1:colcon.colcon_core.environment:checking '/opt/avoidance_tools/install/capella_ros_msg/bin'
+[63.437s] Level 1:colcon.colcon_core.environment:checking '/opt/avoidance_tools/install/capella_ros_msg/lib/pkgconfig/capella_ros_msg.pc'
+[63.437s] Level 1:colcon.colcon_core.environment:checking '/opt/avoidance_tools/install/capella_ros_msg/lib/python3.10/site-packages'
+[63.437s] Level 1:colcon.colcon_core.environment:checking '/opt/avoidance_tools/install/capella_ros_msg/bin'
+[63.438s] INFO:colcon.colcon_core.shell:Creating package script '/opt/avoidance_tools/install/capella_ros_msg/share/capella_ros_msg/package.ps1'
+[63.438s] INFO:colcon.colcon_core.shell:Creating package descriptor '/opt/avoidance_tools/install/capella_ros_msg/share/capella_ros_msg/package.dsv'
+[63.438s] INFO:colcon.colcon_core.shell:Creating package script '/opt/avoidance_tools/install/capella_ros_msg/share/capella_ros_msg/package.sh'
+[63.438s] INFO:colcon.colcon_core.shell:Creating package script '/opt/avoidance_tools/install/capella_ros_msg/share/capella_ros_msg/package.bash'
+[63.439s] INFO:colcon.colcon_core.shell:Creating package script '/opt/avoidance_tools/install/capella_ros_msg/share/capella_ros_msg/package.zsh'
+[63.439s] Level 1:colcon.colcon_core.environment:create_file_with_runtime_dependencies(/opt/avoidance_tools/install/capella_ros_msg/share/colcon-core/packages/capella_ros_msg)
+[63.439s] INFO:colcon.colcon_ros.task.ament_cmake.build:Building ROS package in '/opt/avoidance_tools/src/capella_msgs/garage_utils_msgs' with build type 'ament_cmake'
+[63.439s] INFO:colcon.colcon_cmake.task.cmake.build:Building CMake package in '/opt/avoidance_tools/src/capella_msgs/garage_utils_msgs'
+[63.439s] INFO:colcon.colcon_core.shell:Skip shell extension 'powershell' for command environment: Not usable outside of PowerShell
+[63.439s] DEBUG:colcon.colcon_core.shell:Skip shell extension 'dsv' for command environment
+[63.443s] INFO:colcon.colcon_ros.task.ament_cmake.build:Building ROS package in '/opt/avoidance_tools/src/garage_vehicle_rviz' with build type 'ament_cmake'
+[63.443s] INFO:colcon.colcon_cmake.task.cmake.build:Building CMake package in '/opt/avoidance_tools/src/garage_vehicle_rviz'
+[63.443s] INFO:colcon.colcon_core.shell:Skip shell extension 'powershell' for command environment: Not usable outside of PowerShell
+[63.443s] DEBUG:colcon.colcon_core.shell:Skip shell extension 'dsv' for command environment
+[63.447s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoking command in '/opt/avoidance_tools/build/garage_utils_msgs': AMENT_PREFIX_PATH=/opt/avoidance_tools/install/capella_ros_msg:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/opt/avoidance_tools/install/capella_ros_msg:/opt/ros/humble:${CMAKE_PREFIX_PATH} LD_LIBRARY_PATH=/opt/avoidance_tools/install/capella_ros_msg/lib:${LD_LIBRARY_PATH} PYTHONPATH=/opt/avoidance_tools/install/capella_ros_msg/local/lib/python3.10/dist-packages:${PYTHONPATH} /usr/bin/cmake /opt/avoidance_tools/src/capella_msgs/garage_utils_msgs -DBUILD_TESTING=OFF -DCMAKE_BUILD_TYPE=Release -DCMAKE_INSTALL_PREFIX=/opt/avoidance_tools/install/garage_utils_msgs
+[63.449s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoking command in '/opt/avoidance_tools/build/garage_vehicle_rviz': AMENT_PREFIX_PATH=/opt/avoidance_tools/install/capella_ros_msg:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/opt/avoidance_tools/install/capella_ros_msg:/opt/ros/humble:${CMAKE_PREFIX_PATH} LD_LIBRARY_PATH=/opt/avoidance_tools/install/capella_ros_msg/lib:${LD_LIBRARY_PATH} PYTHONPATH=/opt/avoidance_tools/install/capella_ros_msg/local/lib/python3.10/dist-packages:${PYTHONPATH} /usr/bin/cmake /opt/avoidance_tools/src/garage_vehicle_rviz -DBUILD_TESTING=OFF -DCMAKE_BUILD_TYPE=Release -DCMAKE_INSTALL_PREFIX=/opt/avoidance_tools/install/garage_vehicle_rviz
+[64.762s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoked command in '/opt/avoidance_tools/build/garage_utils_msgs' returned '0': AMENT_PREFIX_PATH=/opt/avoidance_tools/install/capella_ros_msg:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/opt/avoidance_tools/install/capella_ros_msg:/opt/ros/humble:${CMAKE_PREFIX_PATH} LD_LIBRARY_PATH=/opt/avoidance_tools/install/capella_ros_msg/lib:${LD_LIBRARY_PATH} PYTHONPATH=/opt/avoidance_tools/install/capella_ros_msg/local/lib/python3.10/dist-packages:${PYTHONPATH} /usr/bin/cmake /opt/avoidance_tools/src/capella_msgs/garage_utils_msgs -DBUILD_TESTING=OFF -DCMAKE_BUILD_TYPE=Release -DCMAKE_INSTALL_PREFIX=/opt/avoidance_tools/install/garage_utils_msgs
+[64.763s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoking command in '/opt/avoidance_tools/build/garage_utils_msgs': AMENT_PREFIX_PATH=/opt/avoidance_tools/install/capella_ros_msg:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/opt/avoidance_tools/install/capella_ros_msg:/opt/ros/humble:${CMAKE_PREFIX_PATH} LD_LIBRARY_PATH=/opt/avoidance_tools/install/capella_ros_msg/lib:${LD_LIBRARY_PATH} PYTHONPATH=/opt/avoidance_tools/install/capella_ros_msg/local/lib/python3.10/dist-packages:${PYTHONPATH} /usr/bin/cmake --build /opt/avoidance_tools/build/garage_utils_msgs
+[64.848s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoked command in '/opt/avoidance_tools/build/garage_vehicle_rviz' returned '0': AMENT_PREFIX_PATH=/opt/avoidance_tools/install/capella_ros_msg:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/opt/avoidance_tools/install/capella_ros_msg:/opt/ros/humble:${CMAKE_PREFIX_PATH} LD_LIBRARY_PATH=/opt/avoidance_tools/install/capella_ros_msg/lib:${LD_LIBRARY_PATH} PYTHONPATH=/opt/avoidance_tools/install/capella_ros_msg/local/lib/python3.10/dist-packages:${PYTHONPATH} /usr/bin/cmake /opt/avoidance_tools/src/garage_vehicle_rviz -DBUILD_TESTING=OFF -DCMAKE_BUILD_TYPE=Release -DCMAKE_INSTALL_PREFIX=/opt/avoidance_tools/install/garage_vehicle_rviz
+[64.849s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoking command in '/opt/avoidance_tools/build/garage_vehicle_rviz': AMENT_PREFIX_PATH=/opt/avoidance_tools/install/capella_ros_msg:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/opt/avoidance_tools/install/capella_ros_msg:/opt/ros/humble:${CMAKE_PREFIX_PATH} LD_LIBRARY_PATH=/opt/avoidance_tools/install/capella_ros_msg/lib:${LD_LIBRARY_PATH} PYTHONPATH=/opt/avoidance_tools/install/capella_ros_msg/local/lib/python3.10/dist-packages:${PYTHONPATH} /usr/bin/cmake --build /opt/avoidance_tools/build/garage_vehicle_rviz
+[72.557s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoked command in '/opt/avoidance_tools/build/garage_vehicle_rviz' returned '0': AMENT_PREFIX_PATH=/opt/avoidance_tools/install/capella_ros_msg:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/opt/avoidance_tools/install/capella_ros_msg:/opt/ros/humble:${CMAKE_PREFIX_PATH} LD_LIBRARY_PATH=/opt/avoidance_tools/install/capella_ros_msg/lib:${LD_LIBRARY_PATH} PYTHONPATH=/opt/avoidance_tools/install/capella_ros_msg/local/lib/python3.10/dist-packages:${PYTHONPATH} /usr/bin/cmake --build /opt/avoidance_tools/build/garage_vehicle_rviz
+[72.581s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoking command in '/opt/avoidance_tools/build/garage_vehicle_rviz': AMENT_PREFIX_PATH=/opt/avoidance_tools/install/capella_ros_msg:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/opt/avoidance_tools/install/capella_ros_msg:/opt/ros/humble:${CMAKE_PREFIX_PATH} LD_LIBRARY_PATH=/opt/avoidance_tools/install/capella_ros_msg/lib:${LD_LIBRARY_PATH} PYTHONPATH=/opt/avoidance_tools/install/capella_ros_msg/local/lib/python3.10/dist-packages:${PYTHONPATH} /usr/bin/cmake --install /opt/avoidance_tools/build/garage_vehicle_rviz
+[72.591s] Level 1:colcon.colcon_core.environment:create_environment_scripts_only(garage_vehicle_rviz)
+[72.591s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoked command in '/opt/avoidance_tools/build/garage_vehicle_rviz' returned '0': AMENT_PREFIX_PATH=/opt/avoidance_tools/install/capella_ros_msg:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/opt/avoidance_tools/install/capella_ros_msg:/opt/ros/humble:${CMAKE_PREFIX_PATH} LD_LIBRARY_PATH=/opt/avoidance_tools/install/capella_ros_msg/lib:${LD_LIBRARY_PATH} PYTHONPATH=/opt/avoidance_tools/install/capella_ros_msg/local/lib/python3.10/dist-packages:${PYTHONPATH} /usr/bin/cmake --install /opt/avoidance_tools/build/garage_vehicle_rviz
+[72.592s] Level 1:colcon.colcon_core.environment:checking '/opt/avoidance_tools/install/garage_vehicle_rviz' for CMake module files
+[72.592s] Level 1:colcon.colcon_core.environment:checking '/opt/avoidance_tools/install/garage_vehicle_rviz' for CMake config files
+[72.592s] Level 1:colcon.colcon_core.shell:create_environment_hook('garage_vehicle_rviz', 'cmake_prefix_path')
+[72.592s] INFO:colcon.colcon_core.shell:Creating environment hook '/opt/avoidance_tools/install/garage_vehicle_rviz/share/garage_vehicle_rviz/hook/cmake_prefix_path.ps1'
+[72.593s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/opt/avoidance_tools/install/garage_vehicle_rviz/share/garage_vehicle_rviz/hook/cmake_prefix_path.dsv'
+[72.593s] INFO:colcon.colcon_core.shell:Creating environment hook '/opt/avoidance_tools/install/garage_vehicle_rviz/share/garage_vehicle_rviz/hook/cmake_prefix_path.sh'
+[72.593s] Level 1:colcon.colcon_core.environment:checking '/opt/avoidance_tools/install/garage_vehicle_rviz/lib'
+[72.593s] Level 1:colcon.colcon_core.shell:create_environment_hook('garage_vehicle_rviz', 'ld_library_path_lib')
+[72.593s] INFO:colcon.colcon_core.shell:Creating environment hook '/opt/avoidance_tools/install/garage_vehicle_rviz/share/garage_vehicle_rviz/hook/ld_library_path_lib.ps1'
+[72.594s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/opt/avoidance_tools/install/garage_vehicle_rviz/share/garage_vehicle_rviz/hook/ld_library_path_lib.dsv'
+[72.594s] INFO:colcon.colcon_core.shell:Creating environment hook '/opt/avoidance_tools/install/garage_vehicle_rviz/share/garage_vehicle_rviz/hook/ld_library_path_lib.sh'
+[72.594s] Level 1:colcon.colcon_core.environment:checking '/opt/avoidance_tools/install/garage_vehicle_rviz/bin'
+[72.594s] Level 1:colcon.colcon_core.environment:checking '/opt/avoidance_tools/install/garage_vehicle_rviz/lib/pkgconfig/garage_vehicle_rviz.pc'
+[72.594s] Level 1:colcon.colcon_core.environment:checking '/opt/avoidance_tools/install/garage_vehicle_rviz/lib/python3.10/site-packages'
+[72.594s] Level 1:colcon.colcon_core.environment:checking '/opt/avoidance_tools/install/garage_vehicle_rviz/bin'
+[72.595s] INFO:colcon.colcon_core.shell:Creating package script '/opt/avoidance_tools/install/garage_vehicle_rviz/share/garage_vehicle_rviz/package.ps1'
+[72.595s] INFO:colcon.colcon_core.shell:Creating package descriptor '/opt/avoidance_tools/install/garage_vehicle_rviz/share/garage_vehicle_rviz/package.dsv'
+[72.595s] INFO:colcon.colcon_core.shell:Creating package script '/opt/avoidance_tools/install/garage_vehicle_rviz/share/garage_vehicle_rviz/package.sh'
+[72.595s] INFO:colcon.colcon_core.shell:Creating package script '/opt/avoidance_tools/install/garage_vehicle_rviz/share/garage_vehicle_rviz/package.bash'
+[72.595s] INFO:colcon.colcon_core.shell:Creating package script '/opt/avoidance_tools/install/garage_vehicle_rviz/share/garage_vehicle_rviz/package.zsh'
+[72.596s] Level 1:colcon.colcon_core.environment:create_file_with_runtime_dependencies(/opt/avoidance_tools/install/garage_vehicle_rviz/share/colcon-core/packages/garage_vehicle_rviz)
+[72.618s] Level 1:colcon.colcon_core.environment:create_environment_scripts_only(garage_vehicle_rviz)
+[72.618s] Level 1:colcon.colcon_core.environment:checking '/opt/avoidance_tools/install/garage_vehicle_rviz' for CMake module files
+[72.619s] Level 1:colcon.colcon_core.environment:checking '/opt/avoidance_tools/install/garage_vehicle_rviz' for CMake config files
+[72.619s] Level 1:colcon.colcon_core.shell:create_environment_hook('garage_vehicle_rviz', 'cmake_prefix_path')
+[72.619s] INFO:colcon.colcon_core.shell:Creating environment hook '/opt/avoidance_tools/install/garage_vehicle_rviz/share/garage_vehicle_rviz/hook/cmake_prefix_path.ps1'
+[72.619s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/opt/avoidance_tools/install/garage_vehicle_rviz/share/garage_vehicle_rviz/hook/cmake_prefix_path.dsv'
+[72.619s] INFO:colcon.colcon_core.shell:Creating environment hook '/opt/avoidance_tools/install/garage_vehicle_rviz/share/garage_vehicle_rviz/hook/cmake_prefix_path.sh'
+[72.620s] Level 1:colcon.colcon_core.environment:checking '/opt/avoidance_tools/install/garage_vehicle_rviz/lib'
+[72.620s] Level 1:colcon.colcon_core.shell:create_environment_hook('garage_vehicle_rviz', 'ld_library_path_lib')
+[72.620s] INFO:colcon.colcon_core.shell:Creating environment hook '/opt/avoidance_tools/install/garage_vehicle_rviz/share/garage_vehicle_rviz/hook/ld_library_path_lib.ps1'
+[72.620s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/opt/avoidance_tools/install/garage_vehicle_rviz/share/garage_vehicle_rviz/hook/ld_library_path_lib.dsv'
+[72.620s] INFO:colcon.colcon_core.shell:Creating environment hook '/opt/avoidance_tools/install/garage_vehicle_rviz/share/garage_vehicle_rviz/hook/ld_library_path_lib.sh'
+[72.620s] Level 1:colcon.colcon_core.environment:checking '/opt/avoidance_tools/install/garage_vehicle_rviz/bin'
+[72.620s] Level 1:colcon.colcon_core.environment:checking '/opt/avoidance_tools/install/garage_vehicle_rviz/lib/pkgconfig/garage_vehicle_rviz.pc'
+[72.620s] Level 1:colcon.colcon_core.environment:checking '/opt/avoidance_tools/install/garage_vehicle_rviz/lib/python3.10/site-packages'
+[72.620s] Level 1:colcon.colcon_core.environment:checking '/opt/avoidance_tools/install/garage_vehicle_rviz/bin'
+[72.621s] INFO:colcon.colcon_core.shell:Creating package script '/opt/avoidance_tools/install/garage_vehicle_rviz/share/garage_vehicle_rviz/package.ps1'
+[72.621s] INFO:colcon.colcon_core.shell:Creating package descriptor '/opt/avoidance_tools/install/garage_vehicle_rviz/share/garage_vehicle_rviz/package.dsv'
+[72.621s] INFO:colcon.colcon_core.shell:Creating package script '/opt/avoidance_tools/install/garage_vehicle_rviz/share/garage_vehicle_rviz/package.sh'
+[72.621s] INFO:colcon.colcon_core.shell:Creating package script '/opt/avoidance_tools/install/garage_vehicle_rviz/share/garage_vehicle_rviz/package.bash'
+[72.621s] INFO:colcon.colcon_core.shell:Creating package script '/opt/avoidance_tools/install/garage_vehicle_rviz/share/garage_vehicle_rviz/package.zsh'
+[72.622s] Level 1:colcon.colcon_core.environment:create_file_with_runtime_dependencies(/opt/avoidance_tools/install/garage_vehicle_rviz/share/colcon-core/packages/garage_vehicle_rviz)
+[72.622s] INFO:colcon.colcon_ros.task.ament_cmake.build:Building ROS package in '/opt/avoidance_tools/src/welt_model' with build type 'ament_cmake'
+[72.622s] INFO:colcon.colcon_cmake.task.cmake.build:Building CMake package in '/opt/avoidance_tools/src/welt_model'
+[72.622s] INFO:colcon.colcon_core.shell:Skip shell extension 'powershell' for command environment: Not usable outside of PowerShell
+[72.623s] DEBUG:colcon.colcon_core.shell:Skip shell extension 'dsv' for command environment
+[72.630s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoking command in '/opt/avoidance_tools/build/welt_model': AMENT_PREFIX_PATH=/opt/avoidance_tools/install/capella_ros_msg:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/opt/avoidance_tools/install/capella_ros_msg:/opt/ros/humble:${CMAKE_PREFIX_PATH} LD_LIBRARY_PATH=/opt/avoidance_tools/install/capella_ros_msg/lib:${LD_LIBRARY_PATH} PYTHONPATH=/opt/avoidance_tools/install/capella_ros_msg/local/lib/python3.10/dist-packages:${PYTHONPATH} /usr/bin/cmake /opt/avoidance_tools/src/welt_model -DBUILD_TESTING=OFF -DCMAKE_BUILD_TYPE=Release -DCMAKE_INSTALL_PREFIX=/opt/avoidance_tools/install/welt_model
+[73.558s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoked command in '/opt/avoidance_tools/build/welt_model' returned '0': AMENT_PREFIX_PATH=/opt/avoidance_tools/install/capella_ros_msg:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/opt/avoidance_tools/install/capella_ros_msg:/opt/ros/humble:${CMAKE_PREFIX_PATH} LD_LIBRARY_PATH=/opt/avoidance_tools/install/capella_ros_msg/lib:${LD_LIBRARY_PATH} PYTHONPATH=/opt/avoidance_tools/install/capella_ros_msg/local/lib/python3.10/dist-packages:${PYTHONPATH} /usr/bin/cmake /opt/avoidance_tools/src/welt_model -DBUILD_TESTING=OFF -DCMAKE_BUILD_TYPE=Release -DCMAKE_INSTALL_PREFIX=/opt/avoidance_tools/install/welt_model
+[73.559s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoking command in '/opt/avoidance_tools/build/welt_model': AMENT_PREFIX_PATH=/opt/avoidance_tools/install/capella_ros_msg:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/opt/avoidance_tools/install/capella_ros_msg:/opt/ros/humble:${CMAKE_PREFIX_PATH} LD_LIBRARY_PATH=/opt/avoidance_tools/install/capella_ros_msg/lib:${LD_LIBRARY_PATH} PYTHONPATH=/opt/avoidance_tools/install/capella_ros_msg/local/lib/python3.10/dist-packages:${PYTHONPATH} /usr/bin/cmake --build /opt/avoidance_tools/build/welt_model
+[76.339s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoked command in '/opt/avoidance_tools/build/garage_utils_msgs' returned '0': AMENT_PREFIX_PATH=/opt/avoidance_tools/install/capella_ros_msg:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/opt/avoidance_tools/install/capella_ros_msg:/opt/ros/humble:${CMAKE_PREFIX_PATH} LD_LIBRARY_PATH=/opt/avoidance_tools/install/capella_ros_msg/lib:${LD_LIBRARY_PATH} PYTHONPATH=/opt/avoidance_tools/install/capella_ros_msg/local/lib/python3.10/dist-packages:${PYTHONPATH} /usr/bin/cmake --build /opt/avoidance_tools/build/garage_utils_msgs
+[76.472s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoking command in '/opt/avoidance_tools/build/garage_utils_msgs': AMENT_PREFIX_PATH=/opt/avoidance_tools/install/capella_ros_msg:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/opt/avoidance_tools/install/capella_ros_msg:/opt/ros/humble:${CMAKE_PREFIX_PATH} LD_LIBRARY_PATH=/opt/avoidance_tools/install/capella_ros_msg/lib:${LD_LIBRARY_PATH} PYTHONPATH=/opt/avoidance_tools/install/capella_ros_msg/local/lib/python3.10/dist-packages:${PYTHONPATH} /usr/bin/cmake --install /opt/avoidance_tools/build/garage_utils_msgs
+[76.540s] Level 1:colcon.colcon_core.environment:create_environment_scripts_only(garage_utils_msgs)
+[76.541s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoked command in '/opt/avoidance_tools/build/garage_utils_msgs' returned '0': AMENT_PREFIX_PATH=/opt/avoidance_tools/install/capella_ros_msg:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/opt/avoidance_tools/install/capella_ros_msg:/opt/ros/humble:${CMAKE_PREFIX_PATH} LD_LIBRARY_PATH=/opt/avoidance_tools/install/capella_ros_msg/lib:${LD_LIBRARY_PATH} PYTHONPATH=/opt/avoidance_tools/install/capella_ros_msg/local/lib/python3.10/dist-packages:${PYTHONPATH} /usr/bin/cmake --install /opt/avoidance_tools/build/garage_utils_msgs
+[76.541s] Level 1:colcon.colcon_core.environment:checking '/opt/avoidance_tools/install/garage_utils_msgs' for CMake module files
+[76.541s] Level 1:colcon.colcon_core.environment:checking '/opt/avoidance_tools/install/garage_utils_msgs' for CMake config files
+[76.541s] Level 1:colcon.colcon_core.shell:create_environment_hook('garage_utils_msgs', 'cmake_prefix_path')
+[76.542s] INFO:colcon.colcon_core.shell:Creating environment hook '/opt/avoidance_tools/install/garage_utils_msgs/share/garage_utils_msgs/hook/cmake_prefix_path.ps1'
+[76.542s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/opt/avoidance_tools/install/garage_utils_msgs/share/garage_utils_msgs/hook/cmake_prefix_path.dsv'
+[76.543s] INFO:colcon.colcon_core.shell:Creating environment hook '/opt/avoidance_tools/install/garage_utils_msgs/share/garage_utils_msgs/hook/cmake_prefix_path.sh'
+[76.543s] Level 1:colcon.colcon_core.environment:checking '/opt/avoidance_tools/install/garage_utils_msgs/lib'
+[76.543s] Level 1:colcon.colcon_core.shell:create_environment_hook('garage_utils_msgs', 'ld_library_path_lib')
+[76.543s] INFO:colcon.colcon_core.shell:Creating environment hook '/opt/avoidance_tools/install/garage_utils_msgs/share/garage_utils_msgs/hook/ld_library_path_lib.ps1'
+[76.543s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/opt/avoidance_tools/install/garage_utils_msgs/share/garage_utils_msgs/hook/ld_library_path_lib.dsv'
+[76.543s] INFO:colcon.colcon_core.shell:Creating environment hook '/opt/avoidance_tools/install/garage_utils_msgs/share/garage_utils_msgs/hook/ld_library_path_lib.sh'
+[76.543s] Level 1:colcon.colcon_core.environment:checking '/opt/avoidance_tools/install/garage_utils_msgs/bin'
+[76.544s] Level 1:colcon.colcon_core.environment:checking '/opt/avoidance_tools/install/garage_utils_msgs/lib/pkgconfig/garage_utils_msgs.pc'
+[76.544s] Level 1:colcon.colcon_core.environment:checking '/opt/avoidance_tools/install/garage_utils_msgs/lib/python3.10/site-packages'
+[76.544s] Level 1:colcon.colcon_core.environment:checking '/opt/avoidance_tools/install/garage_utils_msgs/bin'
+[76.544s] INFO:colcon.colcon_core.shell:Creating package script '/opt/avoidance_tools/install/garage_utils_msgs/share/garage_utils_msgs/package.ps1'
+[76.544s] INFO:colcon.colcon_core.shell:Creating package descriptor '/opt/avoidance_tools/install/garage_utils_msgs/share/garage_utils_msgs/package.dsv'
+[76.544s] INFO:colcon.colcon_core.shell:Creating package script '/opt/avoidance_tools/install/garage_utils_msgs/share/garage_utils_msgs/package.sh'
+[76.545s] INFO:colcon.colcon_core.shell:Creating package script '/opt/avoidance_tools/install/garage_utils_msgs/share/garage_utils_msgs/package.bash'
+[76.545s] INFO:colcon.colcon_core.shell:Creating package script '/opt/avoidance_tools/install/garage_utils_msgs/share/garage_utils_msgs/package.zsh'
+[76.545s] Level 1:colcon.colcon_core.environment:create_file_with_runtime_dependencies(/opt/avoidance_tools/install/garage_utils_msgs/share/colcon-core/packages/garage_utils_msgs)
+[76.674s] Level 1:colcon.colcon_core.environment:create_environment_scripts_only(garage_utils_msgs)
+[76.674s] Level 1:colcon.colcon_core.environment:checking '/opt/avoidance_tools/install/garage_utils_msgs' for CMake module files
+[76.675s] Level 1:colcon.colcon_core.environment:checking '/opt/avoidance_tools/install/garage_utils_msgs' for CMake config files
+[76.675s] Level 1:colcon.colcon_core.shell:create_environment_hook('garage_utils_msgs', 'cmake_prefix_path')
+[76.675s] INFO:colcon.colcon_core.shell:Creating environment hook '/opt/avoidance_tools/install/garage_utils_msgs/share/garage_utils_msgs/hook/cmake_prefix_path.ps1'
+[76.675s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/opt/avoidance_tools/install/garage_utils_msgs/share/garage_utils_msgs/hook/cmake_prefix_path.dsv'
+[76.675s] INFO:colcon.colcon_core.shell:Creating environment hook '/opt/avoidance_tools/install/garage_utils_msgs/share/garage_utils_msgs/hook/cmake_prefix_path.sh'
+[76.676s] Level 1:colcon.colcon_core.environment:checking '/opt/avoidance_tools/install/garage_utils_msgs/lib'
+[76.676s] Level 1:colcon.colcon_core.shell:create_environment_hook('garage_utils_msgs', 'ld_library_path_lib')
+[76.676s] INFO:colcon.colcon_core.shell:Creating environment hook '/opt/avoidance_tools/install/garage_utils_msgs/share/garage_utils_msgs/hook/ld_library_path_lib.ps1'
+[76.676s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/opt/avoidance_tools/install/garage_utils_msgs/share/garage_utils_msgs/hook/ld_library_path_lib.dsv'
+[76.676s] INFO:colcon.colcon_core.shell:Creating environment hook '/opt/avoidance_tools/install/garage_utils_msgs/share/garage_utils_msgs/hook/ld_library_path_lib.sh'
+[76.676s] Level 1:colcon.colcon_core.environment:checking '/opt/avoidance_tools/install/garage_utils_msgs/bin'
+[76.676s] Level 1:colcon.colcon_core.environment:checking '/opt/avoidance_tools/install/garage_utils_msgs/lib/pkgconfig/garage_utils_msgs.pc'
+[76.677s] Level 1:colcon.colcon_core.environment:checking '/opt/avoidance_tools/install/garage_utils_msgs/lib/python3.10/site-packages'
+[76.677s] Level 1:colcon.colcon_core.environment:checking '/opt/avoidance_tools/install/garage_utils_msgs/bin'
+[76.677s] INFO:colcon.colcon_core.shell:Creating package script '/opt/avoidance_tools/install/garage_utils_msgs/share/garage_utils_msgs/package.ps1'
+[76.677s] INFO:colcon.colcon_core.shell:Creating package descriptor '/opt/avoidance_tools/install/garage_utils_msgs/share/garage_utils_msgs/package.dsv'
+[76.677s] INFO:colcon.colcon_core.shell:Creating package script '/opt/avoidance_tools/install/garage_utils_msgs/share/garage_utils_msgs/package.sh'
+[76.677s] INFO:colcon.colcon_core.shell:Creating package script '/opt/avoidance_tools/install/garage_utils_msgs/share/garage_utils_msgs/package.bash'
+[76.678s] INFO:colcon.colcon_core.shell:Creating package script '/opt/avoidance_tools/install/garage_utils_msgs/share/garage_utils_msgs/package.zsh'
+[76.678s] Level 1:colcon.colcon_core.environment:create_file_with_runtime_dependencies(/opt/avoidance_tools/install/garage_utils_msgs/share/colcon-core/packages/garage_utils_msgs)
+[76.678s] INFO:colcon.colcon_ros.task.ament_cmake.build:Building ROS package in '/opt/avoidance_tools/src/garage_avoidance_pkg/garage_road_model' with build type 'ament_cmake'
+[76.678s] INFO:colcon.colcon_cmake.task.cmake.build:Building CMake package in '/opt/avoidance_tools/src/garage_avoidance_pkg/garage_road_model'
+[76.678s] INFO:colcon.colcon_core.shell:Skip shell extension 'powershell' for command environment: Not usable outside of PowerShell
+[76.678s] DEBUG:colcon.colcon_core.shell:Skip shell extension 'dsv' for command environment
+[76.687s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoking command in '/opt/avoidance_tools/build/garage_road_model': AMENT_PREFIX_PATH=/opt/avoidance_tools/install/garage_utils_msgs:/opt/avoidance_tools/install/capella_ros_msg:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/opt/avoidance_tools/install/garage_utils_msgs:/opt/avoidance_tools/install/capella_ros_msg:/opt/ros/humble:${CMAKE_PREFIX_PATH} LD_LIBRARY_PATH=/opt/avoidance_tools/install/garage_utils_msgs/lib:/opt/avoidance_tools/install/capella_ros_msg/lib:${LD_LIBRARY_PATH} PYTHONPATH=/opt/avoidance_tools/install/garage_utils_msgs/local/lib/python3.10/dist-packages:/opt/avoidance_tools/install/capella_ros_msg/local/lib/python3.10/dist-packages:${PYTHONPATH} /usr/bin/cmake /opt/avoidance_tools/src/garage_avoidance_pkg/garage_road_model -DBUILD_TESTING=OFF -DCMAKE_BUILD_TYPE=Release -DCMAKE_INSTALL_PREFIX=/opt/avoidance_tools/install/garage_road_model
+[78.257s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoked command in '/opt/avoidance_tools/build/garage_road_model' returned '0': AMENT_PREFIX_PATH=/opt/avoidance_tools/install/garage_utils_msgs:/opt/avoidance_tools/install/capella_ros_msg:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/opt/avoidance_tools/install/garage_utils_msgs:/opt/avoidance_tools/install/capella_ros_msg:/opt/ros/humble:${CMAKE_PREFIX_PATH} LD_LIBRARY_PATH=/opt/avoidance_tools/install/garage_utils_msgs/lib:/opt/avoidance_tools/install/capella_ros_msg/lib:${LD_LIBRARY_PATH} PYTHONPATH=/opt/avoidance_tools/install/garage_utils_msgs/local/lib/python3.10/dist-packages:/opt/avoidance_tools/install/capella_ros_msg/local/lib/python3.10/dist-packages:${PYTHONPATH} /usr/bin/cmake /opt/avoidance_tools/src/garage_avoidance_pkg/garage_road_model -DBUILD_TESTING=OFF -DCMAKE_BUILD_TYPE=Release -DCMAKE_INSTALL_PREFIX=/opt/avoidance_tools/install/garage_road_model
+[78.258s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoking command in '/opt/avoidance_tools/build/garage_road_model': AMENT_PREFIX_PATH=/opt/avoidance_tools/install/garage_utils_msgs:/opt/avoidance_tools/install/capella_ros_msg:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/opt/avoidance_tools/install/garage_utils_msgs:/opt/avoidance_tools/install/capella_ros_msg:/opt/ros/humble:${CMAKE_PREFIX_PATH} LD_LIBRARY_PATH=/opt/avoidance_tools/install/garage_utils_msgs/lib:/opt/avoidance_tools/install/capella_ros_msg/lib:${LD_LIBRARY_PATH} PYTHONPATH=/opt/avoidance_tools/install/garage_utils_msgs/local/lib/python3.10/dist-packages:/opt/avoidance_tools/install/capella_ros_msg/local/lib/python3.10/dist-packages:${PYTHONPATH} /usr/bin/cmake --build /opt/avoidance_tools/build/garage_road_model
+[87.814s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoked command in '/opt/avoidance_tools/build/welt_model' returned '0': AMENT_PREFIX_PATH=/opt/avoidance_tools/install/capella_ros_msg:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/opt/avoidance_tools/install/capella_ros_msg:/opt/ros/humble:${CMAKE_PREFIX_PATH} LD_LIBRARY_PATH=/opt/avoidance_tools/install/capella_ros_msg/lib:${LD_LIBRARY_PATH} PYTHONPATH=/opt/avoidance_tools/install/capella_ros_msg/local/lib/python3.10/dist-packages:${PYTHONPATH} /usr/bin/cmake --build /opt/avoidance_tools/build/welt_model
+[87.834s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoking command in '/opt/avoidance_tools/build/welt_model': AMENT_PREFIX_PATH=/opt/avoidance_tools/install/capella_ros_msg:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/opt/avoidance_tools/install/capella_ros_msg:/opt/ros/humble:${CMAKE_PREFIX_PATH} LD_LIBRARY_PATH=/opt/avoidance_tools/install/capella_ros_msg/lib:${LD_LIBRARY_PATH} PYTHONPATH=/opt/avoidance_tools/install/capella_ros_msg/local/lib/python3.10/dist-packages:${PYTHONPATH} /usr/bin/cmake --install /opt/avoidance_tools/build/welt_model
+[87.844s] Level 1:colcon.colcon_core.environment:create_environment_scripts_only(welt_model)
+[87.845s] Level 1:colcon.colcon_core.environment:checking '/opt/avoidance_tools/install/welt_model' for CMake module files
+[87.845s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoked command in '/opt/avoidance_tools/build/welt_model' returned '0': AMENT_PREFIX_PATH=/opt/avoidance_tools/install/capella_ros_msg:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/opt/avoidance_tools/install/capella_ros_msg:/opt/ros/humble:${CMAKE_PREFIX_PATH} LD_LIBRARY_PATH=/opt/avoidance_tools/install/capella_ros_msg/lib:${LD_LIBRARY_PATH} PYTHONPATH=/opt/avoidance_tools/install/capella_ros_msg/local/lib/python3.10/dist-packages:${PYTHONPATH} /usr/bin/cmake --install /opt/avoidance_tools/build/welt_model
+[87.845s] Level 1:colcon.colcon_core.environment:checking '/opt/avoidance_tools/install/welt_model' for CMake config files
+[87.845s] Level 1:colcon.colcon_core.shell:create_environment_hook('welt_model', 'cmake_prefix_path')
+[87.845s] INFO:colcon.colcon_core.shell:Creating environment hook '/opt/avoidance_tools/install/welt_model/share/welt_model/hook/cmake_prefix_path.ps1'
+[87.846s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/opt/avoidance_tools/install/welt_model/share/welt_model/hook/cmake_prefix_path.dsv'
+[87.846s] INFO:colcon.colcon_core.shell:Creating environment hook '/opt/avoidance_tools/install/welt_model/share/welt_model/hook/cmake_prefix_path.sh'
+[87.846s] Level 1:colcon.colcon_core.environment:checking '/opt/avoidance_tools/install/welt_model/lib'
+[87.846s] Level 1:colcon.colcon_core.environment:checking '/opt/avoidance_tools/install/welt_model/bin'
+[87.846s] Level 1:colcon.colcon_core.environment:checking '/opt/avoidance_tools/install/welt_model/lib/pkgconfig/welt_model.pc'
+[87.846s] Level 1:colcon.colcon_core.environment:checking '/opt/avoidance_tools/install/welt_model/lib/python3.10/site-packages'
+[87.846s] Level 1:colcon.colcon_core.environment:checking '/opt/avoidance_tools/install/welt_model/bin'
+[87.846s] INFO:colcon.colcon_core.shell:Creating package script '/opt/avoidance_tools/install/welt_model/share/welt_model/package.ps1'
+[87.847s] INFO:colcon.colcon_core.shell:Creating package descriptor '/opt/avoidance_tools/install/welt_model/share/welt_model/package.dsv'
+[87.847s] INFO:colcon.colcon_core.shell:Creating package script '/opt/avoidance_tools/install/welt_model/share/welt_model/package.sh'
+[87.847s] INFO:colcon.colcon_core.shell:Creating package script '/opt/avoidance_tools/install/welt_model/share/welt_model/package.bash'
+[87.847s] INFO:colcon.colcon_core.shell:Creating package script '/opt/avoidance_tools/install/welt_model/share/welt_model/package.zsh'
+[87.847s] Level 1:colcon.colcon_core.environment:create_file_with_runtime_dependencies(/opt/avoidance_tools/install/welt_model/share/colcon-core/packages/welt_model)
+[87.867s] Level 1:colcon.colcon_core.environment:create_environment_scripts_only(welt_model)
+[87.867s] Level 1:colcon.colcon_core.environment:checking '/opt/avoidance_tools/install/welt_model' for CMake module files
+[87.868s] Level 1:colcon.colcon_core.environment:checking '/opt/avoidance_tools/install/welt_model' for CMake config files
+[87.868s] Level 1:colcon.colcon_core.shell:create_environment_hook('welt_model', 'cmake_prefix_path')
+[87.868s] INFO:colcon.colcon_core.shell:Creating environment hook '/opt/avoidance_tools/install/welt_model/share/welt_model/hook/cmake_prefix_path.ps1'
+[87.868s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/opt/avoidance_tools/install/welt_model/share/welt_model/hook/cmake_prefix_path.dsv'
+[87.868s] INFO:colcon.colcon_core.shell:Creating environment hook '/opt/avoidance_tools/install/welt_model/share/welt_model/hook/cmake_prefix_path.sh'
+[87.869s] Level 1:colcon.colcon_core.environment:checking '/opt/avoidance_tools/install/welt_model/lib'
+[87.869s] Level 1:colcon.colcon_core.environment:checking '/opt/avoidance_tools/install/welt_model/bin'
+[87.869s] Level 1:colcon.colcon_core.environment:checking '/opt/avoidance_tools/install/welt_model/lib/pkgconfig/welt_model.pc'
+[87.869s] Level 1:colcon.colcon_core.environment:checking '/opt/avoidance_tools/install/welt_model/lib/python3.10/site-packages'
+[87.869s] Level 1:colcon.colcon_core.environment:checking '/opt/avoidance_tools/install/welt_model/bin'
+[87.869s] INFO:colcon.colcon_core.shell:Creating package script '/opt/avoidance_tools/install/welt_model/share/welt_model/package.ps1'
+[87.869s] INFO:colcon.colcon_core.shell:Creating package descriptor '/opt/avoidance_tools/install/welt_model/share/welt_model/package.dsv'
+[87.869s] INFO:colcon.colcon_core.shell:Creating package script '/opt/avoidance_tools/install/welt_model/share/welt_model/package.sh'
+[87.870s] INFO:colcon.colcon_core.shell:Creating package script '/opt/avoidance_tools/install/welt_model/share/welt_model/package.bash'
+[87.870s] INFO:colcon.colcon_core.shell:Creating package script '/opt/avoidance_tools/install/welt_model/share/welt_model/package.zsh'
+[87.870s] Level 1:colcon.colcon_core.environment:create_file_with_runtime_dependencies(/opt/avoidance_tools/install/welt_model/share/colcon-core/packages/welt_model)
+[87.870s] INFO:colcon.colcon_ros.task.ament_cmake.build:Building ROS package in '/opt/avoidance_tools/src/garage_avoidance_pkg/garage_behavior_tree' with build type 'ament_cmake'
+[87.870s] INFO:colcon.colcon_cmake.task.cmake.build:Building CMake package in '/opt/avoidance_tools/src/garage_avoidance_pkg/garage_behavior_tree'
+[87.871s] INFO:colcon.colcon_core.shell:Skip shell extension 'powershell' for command environment: Not usable outside of PowerShell
+[87.871s] DEBUG:colcon.colcon_core.shell:Skip shell extension 'dsv' for command environment
+[87.879s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoking command in '/opt/avoidance_tools/build/garage_behavior_tree': AMENT_PREFIX_PATH=/opt/avoidance_tools/install/garage_utils_msgs:/opt/avoidance_tools/install/capella_ros_msg:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/opt/avoidance_tools/install/garage_utils_msgs:/opt/avoidance_tools/install/capella_ros_msg:/opt/ros/humble:${CMAKE_PREFIX_PATH} LD_LIBRARY_PATH=/opt/avoidance_tools/install/garage_utils_msgs/lib:/opt/avoidance_tools/install/capella_ros_msg/lib:${LD_LIBRARY_PATH} PYTHONPATH=/opt/avoidance_tools/install/garage_utils_msgs/local/lib/python3.10/dist-packages:/opt/avoidance_tools/install/capella_ros_msg/local/lib/python3.10/dist-packages:${PYTHONPATH} /usr/bin/cmake /opt/avoidance_tools/src/garage_avoidance_pkg/garage_behavior_tree -DBUILD_TESTING=OFF -DCMAKE_BUILD_TYPE=Release -DCMAKE_INSTALL_PREFIX=/opt/avoidance_tools/install/garage_behavior_tree
+[88.891s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoked command in '/opt/avoidance_tools/build/garage_behavior_tree' returned '0': AMENT_PREFIX_PATH=/opt/avoidance_tools/install/garage_utils_msgs:/opt/avoidance_tools/install/capella_ros_msg:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/opt/avoidance_tools/install/garage_utils_msgs:/opt/avoidance_tools/install/capella_ros_msg:/opt/ros/humble:${CMAKE_PREFIX_PATH} LD_LIBRARY_PATH=/opt/avoidance_tools/install/garage_utils_msgs/lib:/opt/avoidance_tools/install/capella_ros_msg/lib:${LD_LIBRARY_PATH} PYTHONPATH=/opt/avoidance_tools/install/garage_utils_msgs/local/lib/python3.10/dist-packages:/opt/avoidance_tools/install/capella_ros_msg/local/lib/python3.10/dist-packages:${PYTHONPATH} /usr/bin/cmake /opt/avoidance_tools/src/garage_avoidance_pkg/garage_behavior_tree -DBUILD_TESTING=OFF -DCMAKE_BUILD_TYPE=Release -DCMAKE_INSTALL_PREFIX=/opt/avoidance_tools/install/garage_behavior_tree
+[88.892s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoking command in '/opt/avoidance_tools/build/garage_behavior_tree': AMENT_PREFIX_PATH=/opt/avoidance_tools/install/garage_utils_msgs:/opt/avoidance_tools/install/capella_ros_msg:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/opt/avoidance_tools/install/garage_utils_msgs:/opt/avoidance_tools/install/capella_ros_msg:/opt/ros/humble:${CMAKE_PREFIX_PATH} LD_LIBRARY_PATH=/opt/avoidance_tools/install/garage_utils_msgs/lib:/opt/avoidance_tools/install/capella_ros_msg/lib:${LD_LIBRARY_PATH} PYTHONPATH=/opt/avoidance_tools/install/garage_utils_msgs/local/lib/python3.10/dist-packages:/opt/avoidance_tools/install/capella_ros_msg/local/lib/python3.10/dist-packages:${PYTHONPATH} /usr/bin/cmake --build /opt/avoidance_tools/build/garage_behavior_tree
+[99.722s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoked command in '/opt/avoidance_tools/build/garage_road_model' returned '0': AMENT_PREFIX_PATH=/opt/avoidance_tools/install/garage_utils_msgs:/opt/avoidance_tools/install/capella_ros_msg:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/opt/avoidance_tools/install/garage_utils_msgs:/opt/avoidance_tools/install/capella_ros_msg:/opt/ros/humble:${CMAKE_PREFIX_PATH} LD_LIBRARY_PATH=/opt/avoidance_tools/install/garage_utils_msgs/lib:/opt/avoidance_tools/install/capella_ros_msg/lib:${LD_LIBRARY_PATH} PYTHONPATH=/opt/avoidance_tools/install/garage_utils_msgs/local/lib/python3.10/dist-packages:/opt/avoidance_tools/install/capella_ros_msg/local/lib/python3.10/dist-packages:${PYTHONPATH} /usr/bin/cmake --build /opt/avoidance_tools/build/garage_road_model
+[99.811s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoking command in '/opt/avoidance_tools/build/garage_road_model': AMENT_PREFIX_PATH=/opt/avoidance_tools/install/garage_utils_msgs:/opt/avoidance_tools/install/capella_ros_msg:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/opt/avoidance_tools/install/garage_utils_msgs:/opt/avoidance_tools/install/capella_ros_msg:/opt/ros/humble:${CMAKE_PREFIX_PATH} LD_LIBRARY_PATH=/opt/avoidance_tools/install/garage_utils_msgs/lib:/opt/avoidance_tools/install/capella_ros_msg/lib:${LD_LIBRARY_PATH} PYTHONPATH=/opt/avoidance_tools/install/garage_utils_msgs/local/lib/python3.10/dist-packages:/opt/avoidance_tools/install/capella_ros_msg/local/lib/python3.10/dist-packages:${PYTHONPATH} /usr/bin/cmake --install /opt/avoidance_tools/build/garage_road_model
+[99.864s] Level 1:colcon.colcon_core.environment:create_environment_scripts_only(garage_road_model)
+[99.864s] Level 1:colcon.colcon_core.environment:checking '/opt/avoidance_tools/install/garage_road_model' for CMake module files
+[99.865s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoked command in '/opt/avoidance_tools/build/garage_road_model' returned '0': AMENT_PREFIX_PATH=/opt/avoidance_tools/install/garage_utils_msgs:/opt/avoidance_tools/install/capella_ros_msg:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/opt/avoidance_tools/install/garage_utils_msgs:/opt/avoidance_tools/install/capella_ros_msg:/opt/ros/humble:${CMAKE_PREFIX_PATH} LD_LIBRARY_PATH=/opt/avoidance_tools/install/garage_utils_msgs/lib:/opt/avoidance_tools/install/capella_ros_msg/lib:${LD_LIBRARY_PATH} PYTHONPATH=/opt/avoidance_tools/install/garage_utils_msgs/local/lib/python3.10/dist-packages:/opt/avoidance_tools/install/capella_ros_msg/local/lib/python3.10/dist-packages:${PYTHONPATH} /usr/bin/cmake --install /opt/avoidance_tools/build/garage_road_model
+[99.865s] Level 1:colcon.colcon_core.environment:checking '/opt/avoidance_tools/install/garage_road_model' for CMake config files
+[99.865s] Level 1:colcon.colcon_core.shell:create_environment_hook('garage_road_model', 'cmake_prefix_path')
+[99.865s] INFO:colcon.colcon_core.shell:Creating environment hook '/opt/avoidance_tools/install/garage_road_model/share/garage_road_model/hook/cmake_prefix_path.ps1'
+[99.865s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/opt/avoidance_tools/install/garage_road_model/share/garage_road_model/hook/cmake_prefix_path.dsv'
+[99.866s] INFO:colcon.colcon_core.shell:Creating environment hook '/opt/avoidance_tools/install/garage_road_model/share/garage_road_model/hook/cmake_prefix_path.sh'
+[99.866s] Level 1:colcon.colcon_core.environment:checking '/opt/avoidance_tools/install/garage_road_model/lib'
+[99.866s] Level 1:colcon.colcon_core.shell:create_environment_hook('garage_road_model', 'ld_library_path_lib')
+[99.866s] INFO:colcon.colcon_core.shell:Creating environment hook '/opt/avoidance_tools/install/garage_road_model/share/garage_road_model/hook/ld_library_path_lib.ps1'
+[99.866s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/opt/avoidance_tools/install/garage_road_model/share/garage_road_model/hook/ld_library_path_lib.dsv'
+[99.867s] INFO:colcon.colcon_core.shell:Creating environment hook '/opt/avoidance_tools/install/garage_road_model/share/garage_road_model/hook/ld_library_path_lib.sh'
+[99.867s] Level 1:colcon.colcon_core.environment:checking '/opt/avoidance_tools/install/garage_road_model/bin'
+[99.867s] Level 1:colcon.colcon_core.environment:checking '/opt/avoidance_tools/install/garage_road_model/lib/pkgconfig/garage_road_model.pc'
+[99.867s] Level 1:colcon.colcon_core.environment:checking '/opt/avoidance_tools/install/garage_road_model/lib/python3.10/site-packages'
+[99.867s] Level 1:colcon.colcon_core.environment:checking '/opt/avoidance_tools/install/garage_road_model/bin'
+[99.867s] INFO:colcon.colcon_core.shell:Creating package script '/opt/avoidance_tools/install/garage_road_model/share/garage_road_model/package.ps1'
+[99.867s] INFO:colcon.colcon_core.shell:Creating package descriptor '/opt/avoidance_tools/install/garage_road_model/share/garage_road_model/package.dsv'
+[99.868s] INFO:colcon.colcon_core.shell:Creating package script '/opt/avoidance_tools/install/garage_road_model/share/garage_road_model/package.sh'
+[99.868s] INFO:colcon.colcon_core.shell:Creating package script '/opt/avoidance_tools/install/garage_road_model/share/garage_road_model/package.bash'
+[99.868s] INFO:colcon.colcon_core.shell:Creating package script '/opt/avoidance_tools/install/garage_road_model/share/garage_road_model/package.zsh'
+[99.868s] Level 1:colcon.colcon_core.environment:create_file_with_runtime_dependencies(/opt/avoidance_tools/install/garage_road_model/share/colcon-core/packages/garage_road_model)
+[99.954s] Level 1:colcon.colcon_core.environment:create_environment_scripts_only(garage_road_model)
+[99.954s] Level 1:colcon.colcon_core.environment:checking '/opt/avoidance_tools/install/garage_road_model' for CMake module files
+[99.955s] Level 1:colcon.colcon_core.environment:checking '/opt/avoidance_tools/install/garage_road_model' for CMake config files
+[99.955s] Level 1:colcon.colcon_core.shell:create_environment_hook('garage_road_model', 'cmake_prefix_path')
+[99.955s] INFO:colcon.colcon_core.shell:Creating environment hook '/opt/avoidance_tools/install/garage_road_model/share/garage_road_model/hook/cmake_prefix_path.ps1'
+[99.955s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/opt/avoidance_tools/install/garage_road_model/share/garage_road_model/hook/cmake_prefix_path.dsv'
+[99.956s] INFO:colcon.colcon_core.shell:Creating environment hook '/opt/avoidance_tools/install/garage_road_model/share/garage_road_model/hook/cmake_prefix_path.sh'
+[99.956s] Level 1:colcon.colcon_core.environment:checking '/opt/avoidance_tools/install/garage_road_model/lib'
+[99.956s] Level 1:colcon.colcon_core.shell:create_environment_hook('garage_road_model', 'ld_library_path_lib')
+[99.956s] INFO:colcon.colcon_core.shell:Creating environment hook '/opt/avoidance_tools/install/garage_road_model/share/garage_road_model/hook/ld_library_path_lib.ps1'
+[99.957s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/opt/avoidance_tools/install/garage_road_model/share/garage_road_model/hook/ld_library_path_lib.dsv'
+[99.957s] INFO:colcon.colcon_core.shell:Creating environment hook '/opt/avoidance_tools/install/garage_road_model/share/garage_road_model/hook/ld_library_path_lib.sh'
+[99.957s] Level 1:colcon.colcon_core.environment:checking '/opt/avoidance_tools/install/garage_road_model/bin'
+[99.957s] Level 1:colcon.colcon_core.environment:checking '/opt/avoidance_tools/install/garage_road_model/lib/pkgconfig/garage_road_model.pc'
+[99.957s] Level 1:colcon.colcon_core.environment:checking '/opt/avoidance_tools/install/garage_road_model/lib/python3.10/site-packages'
+[99.957s] Level 1:colcon.colcon_core.environment:checking '/opt/avoidance_tools/install/garage_road_model/bin'
+[99.957s] INFO:colcon.colcon_core.shell:Creating package script '/opt/avoidance_tools/install/garage_road_model/share/garage_road_model/package.ps1'
+[99.958s] INFO:colcon.colcon_core.shell:Creating package descriptor '/opt/avoidance_tools/install/garage_road_model/share/garage_road_model/package.dsv'
+[99.958s] INFO:colcon.colcon_core.shell:Creating package script '/opt/avoidance_tools/install/garage_road_model/share/garage_road_model/package.sh'
+[99.958s] INFO:colcon.colcon_core.shell:Creating package script '/opt/avoidance_tools/install/garage_road_model/share/garage_road_model/package.bash'
+[99.958s] INFO:colcon.colcon_core.shell:Creating package script '/opt/avoidance_tools/install/garage_road_model/share/garage_road_model/package.zsh'
+[99.959s] Level 1:colcon.colcon_core.environment:create_file_with_runtime_dependencies(/opt/avoidance_tools/install/garage_road_model/share/colcon-core/packages/garage_road_model)
+[99.959s] INFO:colcon.colcon_ros.task.ament_cmake.build:Building ROS package in '/opt/avoidance_tools/src/find_free_space' with build type 'ament_cmake'
+[99.959s] INFO:colcon.colcon_cmake.task.cmake.build:Building CMake package in '/opt/avoidance_tools/src/find_free_space'
+[99.959s] INFO:colcon.colcon_core.shell:Skip shell extension 'powershell' for command environment: Not usable outside of PowerShell
+[99.959s] DEBUG:colcon.colcon_core.shell:Skip shell extension 'dsv' for command environment
+[99.969s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoking command in '/opt/avoidance_tools/build/find_free_space': AMENT_PREFIX_PATH=/opt/avoidance_tools/install/garage_road_model:/opt/avoidance_tools/install/garage_utils_msgs:/opt/avoidance_tools/install/capella_ros_msg:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/opt/avoidance_tools/install/garage_road_model:/opt/avoidance_tools/install/garage_utils_msgs:/opt/avoidance_tools/install/capella_ros_msg:/opt/ros/humble:${CMAKE_PREFIX_PATH} LD_LIBRARY_PATH=/opt/avoidance_tools/install/garage_road_model/lib:/opt/avoidance_tools/install/garage_utils_msgs/lib:/opt/avoidance_tools/install/capella_ros_msg/lib:${LD_LIBRARY_PATH} PYTHONPATH=/opt/avoidance_tools/install/garage_road_model/local/lib/python3.10/dist-packages:/opt/avoidance_tools/install/garage_utils_msgs/local/lib/python3.10/dist-packages:/opt/avoidance_tools/install/capella_ros_msg/local/lib/python3.10/dist-packages:${PYTHONPATH} /usr/bin/cmake /opt/avoidance_tools/src/find_free_space -DBUILD_TESTING=OFF -DCMAKE_BUILD_TYPE=Release -DCMAKE_INSTALL_PREFIX=/opt/avoidance_tools/install/find_free_space
+[100.886s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoked command in '/opt/avoidance_tools/build/find_free_space' returned '0': AMENT_PREFIX_PATH=/opt/avoidance_tools/install/garage_road_model:/opt/avoidance_tools/install/garage_utils_msgs:/opt/avoidance_tools/install/capella_ros_msg:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/opt/avoidance_tools/install/garage_road_model:/opt/avoidance_tools/install/garage_utils_msgs:/opt/avoidance_tools/install/capella_ros_msg:/opt/ros/humble:${CMAKE_PREFIX_PATH} LD_LIBRARY_PATH=/opt/avoidance_tools/install/garage_road_model/lib:/opt/avoidance_tools/install/garage_utils_msgs/lib:/opt/avoidance_tools/install/capella_ros_msg/lib:${LD_LIBRARY_PATH} PYTHONPATH=/opt/avoidance_tools/install/garage_road_model/local/lib/python3.10/dist-packages:/opt/avoidance_tools/install/garage_utils_msgs/local/lib/python3.10/dist-packages:/opt/avoidance_tools/install/capella_ros_msg/local/lib/python3.10/dist-packages:${PYTHONPATH} /usr/bin/cmake /opt/avoidance_tools/src/find_free_space -DBUILD_TESTING=OFF -DCMAKE_BUILD_TYPE=Release -DCMAKE_INSTALL_PREFIX=/opt/avoidance_tools/install/find_free_space
+[100.887s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoking command in '/opt/avoidance_tools/build/find_free_space': AMENT_PREFIX_PATH=/opt/avoidance_tools/install/garage_road_model:/opt/avoidance_tools/install/garage_utils_msgs:/opt/avoidance_tools/install/capella_ros_msg:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/opt/avoidance_tools/install/garage_road_model:/opt/avoidance_tools/install/garage_utils_msgs:/opt/avoidance_tools/install/capella_ros_msg:/opt/ros/humble:${CMAKE_PREFIX_PATH} LD_LIBRARY_PATH=/opt/avoidance_tools/install/garage_road_model/lib:/opt/avoidance_tools/install/garage_utils_msgs/lib:/opt/avoidance_tools/install/capella_ros_msg/lib:${LD_LIBRARY_PATH} PYTHONPATH=/opt/avoidance_tools/install/garage_road_model/local/lib/python3.10/dist-packages:/opt/avoidance_tools/install/garage_utils_msgs/local/lib/python3.10/dist-packages:/opt/avoidance_tools/install/capella_ros_msg/local/lib/python3.10/dist-packages:${PYTHONPATH} /usr/bin/cmake --build /opt/avoidance_tools/build/find_free_space
+[114.830s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoked command in '/opt/avoidance_tools/build/garage_behavior_tree' returned '0': AMENT_PREFIX_PATH=/opt/avoidance_tools/install/garage_utils_msgs:/opt/avoidance_tools/install/capella_ros_msg:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/opt/avoidance_tools/install/garage_utils_msgs:/opt/avoidance_tools/install/capella_ros_msg:/opt/ros/humble:${CMAKE_PREFIX_PATH} LD_LIBRARY_PATH=/opt/avoidance_tools/install/garage_utils_msgs/lib:/opt/avoidance_tools/install/capella_ros_msg/lib:${LD_LIBRARY_PATH} PYTHONPATH=/opt/avoidance_tools/install/garage_utils_msgs/local/lib/python3.10/dist-packages:/opt/avoidance_tools/install/capella_ros_msg/local/lib/python3.10/dist-packages:${PYTHONPATH} /usr/bin/cmake --build /opt/avoidance_tools/build/garage_behavior_tree
+[114.863s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoking command in '/opt/avoidance_tools/build/garage_behavior_tree': AMENT_PREFIX_PATH=/opt/avoidance_tools/install/garage_utils_msgs:/opt/avoidance_tools/install/capella_ros_msg:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/opt/avoidance_tools/install/garage_utils_msgs:/opt/avoidance_tools/install/capella_ros_msg:/opt/ros/humble:${CMAKE_PREFIX_PATH} LD_LIBRARY_PATH=/opt/avoidance_tools/install/garage_utils_msgs/lib:/opt/avoidance_tools/install/capella_ros_msg/lib:${LD_LIBRARY_PATH} PYTHONPATH=/opt/avoidance_tools/install/garage_utils_msgs/local/lib/python3.10/dist-packages:/opt/avoidance_tools/install/capella_ros_msg/local/lib/python3.10/dist-packages:${PYTHONPATH} /usr/bin/cmake --install /opt/avoidance_tools/build/garage_behavior_tree
+[114.877s] Level 1:colcon.colcon_core.environment:create_environment_scripts_only(garage_behavior_tree)
+[114.877s] Level 1:colcon.colcon_core.environment:checking '/opt/avoidance_tools/install/garage_behavior_tree' for CMake module files
+[114.877s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoked command in '/opt/avoidance_tools/build/garage_behavior_tree' returned '0': AMENT_PREFIX_PATH=/opt/avoidance_tools/install/garage_utils_msgs:/opt/avoidance_tools/install/capella_ros_msg:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/opt/avoidance_tools/install/garage_utils_msgs:/opt/avoidance_tools/install/capella_ros_msg:/opt/ros/humble:${CMAKE_PREFIX_PATH} LD_LIBRARY_PATH=/opt/avoidance_tools/install/garage_utils_msgs/lib:/opt/avoidance_tools/install/capella_ros_msg/lib:${LD_LIBRARY_PATH} PYTHONPATH=/opt/avoidance_tools/install/garage_utils_msgs/local/lib/python3.10/dist-packages:/opt/avoidance_tools/install/capella_ros_msg/local/lib/python3.10/dist-packages:${PYTHONPATH} /usr/bin/cmake --install /opt/avoidance_tools/build/garage_behavior_tree
+[114.878s] Level 1:colcon.colcon_core.environment:checking '/opt/avoidance_tools/install/garage_behavior_tree' for CMake config files
+[114.878s] Level 1:colcon.colcon_core.shell:create_environment_hook('garage_behavior_tree', 'cmake_prefix_path')
+[114.878s] INFO:colcon.colcon_core.shell:Creating environment hook '/opt/avoidance_tools/install/garage_behavior_tree/share/garage_behavior_tree/hook/cmake_prefix_path.ps1'
+[114.878s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/opt/avoidance_tools/install/garage_behavior_tree/share/garage_behavior_tree/hook/cmake_prefix_path.dsv'
+[114.878s] INFO:colcon.colcon_core.shell:Creating environment hook '/opt/avoidance_tools/install/garage_behavior_tree/share/garage_behavior_tree/hook/cmake_prefix_path.sh'
+[114.879s] Level 1:colcon.colcon_core.environment:checking '/opt/avoidance_tools/install/garage_behavior_tree/lib'
+[114.879s] Level 1:colcon.colcon_core.shell:create_environment_hook('garage_behavior_tree', 'ld_library_path_lib')
+[114.879s] INFO:colcon.colcon_core.shell:Creating environment hook '/opt/avoidance_tools/install/garage_behavior_tree/share/garage_behavior_tree/hook/ld_library_path_lib.ps1'
+[114.879s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/opt/avoidance_tools/install/garage_behavior_tree/share/garage_behavior_tree/hook/ld_library_path_lib.dsv'
+[114.879s] INFO:colcon.colcon_core.shell:Creating environment hook '/opt/avoidance_tools/install/garage_behavior_tree/share/garage_behavior_tree/hook/ld_library_path_lib.sh'
+[114.879s] Level 1:colcon.colcon_core.environment:checking '/opt/avoidance_tools/install/garage_behavior_tree/bin'
+[114.879s] Level 1:colcon.colcon_core.environment:checking '/opt/avoidance_tools/install/garage_behavior_tree/lib/pkgconfig/garage_behavior_tree.pc'
+[114.880s] Level 1:colcon.colcon_core.environment:checking '/opt/avoidance_tools/install/garage_behavior_tree/lib/python3.10/site-packages'
+[114.880s] Level 1:colcon.colcon_core.environment:checking '/opt/avoidance_tools/install/garage_behavior_tree/bin'
+[114.880s] INFO:colcon.colcon_core.shell:Creating package script '/opt/avoidance_tools/install/garage_behavior_tree/share/garage_behavior_tree/package.ps1'
+[114.880s] INFO:colcon.colcon_core.shell:Creating package descriptor '/opt/avoidance_tools/install/garage_behavior_tree/share/garage_behavior_tree/package.dsv'
+[114.881s] INFO:colcon.colcon_core.shell:Creating package script '/opt/avoidance_tools/install/garage_behavior_tree/share/garage_behavior_tree/package.sh'
+[114.881s] INFO:colcon.colcon_core.shell:Creating package script '/opt/avoidance_tools/install/garage_behavior_tree/share/garage_behavior_tree/package.bash'
+[114.881s] INFO:colcon.colcon_core.shell:Creating package script '/opt/avoidance_tools/install/garage_behavior_tree/share/garage_behavior_tree/package.zsh'
+[114.881s] Level 1:colcon.colcon_core.environment:create_file_with_runtime_dependencies(/opt/avoidance_tools/install/garage_behavior_tree/share/colcon-core/packages/garage_behavior_tree)
+[114.912s] Level 1:colcon.colcon_core.environment:create_environment_scripts_only(garage_behavior_tree)
+[114.912s] Level 1:colcon.colcon_core.environment:checking '/opt/avoidance_tools/install/garage_behavior_tree' for CMake module files
+[114.912s] Level 1:colcon.colcon_core.environment:checking '/opt/avoidance_tools/install/garage_behavior_tree' for CMake config files
+[114.912s] Level 1:colcon.colcon_core.shell:create_environment_hook('garage_behavior_tree', 'cmake_prefix_path')
+[114.912s] INFO:colcon.colcon_core.shell:Creating environment hook '/opt/avoidance_tools/install/garage_behavior_tree/share/garage_behavior_tree/hook/cmake_prefix_path.ps1'
+[114.912s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/opt/avoidance_tools/install/garage_behavior_tree/share/garage_behavior_tree/hook/cmake_prefix_path.dsv'
+[114.913s] INFO:colcon.colcon_core.shell:Creating environment hook '/opt/avoidance_tools/install/garage_behavior_tree/share/garage_behavior_tree/hook/cmake_prefix_path.sh'
+[114.913s] Level 1:colcon.colcon_core.environment:checking '/opt/avoidance_tools/install/garage_behavior_tree/lib'
+[114.913s] Level 1:colcon.colcon_core.shell:create_environment_hook('garage_behavior_tree', 'ld_library_path_lib')
+[114.913s] INFO:colcon.colcon_core.shell:Creating environment hook '/opt/avoidance_tools/install/garage_behavior_tree/share/garage_behavior_tree/hook/ld_library_path_lib.ps1'
+[114.913s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/opt/avoidance_tools/install/garage_behavior_tree/share/garage_behavior_tree/hook/ld_library_path_lib.dsv'
+[114.913s] INFO:colcon.colcon_core.shell:Creating environment hook '/opt/avoidance_tools/install/garage_behavior_tree/share/garage_behavior_tree/hook/ld_library_path_lib.sh'
+[114.914s] Level 1:colcon.colcon_core.environment:checking '/opt/avoidance_tools/install/garage_behavior_tree/bin'
+[114.914s] Level 1:colcon.colcon_core.environment:checking '/opt/avoidance_tools/install/garage_behavior_tree/lib/pkgconfig/garage_behavior_tree.pc'
+[114.914s] Level 1:colcon.colcon_core.environment:checking '/opt/avoidance_tools/install/garage_behavior_tree/lib/python3.10/site-packages'
+[114.914s] Level 1:colcon.colcon_core.environment:checking '/opt/avoidance_tools/install/garage_behavior_tree/bin'
+[114.914s] INFO:colcon.colcon_core.shell:Creating package script '/opt/avoidance_tools/install/garage_behavior_tree/share/garage_behavior_tree/package.ps1'
+[114.914s] INFO:colcon.colcon_core.shell:Creating package descriptor '/opt/avoidance_tools/install/garage_behavior_tree/share/garage_behavior_tree/package.dsv'
+[114.914s] INFO:colcon.colcon_core.shell:Creating package script '/opt/avoidance_tools/install/garage_behavior_tree/share/garage_behavior_tree/package.sh'
+[114.915s] INFO:colcon.colcon_core.shell:Creating package script '/opt/avoidance_tools/install/garage_behavior_tree/share/garage_behavior_tree/package.bash'
+[114.915s] INFO:colcon.colcon_core.shell:Creating package script '/opt/avoidance_tools/install/garage_behavior_tree/share/garage_behavior_tree/package.zsh'
+[114.915s] Level 1:colcon.colcon_core.environment:create_file_with_runtime_dependencies(/opt/avoidance_tools/install/garage_behavior_tree/share/colcon-core/packages/garage_behavior_tree)
+[114.915s] INFO:colcon.colcon_ros.task.ament_cmake.build:Building ROS package in '/opt/avoidance_tools/src/garage_avoidance_pkg/garage_navigator' with build type 'ament_cmake'
+[114.915s] INFO:colcon.colcon_cmake.task.cmake.build:Building CMake package in '/opt/avoidance_tools/src/garage_avoidance_pkg/garage_navigator'
+[114.915s] INFO:colcon.colcon_core.shell:Skip shell extension 'powershell' for command environment: Not usable outside of PowerShell
+[114.915s] DEBUG:colcon.colcon_core.shell:Skip shell extension 'dsv' for command environment
+[114.925s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoking command in '/opt/avoidance_tools/build/garage_navigator': AMENT_PREFIX_PATH=/opt/avoidance_tools/install/garage_behavior_tree:/opt/avoidance_tools/install/garage_utils_msgs:/opt/avoidance_tools/install/capella_ros_msg:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/opt/avoidance_tools/install/garage_behavior_tree:/opt/avoidance_tools/install/garage_utils_msgs:/opt/avoidance_tools/install/capella_ros_msg:/opt/ros/humble:${CMAKE_PREFIX_PATH} LD_LIBRARY_PATH=/opt/avoidance_tools/install/garage_behavior_tree/lib:/opt/avoidance_tools/install/garage_utils_msgs/lib:/opt/avoidance_tools/install/capella_ros_msg/lib:${LD_LIBRARY_PATH} PYTHONPATH=/opt/avoidance_tools/install/garage_utils_msgs/local/lib/python3.10/dist-packages:/opt/avoidance_tools/install/capella_ros_msg/local/lib/python3.10/dist-packages:${PYTHONPATH} /usr/bin/cmake /opt/avoidance_tools/src/garage_avoidance_pkg/garage_navigator -DBUILD_TESTING=OFF -DCMAKE_BUILD_TYPE=Release -DCMAKE_INSTALL_PREFIX=/opt/avoidance_tools/install/garage_navigator
+[117.038s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoked command in '/opt/avoidance_tools/build/garage_navigator' returned '0': AMENT_PREFIX_PATH=/opt/avoidance_tools/install/garage_behavior_tree:/opt/avoidance_tools/install/garage_utils_msgs:/opt/avoidance_tools/install/capella_ros_msg:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/opt/avoidance_tools/install/garage_behavior_tree:/opt/avoidance_tools/install/garage_utils_msgs:/opt/avoidance_tools/install/capella_ros_msg:/opt/ros/humble:${CMAKE_PREFIX_PATH} LD_LIBRARY_PATH=/opt/avoidance_tools/install/garage_behavior_tree/lib:/opt/avoidance_tools/install/garage_utils_msgs/lib:/opt/avoidance_tools/install/capella_ros_msg/lib:${LD_LIBRARY_PATH} PYTHONPATH=/opt/avoidance_tools/install/garage_utils_msgs/local/lib/python3.10/dist-packages:/opt/avoidance_tools/install/capella_ros_msg/local/lib/python3.10/dist-packages:${PYTHONPATH} /usr/bin/cmake /opt/avoidance_tools/src/garage_avoidance_pkg/garage_navigator -DBUILD_TESTING=OFF -DCMAKE_BUILD_TYPE=Release -DCMAKE_INSTALL_PREFIX=/opt/avoidance_tools/install/garage_navigator
+[117.039s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoking command in '/opt/avoidance_tools/build/garage_navigator': AMENT_PREFIX_PATH=/opt/avoidance_tools/install/garage_behavior_tree:/opt/avoidance_tools/install/garage_utils_msgs:/opt/avoidance_tools/install/capella_ros_msg:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/opt/avoidance_tools/install/garage_behavior_tree:/opt/avoidance_tools/install/garage_utils_msgs:/opt/avoidance_tools/install/capella_ros_msg:/opt/ros/humble:${CMAKE_PREFIX_PATH} LD_LIBRARY_PATH=/opt/avoidance_tools/install/garage_behavior_tree/lib:/opt/avoidance_tools/install/garage_utils_msgs/lib:/opt/avoidance_tools/install/capella_ros_msg/lib:${LD_LIBRARY_PATH} PYTHONPATH=/opt/avoidance_tools/install/garage_utils_msgs/local/lib/python3.10/dist-packages:/opt/avoidance_tools/install/capella_ros_msg/local/lib/python3.10/dist-packages:${PYTHONPATH} /usr/bin/cmake --build /opt/avoidance_tools/build/garage_navigator
+[123.552s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoked command in '/opt/avoidance_tools/build/find_free_space' returned '0': AMENT_PREFIX_PATH=/opt/avoidance_tools/install/garage_road_model:/opt/avoidance_tools/install/garage_utils_msgs:/opt/avoidance_tools/install/capella_ros_msg:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/opt/avoidance_tools/install/garage_road_model:/opt/avoidance_tools/install/garage_utils_msgs:/opt/avoidance_tools/install/capella_ros_msg:/opt/ros/humble:${CMAKE_PREFIX_PATH} LD_LIBRARY_PATH=/opt/avoidance_tools/install/garage_road_model/lib:/opt/avoidance_tools/install/garage_utils_msgs/lib:/opt/avoidance_tools/install/capella_ros_msg/lib:${LD_LIBRARY_PATH} PYTHONPATH=/opt/avoidance_tools/install/garage_road_model/local/lib/python3.10/dist-packages:/opt/avoidance_tools/install/garage_utils_msgs/local/lib/python3.10/dist-packages:/opt/avoidance_tools/install/capella_ros_msg/local/lib/python3.10/dist-packages:${PYTHONPATH} /usr/bin/cmake --build /opt/avoidance_tools/build/find_free_space
+[123.574s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoking command in '/opt/avoidance_tools/build/find_free_space': AMENT_PREFIX_PATH=/opt/avoidance_tools/install/garage_road_model:/opt/avoidance_tools/install/garage_utils_msgs:/opt/avoidance_tools/install/capella_ros_msg:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/opt/avoidance_tools/install/garage_road_model:/opt/avoidance_tools/install/garage_utils_msgs:/opt/avoidance_tools/install/capella_ros_msg:/opt/ros/humble:${CMAKE_PREFIX_PATH} LD_LIBRARY_PATH=/opt/avoidance_tools/install/garage_road_model/lib:/opt/avoidance_tools/install/garage_utils_msgs/lib:/opt/avoidance_tools/install/capella_ros_msg/lib:${LD_LIBRARY_PATH} PYTHONPATH=/opt/avoidance_tools/install/garage_road_model/local/lib/python3.10/dist-packages:/opt/avoidance_tools/install/garage_utils_msgs/local/lib/python3.10/dist-packages:/opt/avoidance_tools/install/capella_ros_msg/local/lib/python3.10/dist-packages:${PYTHONPATH} /usr/bin/cmake --install /opt/avoidance_tools/build/find_free_space
+[123.586s] Level 1:colcon.colcon_core.environment:create_environment_scripts_only(find_free_space)
+[123.586s] Level 1:colcon.colcon_core.environment:checking '/opt/avoidance_tools/install/find_free_space' for CMake module files
+[123.586s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoked command in '/opt/avoidance_tools/build/find_free_space' returned '0': AMENT_PREFIX_PATH=/opt/avoidance_tools/install/garage_road_model:/opt/avoidance_tools/install/garage_utils_msgs:/opt/avoidance_tools/install/capella_ros_msg:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/opt/avoidance_tools/install/garage_road_model:/opt/avoidance_tools/install/garage_utils_msgs:/opt/avoidance_tools/install/capella_ros_msg:/opt/ros/humble:${CMAKE_PREFIX_PATH} LD_LIBRARY_PATH=/opt/avoidance_tools/install/garage_road_model/lib:/opt/avoidance_tools/install/garage_utils_msgs/lib:/opt/avoidance_tools/install/capella_ros_msg/lib:${LD_LIBRARY_PATH} PYTHONPATH=/opt/avoidance_tools/install/garage_road_model/local/lib/python3.10/dist-packages:/opt/avoidance_tools/install/garage_utils_msgs/local/lib/python3.10/dist-packages:/opt/avoidance_tools/install/capella_ros_msg/local/lib/python3.10/dist-packages:${PYTHONPATH} /usr/bin/cmake --install /opt/avoidance_tools/build/find_free_space
+[123.586s] Level 1:colcon.colcon_core.environment:checking '/opt/avoidance_tools/install/find_free_space' for CMake config files
+[123.587s] Level 1:colcon.colcon_core.shell:create_environment_hook('find_free_space', 'cmake_prefix_path')
+[123.587s] INFO:colcon.colcon_core.shell:Creating environment hook '/opt/avoidance_tools/install/find_free_space/share/find_free_space/hook/cmake_prefix_path.ps1'
+[123.587s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/opt/avoidance_tools/install/find_free_space/share/find_free_space/hook/cmake_prefix_path.dsv'
+[123.587s] INFO:colcon.colcon_core.shell:Creating environment hook '/opt/avoidance_tools/install/find_free_space/share/find_free_space/hook/cmake_prefix_path.sh'
+[123.588s] Level 1:colcon.colcon_core.environment:checking '/opt/avoidance_tools/install/find_free_space/lib'
+[123.588s] Level 1:colcon.colcon_core.environment:checking '/opt/avoidance_tools/install/find_free_space/bin'
+[123.588s] Level 1:colcon.colcon_core.environment:checking '/opt/avoidance_tools/install/find_free_space/lib/pkgconfig/find_free_space.pc'
+[123.588s] Level 1:colcon.colcon_core.environment:checking '/opt/avoidance_tools/install/find_free_space/lib/python3.10/site-packages'
+[123.588s] Level 1:colcon.colcon_core.environment:checking '/opt/avoidance_tools/install/find_free_space/bin'
+[123.588s] INFO:colcon.colcon_core.shell:Creating package script '/opt/avoidance_tools/install/find_free_space/share/find_free_space/package.ps1'
+[123.588s] INFO:colcon.colcon_core.shell:Creating package descriptor '/opt/avoidance_tools/install/find_free_space/share/find_free_space/package.dsv'
+[123.588s] INFO:colcon.colcon_core.shell:Creating package script '/opt/avoidance_tools/install/find_free_space/share/find_free_space/package.sh'
+[123.589s] INFO:colcon.colcon_core.shell:Creating package script '/opt/avoidance_tools/install/find_free_space/share/find_free_space/package.bash'
+[123.589s] INFO:colcon.colcon_core.shell:Creating package script '/opt/avoidance_tools/install/find_free_space/share/find_free_space/package.zsh'
+[123.589s] Level 1:colcon.colcon_core.environment:create_file_with_runtime_dependencies(/opt/avoidance_tools/install/find_free_space/share/colcon-core/packages/find_free_space)
+[123.611s] Level 1:colcon.colcon_core.environment:create_environment_scripts_only(find_free_space)
+[123.611s] Level 1:colcon.colcon_core.environment:checking '/opt/avoidance_tools/install/find_free_space' for CMake module files
+[123.611s] Level 1:colcon.colcon_core.environment:checking '/opt/avoidance_tools/install/find_free_space' for CMake config files
+[123.611s] Level 1:colcon.colcon_core.shell:create_environment_hook('find_free_space', 'cmake_prefix_path')
+[123.612s] INFO:colcon.colcon_core.shell:Creating environment hook '/opt/avoidance_tools/install/find_free_space/share/find_free_space/hook/cmake_prefix_path.ps1'
+[123.612s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/opt/avoidance_tools/install/find_free_space/share/find_free_space/hook/cmake_prefix_path.dsv'
+[123.612s] INFO:colcon.colcon_core.shell:Creating environment hook '/opt/avoidance_tools/install/find_free_space/share/find_free_space/hook/cmake_prefix_path.sh'
+[123.612s] Level 1:colcon.colcon_core.environment:checking '/opt/avoidance_tools/install/find_free_space/lib'
+[123.612s] Level 1:colcon.colcon_core.environment:checking '/opt/avoidance_tools/install/find_free_space/bin'
+[123.612s] Level 1:colcon.colcon_core.environment:checking '/opt/avoidance_tools/install/find_free_space/lib/pkgconfig/find_free_space.pc'
+[123.612s] Level 1:colcon.colcon_core.environment:checking '/opt/avoidance_tools/install/find_free_space/lib/python3.10/site-packages'
+[123.612s] Level 1:colcon.colcon_core.environment:checking '/opt/avoidance_tools/install/find_free_space/bin'
+[123.613s] INFO:colcon.colcon_core.shell:Creating package script '/opt/avoidance_tools/install/find_free_space/share/find_free_space/package.ps1'
+[123.613s] INFO:colcon.colcon_core.shell:Creating package descriptor '/opt/avoidance_tools/install/find_free_space/share/find_free_space/package.dsv'
+[123.614s] INFO:colcon.colcon_core.shell:Creating package script '/opt/avoidance_tools/install/find_free_space/share/find_free_space/package.sh'
+[123.614s] INFO:colcon.colcon_core.shell:Creating package script '/opt/avoidance_tools/install/find_free_space/share/find_free_space/package.bash'
+[123.614s] INFO:colcon.colcon_core.shell:Creating package script '/opt/avoidance_tools/install/find_free_space/share/find_free_space/package.zsh'
+[123.614s] Level 1:colcon.colcon_core.environment:create_file_with_runtime_dependencies(/opt/avoidance_tools/install/find_free_space/share/colcon-core/packages/find_free_space)
+[123.614s] INFO:colcon.colcon_ros.task.ament_cmake.build:Building ROS package in '/opt/avoidance_tools/src/garage_avoidance_pkg/garage_utils' with build type 'ament_cmake'
+[123.615s] INFO:colcon.colcon_cmake.task.cmake.build:Building CMake package in '/opt/avoidance_tools/src/garage_avoidance_pkg/garage_utils'
+[123.615s] INFO:colcon.colcon_core.shell:Skip shell extension 'powershell' for command environment: Not usable outside of PowerShell
+[123.615s] DEBUG:colcon.colcon_core.shell:Skip shell extension 'dsv' for command environment
+[123.624s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoking command in '/opt/avoidance_tools/build/garage_utils': AMENT_PREFIX_PATH=/opt/avoidance_tools/install/garage_road_model:/opt/avoidance_tools/install/garage_utils_msgs:/opt/avoidance_tools/install/capella_ros_msg:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/opt/avoidance_tools/install/garage_road_model:/opt/avoidance_tools/install/garage_utils_msgs:/opt/avoidance_tools/install/capella_ros_msg:/opt/ros/humble:${CMAKE_PREFIX_PATH} LD_LIBRARY_PATH=/opt/avoidance_tools/install/garage_road_model/lib:/opt/avoidance_tools/install/garage_utils_msgs/lib:/opt/avoidance_tools/install/capella_ros_msg/lib:${LD_LIBRARY_PATH} PYTHONPATH=/opt/avoidance_tools/install/garage_road_model/local/lib/python3.10/dist-packages:/opt/avoidance_tools/install/garage_utils_msgs/local/lib/python3.10/dist-packages:/opt/avoidance_tools/install/capella_ros_msg/local/lib/python3.10/dist-packages:${PYTHONPATH} /usr/bin/cmake /opt/avoidance_tools/src/garage_avoidance_pkg/garage_utils -DBUILD_TESTING=OFF -DCMAKE_BUILD_TYPE=Release -DCMAKE_INSTALL_PREFIX=/opt/avoidance_tools/install/garage_utils
+[124.653s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoked command in '/opt/avoidance_tools/build/garage_utils' returned '0': AMENT_PREFIX_PATH=/opt/avoidance_tools/install/garage_road_model:/opt/avoidance_tools/install/garage_utils_msgs:/opt/avoidance_tools/install/capella_ros_msg:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/opt/avoidance_tools/install/garage_road_model:/opt/avoidance_tools/install/garage_utils_msgs:/opt/avoidance_tools/install/capella_ros_msg:/opt/ros/humble:${CMAKE_PREFIX_PATH} LD_LIBRARY_PATH=/opt/avoidance_tools/install/garage_road_model/lib:/opt/avoidance_tools/install/garage_utils_msgs/lib:/opt/avoidance_tools/install/capella_ros_msg/lib:${LD_LIBRARY_PATH} PYTHONPATH=/opt/avoidance_tools/install/garage_road_model/local/lib/python3.10/dist-packages:/opt/avoidance_tools/install/garage_utils_msgs/local/lib/python3.10/dist-packages:/opt/avoidance_tools/install/capella_ros_msg/local/lib/python3.10/dist-packages:${PYTHONPATH} /usr/bin/cmake /opt/avoidance_tools/src/garage_avoidance_pkg/garage_utils -DBUILD_TESTING=OFF -DCMAKE_BUILD_TYPE=Release -DCMAKE_INSTALL_PREFIX=/opt/avoidance_tools/install/garage_utils
+[124.653s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoking command in '/opt/avoidance_tools/build/garage_utils': AMENT_PREFIX_PATH=/opt/avoidance_tools/install/garage_road_model:/opt/avoidance_tools/install/garage_utils_msgs:/opt/avoidance_tools/install/capella_ros_msg:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/opt/avoidance_tools/install/garage_road_model:/opt/avoidance_tools/install/garage_utils_msgs:/opt/avoidance_tools/install/capella_ros_msg:/opt/ros/humble:${CMAKE_PREFIX_PATH} LD_LIBRARY_PATH=/opt/avoidance_tools/install/garage_road_model/lib:/opt/avoidance_tools/install/garage_utils_msgs/lib:/opt/avoidance_tools/install/capella_ros_msg/lib:${LD_LIBRARY_PATH} PYTHONPATH=/opt/avoidance_tools/install/garage_road_model/local/lib/python3.10/dist-packages:/opt/avoidance_tools/install/garage_utils_msgs/local/lib/python3.10/dist-packages:/opt/avoidance_tools/install/capella_ros_msg/local/lib/python3.10/dist-packages:${PYTHONPATH} /usr/bin/cmake --build /opt/avoidance_tools/build/garage_utils
+[148.969s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoked command in '/opt/avoidance_tools/build/garage_utils' returned '0': AMENT_PREFIX_PATH=/opt/avoidance_tools/install/garage_road_model:/opt/avoidance_tools/install/garage_utils_msgs:/opt/avoidance_tools/install/capella_ros_msg:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/opt/avoidance_tools/install/garage_road_model:/opt/avoidance_tools/install/garage_utils_msgs:/opt/avoidance_tools/install/capella_ros_msg:/opt/ros/humble:${CMAKE_PREFIX_PATH} LD_LIBRARY_PATH=/opt/avoidance_tools/install/garage_road_model/lib:/opt/avoidance_tools/install/garage_utils_msgs/lib:/opt/avoidance_tools/install/capella_ros_msg/lib:${LD_LIBRARY_PATH} PYTHONPATH=/opt/avoidance_tools/install/garage_road_model/local/lib/python3.10/dist-packages:/opt/avoidance_tools/install/garage_utils_msgs/local/lib/python3.10/dist-packages:/opt/avoidance_tools/install/capella_ros_msg/local/lib/python3.10/dist-packages:${PYTHONPATH} /usr/bin/cmake --build /opt/avoidance_tools/build/garage_utils
+[149.003s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoking command in '/opt/avoidance_tools/build/garage_utils': AMENT_PREFIX_PATH=/opt/avoidance_tools/install/garage_road_model:/opt/avoidance_tools/install/garage_utils_msgs:/opt/avoidance_tools/install/capella_ros_msg:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/opt/avoidance_tools/install/garage_road_model:/opt/avoidance_tools/install/garage_utils_msgs:/opt/avoidance_tools/install/capella_ros_msg:/opt/ros/humble:${CMAKE_PREFIX_PATH} LD_LIBRARY_PATH=/opt/avoidance_tools/install/garage_road_model/lib:/opt/avoidance_tools/install/garage_utils_msgs/lib:/opt/avoidance_tools/install/capella_ros_msg/lib:${LD_LIBRARY_PATH} PYTHONPATH=/opt/avoidance_tools/install/garage_road_model/local/lib/python3.10/dist-packages:/opt/avoidance_tools/install/garage_utils_msgs/local/lib/python3.10/dist-packages:/opt/avoidance_tools/install/capella_ros_msg/local/lib/python3.10/dist-packages:${PYTHONPATH} /usr/bin/cmake --install /opt/avoidance_tools/build/garage_utils
+[149.020s] Level 1:colcon.colcon_core.environment:create_environment_scripts_only(garage_utils)
+[149.020s] Level 1:colcon.colcon_core.environment:checking '/opt/avoidance_tools/install/garage_utils' for CMake module files
+[149.021s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoked command in '/opt/avoidance_tools/build/garage_utils' returned '0': AMENT_PREFIX_PATH=/opt/avoidance_tools/install/garage_road_model:/opt/avoidance_tools/install/garage_utils_msgs:/opt/avoidance_tools/install/capella_ros_msg:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/opt/avoidance_tools/install/garage_road_model:/opt/avoidance_tools/install/garage_utils_msgs:/opt/avoidance_tools/install/capella_ros_msg:/opt/ros/humble:${CMAKE_PREFIX_PATH} LD_LIBRARY_PATH=/opt/avoidance_tools/install/garage_road_model/lib:/opt/avoidance_tools/install/garage_utils_msgs/lib:/opt/avoidance_tools/install/capella_ros_msg/lib:${LD_LIBRARY_PATH} PYTHONPATH=/opt/avoidance_tools/install/garage_road_model/local/lib/python3.10/dist-packages:/opt/avoidance_tools/install/garage_utils_msgs/local/lib/python3.10/dist-packages:/opt/avoidance_tools/install/capella_ros_msg/local/lib/python3.10/dist-packages:${PYTHONPATH} /usr/bin/cmake --install /opt/avoidance_tools/build/garage_utils
+[149.021s] Level 1:colcon.colcon_core.environment:checking '/opt/avoidance_tools/install/garage_utils' for CMake config files
+[149.021s] Level 1:colcon.colcon_core.shell:create_environment_hook('garage_utils', 'cmake_prefix_path')
+[149.021s] INFO:colcon.colcon_core.shell:Creating environment hook '/opt/avoidance_tools/install/garage_utils/share/garage_utils/hook/cmake_prefix_path.ps1'
+[149.021s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/opt/avoidance_tools/install/garage_utils/share/garage_utils/hook/cmake_prefix_path.dsv'
+[149.021s] INFO:colcon.colcon_core.shell:Creating environment hook '/opt/avoidance_tools/install/garage_utils/share/garage_utils/hook/cmake_prefix_path.sh'
+[149.022s] Level 1:colcon.colcon_core.environment:checking '/opt/avoidance_tools/install/garage_utils/lib'
+[149.022s] Level 1:colcon.colcon_core.shell:create_environment_hook('garage_utils', 'ld_library_path_lib')
+[149.022s] INFO:colcon.colcon_core.shell:Creating environment hook '/opt/avoidance_tools/install/garage_utils/share/garage_utils/hook/ld_library_path_lib.ps1'
+[149.022s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/opt/avoidance_tools/install/garage_utils/share/garage_utils/hook/ld_library_path_lib.dsv'
+[149.022s] INFO:colcon.colcon_core.shell:Creating environment hook '/opt/avoidance_tools/install/garage_utils/share/garage_utils/hook/ld_library_path_lib.sh'
+[149.023s] Level 1:colcon.colcon_core.environment:checking '/opt/avoidance_tools/install/garage_utils/bin'
+[149.023s] Level 1:colcon.colcon_core.shell:create_environment_hook('garage_utils', 'path')
+[149.023s] INFO:colcon.colcon_core.shell:Creating environment hook '/opt/avoidance_tools/install/garage_utils/share/garage_utils/hook/path.ps1'
+[149.023s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/opt/avoidance_tools/install/garage_utils/share/garage_utils/hook/path.dsv'
+[149.023s] INFO:colcon.colcon_core.shell:Creating environment hook '/opt/avoidance_tools/install/garage_utils/share/garage_utils/hook/path.sh'
+[149.023s] Level 1:colcon.colcon_core.environment:checking '/opt/avoidance_tools/install/garage_utils/lib/pkgconfig/garage_utils.pc'
+[149.024s] Level 1:colcon.colcon_core.environment:checking '/opt/avoidance_tools/install/garage_utils/lib/python3.10/site-packages'
+[149.024s] Level 1:colcon.colcon_core.environment:checking '/opt/avoidance_tools/install/garage_utils/bin'
+[149.024s] Level 1:colcon.colcon_core.shell:create_environment_hook('garage_utils', 'pythonscriptspath')
+[149.024s] INFO:colcon.colcon_core.shell:Creating environment hook '/opt/avoidance_tools/install/garage_utils/share/garage_utils/hook/pythonscriptspath.ps1'
+[149.024s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/opt/avoidance_tools/install/garage_utils/share/garage_utils/hook/pythonscriptspath.dsv'
+[149.024s] INFO:colcon.colcon_core.shell:Creating environment hook '/opt/avoidance_tools/install/garage_utils/share/garage_utils/hook/pythonscriptspath.sh'
+[149.024s] INFO:colcon.colcon_core.shell:Creating package script '/opt/avoidance_tools/install/garage_utils/share/garage_utils/package.ps1'
+[149.025s] INFO:colcon.colcon_core.shell:Creating package descriptor '/opt/avoidance_tools/install/garage_utils/share/garage_utils/package.dsv'
+[149.025s] INFO:colcon.colcon_core.shell:Creating package script '/opt/avoidance_tools/install/garage_utils/share/garage_utils/package.sh'
+[149.025s] INFO:colcon.colcon_core.shell:Creating package script '/opt/avoidance_tools/install/garage_utils/share/garage_utils/package.bash'
+[149.025s] INFO:colcon.colcon_core.shell:Creating package script '/opt/avoidance_tools/install/garage_utils/share/garage_utils/package.zsh'
+[149.025s] Level 1:colcon.colcon_core.environment:create_file_with_runtime_dependencies(/opt/avoidance_tools/install/garage_utils/share/colcon-core/packages/garage_utils)
+[149.061s] Level 1:colcon.colcon_core.environment:create_environment_scripts_only(garage_utils)
+[149.061s] Level 1:colcon.colcon_core.environment:checking '/opt/avoidance_tools/install/garage_utils' for CMake module files
+[149.062s] Level 1:colcon.colcon_core.environment:checking '/opt/avoidance_tools/install/garage_utils' for CMake config files
+[149.062s] Level 1:colcon.colcon_core.shell:create_environment_hook('garage_utils', 'cmake_prefix_path')
+[149.062s] INFO:colcon.colcon_core.shell:Creating environment hook '/opt/avoidance_tools/install/garage_utils/share/garage_utils/hook/cmake_prefix_path.ps1'
+[149.062s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/opt/avoidance_tools/install/garage_utils/share/garage_utils/hook/cmake_prefix_path.dsv'
+[149.062s] INFO:colcon.colcon_core.shell:Creating environment hook '/opt/avoidance_tools/install/garage_utils/share/garage_utils/hook/cmake_prefix_path.sh'
+[149.063s] Level 1:colcon.colcon_core.environment:checking '/opt/avoidance_tools/install/garage_utils/lib'
+[149.063s] Level 1:colcon.colcon_core.shell:create_environment_hook('garage_utils', 'ld_library_path_lib')
+[149.063s] INFO:colcon.colcon_core.shell:Creating environment hook '/opt/avoidance_tools/install/garage_utils/share/garage_utils/hook/ld_library_path_lib.ps1'
+[149.063s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/opt/avoidance_tools/install/garage_utils/share/garage_utils/hook/ld_library_path_lib.dsv'
+[149.063s] INFO:colcon.colcon_core.shell:Creating environment hook '/opt/avoidance_tools/install/garage_utils/share/garage_utils/hook/ld_library_path_lib.sh'
+[149.063s] Level 1:colcon.colcon_core.environment:checking '/opt/avoidance_tools/install/garage_utils/bin'
+[149.063s] Level 1:colcon.colcon_core.shell:create_environment_hook('garage_utils', 'path')
+[149.064s] INFO:colcon.colcon_core.shell:Creating environment hook '/opt/avoidance_tools/install/garage_utils/share/garage_utils/hook/path.ps1'
+[149.064s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/opt/avoidance_tools/install/garage_utils/share/garage_utils/hook/path.dsv'
+[149.064s] INFO:colcon.colcon_core.shell:Creating environment hook '/opt/avoidance_tools/install/garage_utils/share/garage_utils/hook/path.sh'
+[149.064s] Level 1:colcon.colcon_core.environment:checking '/opt/avoidance_tools/install/garage_utils/lib/pkgconfig/garage_utils.pc'
+[149.064s] Level 1:colcon.colcon_core.environment:checking '/opt/avoidance_tools/install/garage_utils/lib/python3.10/site-packages'
+[149.064s] Level 1:colcon.colcon_core.environment:checking '/opt/avoidance_tools/install/garage_utils/bin'
+[149.064s] Level 1:colcon.colcon_core.shell:create_environment_hook('garage_utils', 'pythonscriptspath')
+[149.064s] INFO:colcon.colcon_core.shell:Creating environment hook '/opt/avoidance_tools/install/garage_utils/share/garage_utils/hook/pythonscriptspath.ps1'
+[149.065s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/opt/avoidance_tools/install/garage_utils/share/garage_utils/hook/pythonscriptspath.dsv'
+[149.065s] INFO:colcon.colcon_core.shell:Creating environment hook '/opt/avoidance_tools/install/garage_utils/share/garage_utils/hook/pythonscriptspath.sh'
+[149.065s] INFO:colcon.colcon_core.shell:Creating package script '/opt/avoidance_tools/install/garage_utils/share/garage_utils/package.ps1'
+[149.065s] INFO:colcon.colcon_core.shell:Creating package descriptor '/opt/avoidance_tools/install/garage_utils/share/garage_utils/package.dsv'
+[149.066s] INFO:colcon.colcon_core.shell:Creating package script '/opt/avoidance_tools/install/garage_utils/share/garage_utils/package.sh'
+[149.066s] INFO:colcon.colcon_core.shell:Creating package script '/opt/avoidance_tools/install/garage_utils/share/garage_utils/package.bash'
+[149.066s] INFO:colcon.colcon_core.shell:Creating package script '/opt/avoidance_tools/install/garage_utils/share/garage_utils/package.zsh'
+[149.066s] Level 1:colcon.colcon_core.environment:create_file_with_runtime_dependencies(/opt/avoidance_tools/install/garage_utils/share/colcon-core/packages/garage_utils)
+[149.066s] INFO:colcon.colcon_ros.task.ament_cmake.build:Building ROS package in '/opt/avoidance_tools/src/robot_avoidance' with build type 'ament_cmake'
+[149.066s] INFO:colcon.colcon_cmake.task.cmake.build:Building CMake package in '/opt/avoidance_tools/src/robot_avoidance'
+[149.067s] INFO:colcon.colcon_core.shell:Skip shell extension 'powershell' for command environment: Not usable outside of PowerShell
+[149.067s] DEBUG:colcon.colcon_core.shell:Skip shell extension 'dsv' for command environment
+[149.078s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoking command in '/opt/avoidance_tools/build/robot_avoidance': AMENT_PREFIX_PATH=/opt/avoidance_tools/install/garage_road_model:/opt/avoidance_tools/install/garage_utils_msgs:/opt/avoidance_tools/install/capella_ros_service_interfaces:/opt/avoidance_tools/install/capella_ros_msg:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/opt/avoidance_tools/install/garage_road_model:/opt/avoidance_tools/install/garage_utils_msgs:/opt/avoidance_tools/install/capella_ros_service_interfaces:/opt/avoidance_tools/install/capella_ros_msg:/opt/ros/humble:${CMAKE_PREFIX_PATH} LD_LIBRARY_PATH=/opt/avoidance_tools/install/garage_road_model/lib:/opt/avoidance_tools/install/garage_utils_msgs/lib:/opt/avoidance_tools/install/capella_ros_service_interfaces/lib:/opt/avoidance_tools/install/capella_ros_msg/lib:${LD_LIBRARY_PATH} PYTHONPATH=/opt/avoidance_tools/install/garage_road_model/local/lib/python3.10/dist-packages:/opt/avoidance_tools/install/garage_utils_msgs/local/lib/python3.10/dist-packages:/opt/avoidance_tools/install/capella_ros_service_interfaces/local/lib/python3.10/dist-packages:/opt/avoidance_tools/install/capella_ros_msg/local/lib/python3.10/dist-packages:${PYTHONPATH} /usr/bin/cmake /opt/avoidance_tools/src/robot_avoidance -DBUILD_TESTING=OFF -DCMAKE_BUILD_TYPE=Release -DCMAKE_INSTALL_PREFIX=/opt/avoidance_tools/install/robot_avoidance
+[150.034s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoked command in '/opt/avoidance_tools/build/robot_avoidance' returned '0': AMENT_PREFIX_PATH=/opt/avoidance_tools/install/garage_road_model:/opt/avoidance_tools/install/garage_utils_msgs:/opt/avoidance_tools/install/capella_ros_service_interfaces:/opt/avoidance_tools/install/capella_ros_msg:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/opt/avoidance_tools/install/garage_road_model:/opt/avoidance_tools/install/garage_utils_msgs:/opt/avoidance_tools/install/capella_ros_service_interfaces:/opt/avoidance_tools/install/capella_ros_msg:/opt/ros/humble:${CMAKE_PREFIX_PATH} LD_LIBRARY_PATH=/opt/avoidance_tools/install/garage_road_model/lib:/opt/avoidance_tools/install/garage_utils_msgs/lib:/opt/avoidance_tools/install/capella_ros_service_interfaces/lib:/opt/avoidance_tools/install/capella_ros_msg/lib:${LD_LIBRARY_PATH} PYTHONPATH=/opt/avoidance_tools/install/garage_road_model/local/lib/python3.10/dist-packages:/opt/avoidance_tools/install/garage_utils_msgs/local/lib/python3.10/dist-packages:/opt/avoidance_tools/install/capella_ros_service_interfaces/local/lib/python3.10/dist-packages:/opt/avoidance_tools/install/capella_ros_msg/local/lib/python3.10/dist-packages:${PYTHONPATH} /usr/bin/cmake /opt/avoidance_tools/src/robot_avoidance -DBUILD_TESTING=OFF -DCMAKE_BUILD_TYPE=Release -DCMAKE_INSTALL_PREFIX=/opt/avoidance_tools/install/robot_avoidance
+[150.035s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoking command in '/opt/avoidance_tools/build/robot_avoidance': AMENT_PREFIX_PATH=/opt/avoidance_tools/install/garage_road_model:/opt/avoidance_tools/install/garage_utils_msgs:/opt/avoidance_tools/install/capella_ros_service_interfaces:/opt/avoidance_tools/install/capella_ros_msg:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/opt/avoidance_tools/install/garage_road_model:/opt/avoidance_tools/install/garage_utils_msgs:/opt/avoidance_tools/install/capella_ros_service_interfaces:/opt/avoidance_tools/install/capella_ros_msg:/opt/ros/humble:${CMAKE_PREFIX_PATH} LD_LIBRARY_PATH=/opt/avoidance_tools/install/garage_road_model/lib:/opt/avoidance_tools/install/garage_utils_msgs/lib:/opt/avoidance_tools/install/capella_ros_service_interfaces/lib:/opt/avoidance_tools/install/capella_ros_msg/lib:${LD_LIBRARY_PATH} PYTHONPATH=/opt/avoidance_tools/install/garage_road_model/local/lib/python3.10/dist-packages:/opt/avoidance_tools/install/garage_utils_msgs/local/lib/python3.10/dist-packages:/opt/avoidance_tools/install/capella_ros_service_interfaces/local/lib/python3.10/dist-packages:/opt/avoidance_tools/install/capella_ros_msg/local/lib/python3.10/dist-packages:${PYTHONPATH} /usr/bin/cmake --build /opt/avoidance_tools/build/robot_avoidance
+[153.307s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoked command in '/opt/avoidance_tools/build/garage_navigator' returned '0': AMENT_PREFIX_PATH=/opt/avoidance_tools/install/garage_behavior_tree:/opt/avoidance_tools/install/garage_utils_msgs:/opt/avoidance_tools/install/capella_ros_msg:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/opt/avoidance_tools/install/garage_behavior_tree:/opt/avoidance_tools/install/garage_utils_msgs:/opt/avoidance_tools/install/capella_ros_msg:/opt/ros/humble:${CMAKE_PREFIX_PATH} LD_LIBRARY_PATH=/opt/avoidance_tools/install/garage_behavior_tree/lib:/opt/avoidance_tools/install/garage_utils_msgs/lib:/opt/avoidance_tools/install/capella_ros_msg/lib:${LD_LIBRARY_PATH} PYTHONPATH=/opt/avoidance_tools/install/garage_utils_msgs/local/lib/python3.10/dist-packages:/opt/avoidance_tools/install/capella_ros_msg/local/lib/python3.10/dist-packages:${PYTHONPATH} /usr/bin/cmake --build /opt/avoidance_tools/build/garage_navigator
+[153.335s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoking command in '/opt/avoidance_tools/build/garage_navigator': AMENT_PREFIX_PATH=/opt/avoidance_tools/install/garage_behavior_tree:/opt/avoidance_tools/install/garage_utils_msgs:/opt/avoidance_tools/install/capella_ros_msg:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/opt/avoidance_tools/install/garage_behavior_tree:/opt/avoidance_tools/install/garage_utils_msgs:/opt/avoidance_tools/install/capella_ros_msg:/opt/ros/humble:${CMAKE_PREFIX_PATH} LD_LIBRARY_PATH=/opt/avoidance_tools/install/garage_behavior_tree/lib:/opt/avoidance_tools/install/garage_utils_msgs/lib:/opt/avoidance_tools/install/capella_ros_msg/lib:${LD_LIBRARY_PATH} PYTHONPATH=/opt/avoidance_tools/install/garage_utils_msgs/local/lib/python3.10/dist-packages:/opt/avoidance_tools/install/capella_ros_msg/local/lib/python3.10/dist-packages:${PYTHONPATH} /usr/bin/cmake --install /opt/avoidance_tools/build/garage_navigator
+[153.351s] Level 1:colcon.colcon_core.environment:create_environment_scripts_only(garage_navigator)
+[153.351s] Level 1:colcon.colcon_core.environment:checking '/opt/avoidance_tools/install/garage_navigator' for CMake module files
+[153.352s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoked command in '/opt/avoidance_tools/build/garage_navigator' returned '0': AMENT_PREFIX_PATH=/opt/avoidance_tools/install/garage_behavior_tree:/opt/avoidance_tools/install/garage_utils_msgs:/opt/avoidance_tools/install/capella_ros_msg:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/opt/avoidance_tools/install/garage_behavior_tree:/opt/avoidance_tools/install/garage_utils_msgs:/opt/avoidance_tools/install/capella_ros_msg:/opt/ros/humble:${CMAKE_PREFIX_PATH} LD_LIBRARY_PATH=/opt/avoidance_tools/install/garage_behavior_tree/lib:/opt/avoidance_tools/install/garage_utils_msgs/lib:/opt/avoidance_tools/install/capella_ros_msg/lib:${LD_LIBRARY_PATH} PYTHONPATH=/opt/avoidance_tools/install/garage_utils_msgs/local/lib/python3.10/dist-packages:/opt/avoidance_tools/install/capella_ros_msg/local/lib/python3.10/dist-packages:${PYTHONPATH} /usr/bin/cmake --install /opt/avoidance_tools/build/garage_navigator
+[153.352s] Level 1:colcon.colcon_core.environment:checking '/opt/avoidance_tools/install/garage_navigator' for CMake config files
+[153.352s] Level 1:colcon.colcon_core.shell:create_environment_hook('garage_navigator', 'cmake_prefix_path')
+[153.352s] INFO:colcon.colcon_core.shell:Creating environment hook '/opt/avoidance_tools/install/garage_navigator/share/garage_navigator/hook/cmake_prefix_path.ps1'
+[153.352s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/opt/avoidance_tools/install/garage_navigator/share/garage_navigator/hook/cmake_prefix_path.dsv'
+[153.353s] INFO:colcon.colcon_core.shell:Creating environment hook '/opt/avoidance_tools/install/garage_navigator/share/garage_navigator/hook/cmake_prefix_path.sh'
+[153.353s] Level 1:colcon.colcon_core.environment:checking '/opt/avoidance_tools/install/garage_navigator/lib'
+[153.353s] Level 1:colcon.colcon_core.shell:create_environment_hook('garage_navigator', 'ld_library_path_lib')
+[153.353s] INFO:colcon.colcon_core.shell:Creating environment hook '/opt/avoidance_tools/install/garage_navigator/share/garage_navigator/hook/ld_library_path_lib.ps1'
+[153.353s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/opt/avoidance_tools/install/garage_navigator/share/garage_navigator/hook/ld_library_path_lib.dsv'
+[153.353s] INFO:colcon.colcon_core.shell:Creating environment hook '/opt/avoidance_tools/install/garage_navigator/share/garage_navigator/hook/ld_library_path_lib.sh'
+[153.354s] Level 1:colcon.colcon_core.environment:checking '/opt/avoidance_tools/install/garage_navigator/bin'
+[153.354s] Level 1:colcon.colcon_core.environment:checking '/opt/avoidance_tools/install/garage_navigator/lib/pkgconfig/garage_navigator.pc'
+[153.354s] Level 1:colcon.colcon_core.environment:checking '/opt/avoidance_tools/install/garage_navigator/lib/python3.10/site-packages'
+[153.354s] Level 1:colcon.colcon_core.environment:checking '/opt/avoidance_tools/install/garage_navigator/bin'
+[153.354s] INFO:colcon.colcon_core.shell:Creating package script '/opt/avoidance_tools/install/garage_navigator/share/garage_navigator/package.ps1'
+[153.354s] INFO:colcon.colcon_core.shell:Creating package descriptor '/opt/avoidance_tools/install/garage_navigator/share/garage_navigator/package.dsv'
+[153.355s] INFO:colcon.colcon_core.shell:Creating package script '/opt/avoidance_tools/install/garage_navigator/share/garage_navigator/package.sh'
+[153.355s] INFO:colcon.colcon_core.shell:Creating package script '/opt/avoidance_tools/install/garage_navigator/share/garage_navigator/package.bash'
+[153.355s] INFO:colcon.colcon_core.shell:Creating package script '/opt/avoidance_tools/install/garage_navigator/share/garage_navigator/package.zsh'
+[153.355s] Level 1:colcon.colcon_core.environment:create_file_with_runtime_dependencies(/opt/avoidance_tools/install/garage_navigator/share/colcon-core/packages/garage_navigator)
+[153.383s] Level 1:colcon.colcon_core.environment:create_environment_scripts_only(garage_navigator)
+[153.384s] Level 1:colcon.colcon_core.environment:checking '/opt/avoidance_tools/install/garage_navigator' for CMake module files
+[153.384s] Level 1:colcon.colcon_core.environment:checking '/opt/avoidance_tools/install/garage_navigator' for CMake config files
+[153.384s] Level 1:colcon.colcon_core.shell:create_environment_hook('garage_navigator', 'cmake_prefix_path')
+[153.384s] INFO:colcon.colcon_core.shell:Creating environment hook '/opt/avoidance_tools/install/garage_navigator/share/garage_navigator/hook/cmake_prefix_path.ps1'
+[153.384s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/opt/avoidance_tools/install/garage_navigator/share/garage_navigator/hook/cmake_prefix_path.dsv'
+[153.384s] INFO:colcon.colcon_core.shell:Creating environment hook '/opt/avoidance_tools/install/garage_navigator/share/garage_navigator/hook/cmake_prefix_path.sh'
+[153.385s] Level 1:colcon.colcon_core.environment:checking '/opt/avoidance_tools/install/garage_navigator/lib'
+[153.385s] Level 1:colcon.colcon_core.shell:create_environment_hook('garage_navigator', 'ld_library_path_lib')
+[153.385s] INFO:colcon.colcon_core.shell:Creating environment hook '/opt/avoidance_tools/install/garage_navigator/share/garage_navigator/hook/ld_library_path_lib.ps1'
+[153.385s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/opt/avoidance_tools/install/garage_navigator/share/garage_navigator/hook/ld_library_path_lib.dsv'
+[153.385s] INFO:colcon.colcon_core.shell:Creating environment hook '/opt/avoidance_tools/install/garage_navigator/share/garage_navigator/hook/ld_library_path_lib.sh'
+[153.385s] Level 1:colcon.colcon_core.environment:checking '/opt/avoidance_tools/install/garage_navigator/bin'
+[153.385s] Level 1:colcon.colcon_core.environment:checking '/opt/avoidance_tools/install/garage_navigator/lib/pkgconfig/garage_navigator.pc'
+[153.385s] Level 1:colcon.colcon_core.environment:checking '/opt/avoidance_tools/install/garage_navigator/lib/python3.10/site-packages'
+[153.386s] Level 1:colcon.colcon_core.environment:checking '/opt/avoidance_tools/install/garage_navigator/bin'
+[153.386s] INFO:colcon.colcon_core.shell:Creating package script '/opt/avoidance_tools/install/garage_navigator/share/garage_navigator/package.ps1'
+[153.386s] INFO:colcon.colcon_core.shell:Creating package descriptor '/opt/avoidance_tools/install/garage_navigator/share/garage_navigator/package.dsv'
+[153.386s] INFO:colcon.colcon_core.shell:Creating package script '/opt/avoidance_tools/install/garage_navigator/share/garage_navigator/package.sh'
+[153.386s] INFO:colcon.colcon_core.shell:Creating package script '/opt/avoidance_tools/install/garage_navigator/share/garage_navigator/package.bash'
+[153.387s] INFO:colcon.colcon_core.shell:Creating package script '/opt/avoidance_tools/install/garage_navigator/share/garage_navigator/package.zsh'
+[153.387s] Level 1:colcon.colcon_core.environment:create_file_with_runtime_dependencies(/opt/avoidance_tools/install/garage_navigator/share/colcon-core/packages/garage_navigator)
+[170.364s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoked command in '/opt/avoidance_tools/build/robot_avoidance' returned '0': AMENT_PREFIX_PATH=/opt/avoidance_tools/install/garage_road_model:/opt/avoidance_tools/install/garage_utils_msgs:/opt/avoidance_tools/install/capella_ros_service_interfaces:/opt/avoidance_tools/install/capella_ros_msg:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/opt/avoidance_tools/install/garage_road_model:/opt/avoidance_tools/install/garage_utils_msgs:/opt/avoidance_tools/install/capella_ros_service_interfaces:/opt/avoidance_tools/install/capella_ros_msg:/opt/ros/humble:${CMAKE_PREFIX_PATH} LD_LIBRARY_PATH=/opt/avoidance_tools/install/garage_road_model/lib:/opt/avoidance_tools/install/garage_utils_msgs/lib:/opt/avoidance_tools/install/capella_ros_service_interfaces/lib:/opt/avoidance_tools/install/capella_ros_msg/lib:${LD_LIBRARY_PATH} PYTHONPATH=/opt/avoidance_tools/install/garage_road_model/local/lib/python3.10/dist-packages:/opt/avoidance_tools/install/garage_utils_msgs/local/lib/python3.10/dist-packages:/opt/avoidance_tools/install/capella_ros_service_interfaces/local/lib/python3.10/dist-packages:/opt/avoidance_tools/install/capella_ros_msg/local/lib/python3.10/dist-packages:${PYTHONPATH} /usr/bin/cmake --build /opt/avoidance_tools/build/robot_avoidance
+[170.386s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoking command in '/opt/avoidance_tools/build/robot_avoidance': AMENT_PREFIX_PATH=/opt/avoidance_tools/install/garage_road_model:/opt/avoidance_tools/install/garage_utils_msgs:/opt/avoidance_tools/install/capella_ros_service_interfaces:/opt/avoidance_tools/install/capella_ros_msg:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/opt/avoidance_tools/install/garage_road_model:/opt/avoidance_tools/install/garage_utils_msgs:/opt/avoidance_tools/install/capella_ros_service_interfaces:/opt/avoidance_tools/install/capella_ros_msg:/opt/ros/humble:${CMAKE_PREFIX_PATH} LD_LIBRARY_PATH=/opt/avoidance_tools/install/garage_road_model/lib:/opt/avoidance_tools/install/garage_utils_msgs/lib:/opt/avoidance_tools/install/capella_ros_service_interfaces/lib:/opt/avoidance_tools/install/capella_ros_msg/lib:${LD_LIBRARY_PATH} PYTHONPATH=/opt/avoidance_tools/install/garage_road_model/local/lib/python3.10/dist-packages:/opt/avoidance_tools/install/garage_utils_msgs/local/lib/python3.10/dist-packages:/opt/avoidance_tools/install/capella_ros_service_interfaces/local/lib/python3.10/dist-packages:/opt/avoidance_tools/install/capella_ros_msg/local/lib/python3.10/dist-packages:${PYTHONPATH} /usr/bin/cmake --install /opt/avoidance_tools/build/robot_avoidance
+[170.397s] Level 1:colcon.colcon_core.environment:create_environment_scripts_only(robot_avoidance)
+[170.397s] Level 1:colcon.colcon_core.environment:checking '/opt/avoidance_tools/install/robot_avoidance' for CMake module files
+[170.397s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoked command in '/opt/avoidance_tools/build/robot_avoidance' returned '0': AMENT_PREFIX_PATH=/opt/avoidance_tools/install/garage_road_model:/opt/avoidance_tools/install/garage_utils_msgs:/opt/avoidance_tools/install/capella_ros_service_interfaces:/opt/avoidance_tools/install/capella_ros_msg:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/opt/avoidance_tools/install/garage_road_model:/opt/avoidance_tools/install/garage_utils_msgs:/opt/avoidance_tools/install/capella_ros_service_interfaces:/opt/avoidance_tools/install/capella_ros_msg:/opt/ros/humble:${CMAKE_PREFIX_PATH} LD_LIBRARY_PATH=/opt/avoidance_tools/install/garage_road_model/lib:/opt/avoidance_tools/install/garage_utils_msgs/lib:/opt/avoidance_tools/install/capella_ros_service_interfaces/lib:/opt/avoidance_tools/install/capella_ros_msg/lib:${LD_LIBRARY_PATH} PYTHONPATH=/opt/avoidance_tools/install/garage_road_model/local/lib/python3.10/dist-packages:/opt/avoidance_tools/install/garage_utils_msgs/local/lib/python3.10/dist-packages:/opt/avoidance_tools/install/capella_ros_service_interfaces/local/lib/python3.10/dist-packages:/opt/avoidance_tools/install/capella_ros_msg/local/lib/python3.10/dist-packages:${PYTHONPATH} /usr/bin/cmake --install /opt/avoidance_tools/build/robot_avoidance
+[170.398s] Level 1:colcon.colcon_core.environment:checking '/opt/avoidance_tools/install/robot_avoidance' for CMake config files
+[170.398s] Level 1:colcon.colcon_core.shell:create_environment_hook('robot_avoidance', 'cmake_prefix_path')
+[170.398s] INFO:colcon.colcon_core.shell:Creating environment hook '/opt/avoidance_tools/install/robot_avoidance/share/robot_avoidance/hook/cmake_prefix_path.ps1'
+[170.398s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/opt/avoidance_tools/install/robot_avoidance/share/robot_avoidance/hook/cmake_prefix_path.dsv'
+[170.398s] INFO:colcon.colcon_core.shell:Creating environment hook '/opt/avoidance_tools/install/robot_avoidance/share/robot_avoidance/hook/cmake_prefix_path.sh'
+[170.399s] Level 1:colcon.colcon_core.environment:checking '/opt/avoidance_tools/install/robot_avoidance/lib'
+[170.399s] Level 1:colcon.colcon_core.environment:checking '/opt/avoidance_tools/install/robot_avoidance/bin'
+[170.399s] Level 1:colcon.colcon_core.environment:checking '/opt/avoidance_tools/install/robot_avoidance/lib/pkgconfig/robot_avoidance.pc'
+[170.399s] Level 1:colcon.colcon_core.environment:checking '/opt/avoidance_tools/install/robot_avoidance/lib/python3.10/site-packages'
+[170.399s] Level 1:colcon.colcon_core.environment:checking '/opt/avoidance_tools/install/robot_avoidance/bin'
+[170.399s] INFO:colcon.colcon_core.shell:Creating package script '/opt/avoidance_tools/install/robot_avoidance/share/robot_avoidance/package.ps1'
+[170.399s] INFO:colcon.colcon_core.shell:Creating package descriptor '/opt/avoidance_tools/install/robot_avoidance/share/robot_avoidance/package.dsv'
+[170.400s] INFO:colcon.colcon_core.shell:Creating package script '/opt/avoidance_tools/install/robot_avoidance/share/robot_avoidance/package.sh'
+[170.400s] INFO:colcon.colcon_core.shell:Creating package script '/opt/avoidance_tools/install/robot_avoidance/share/robot_avoidance/package.bash'
+[170.400s] INFO:colcon.colcon_core.shell:Creating package script '/opt/avoidance_tools/install/robot_avoidance/share/robot_avoidance/package.zsh'
+[170.400s] Level 1:colcon.colcon_core.environment:create_file_with_runtime_dependencies(/opt/avoidance_tools/install/robot_avoidance/share/colcon-core/packages/robot_avoidance)
+[170.423s] Level 1:colcon.colcon_core.environment:create_environment_scripts_only(robot_avoidance)
+[170.423s] Level 1:colcon.colcon_core.environment:checking '/opt/avoidance_tools/install/robot_avoidance' for CMake module files
+[170.423s] Level 1:colcon.colcon_core.environment:checking '/opt/avoidance_tools/install/robot_avoidance' for CMake config files
+[170.423s] Level 1:colcon.colcon_core.shell:create_environment_hook('robot_avoidance', 'cmake_prefix_path')
+[170.423s] INFO:colcon.colcon_core.shell:Creating environment hook '/opt/avoidance_tools/install/robot_avoidance/share/robot_avoidance/hook/cmake_prefix_path.ps1'
+[170.424s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/opt/avoidance_tools/install/robot_avoidance/share/robot_avoidance/hook/cmake_prefix_path.dsv'
+[170.424s] INFO:colcon.colcon_core.shell:Creating environment hook '/opt/avoidance_tools/install/robot_avoidance/share/robot_avoidance/hook/cmake_prefix_path.sh'
+[170.424s] Level 1:colcon.colcon_core.environment:checking '/opt/avoidance_tools/install/robot_avoidance/lib'
+[170.424s] Level 1:colcon.colcon_core.environment:checking '/opt/avoidance_tools/install/robot_avoidance/bin'
+[170.424s] Level 1:colcon.colcon_core.environment:checking '/opt/avoidance_tools/install/robot_avoidance/lib/pkgconfig/robot_avoidance.pc'
+[170.424s] Level 1:colcon.colcon_core.environment:checking '/opt/avoidance_tools/install/robot_avoidance/lib/python3.10/site-packages'
+[170.424s] Level 1:colcon.colcon_core.environment:checking '/opt/avoidance_tools/install/robot_avoidance/bin'
+[170.424s] INFO:colcon.colcon_core.shell:Creating package script '/opt/avoidance_tools/install/robot_avoidance/share/robot_avoidance/package.ps1'
+[170.425s] INFO:colcon.colcon_core.shell:Creating package descriptor '/opt/avoidance_tools/install/robot_avoidance/share/robot_avoidance/package.dsv'
+[170.425s] INFO:colcon.colcon_core.shell:Creating package script '/opt/avoidance_tools/install/robot_avoidance/share/robot_avoidance/package.sh'
+[170.425s] INFO:colcon.colcon_core.shell:Creating package script '/opt/avoidance_tools/install/robot_avoidance/share/robot_avoidance/package.bash'
+[170.425s] INFO:colcon.colcon_core.shell:Creating package script '/opt/avoidance_tools/install/robot_avoidance/share/robot_avoidance/package.zsh'
+[170.425s] Level 1:colcon.colcon_core.environment:create_file_with_runtime_dependencies(/opt/avoidance_tools/install/robot_avoidance/share/colcon-core/packages/robot_avoidance)
+[170.426s] DEBUG:colcon.colcon_parallel_executor.executor.parallel:closing loop
+[170.426s] DEBUG:colcon.colcon_parallel_executor.executor.parallel:loop closed
+[170.426s] DEBUG:colcon.colcon_parallel_executor.executor.parallel:run_until_complete finished with '0'
+[170.426s] DEBUG:colcon.colcon_core.event_reactor:joining thread
+[170.435s] INFO:colcon.colcon_core.plugin_system:Skipping extension 'colcon_notification.desktop_notification.notify_send': Could not find 'notify-send'
+[170.435s] INFO:colcon.colcon_core.plugin_system:Skipping extension 'colcon_notification.desktop_notification.terminal_notifier': Not used on non-Darwin systems
+[170.435s] INFO:colcon.colcon_core.plugin_system:Skipping extension 'colcon_notification.desktop_notification.win32': Not used on non-Windows systems
+[170.435s] INFO:colcon.colcon_notification.desktop_notification:Sending desktop notification using 'notify2'
+[170.437s] DEBUG:colcon.colcon_notification.desktop_notification.notify2:Failed to initialize notify2: org.freedesktop.DBus.Error.Spawn.ExecFailed: /usr/bin/dbus-launch terminated abnormally without any error message
+[170.437s] DEBUG:colcon.colcon_core.event_reactor:joined thread
+[170.437s] INFO:colcon.colcon_core.shell:Creating prefix script '/opt/avoidance_tools/install/local_setup.ps1'
+[170.438s] INFO:colcon.colcon_core.shell:Creating prefix util module '/opt/avoidance_tools/install/_local_setup_util_ps1.py'
+[170.439s] INFO:colcon.colcon_core.shell:Creating prefix chain script '/opt/avoidance_tools/install/setup.ps1'
+[170.440s] INFO:colcon.colcon_core.shell:Creating prefix script '/opt/avoidance_tools/install/local_setup.sh'
+[170.441s] INFO:colcon.colcon_core.shell:Creating prefix util module '/opt/avoidance_tools/install/_local_setup_util_sh.py'
+[170.441s] INFO:colcon.colcon_core.shell:Creating prefix chain script '/opt/avoidance_tools/install/setup.sh'
+[170.442s] INFO:colcon.colcon_core.shell:Creating prefix script '/opt/avoidance_tools/install/local_setup.bash'
+[170.442s] INFO:colcon.colcon_core.shell:Creating prefix chain script '/opt/avoidance_tools/install/setup.bash'
+[170.443s] INFO:colcon.colcon_core.shell:Creating prefix script '/opt/avoidance_tools/install/local_setup.zsh'
+[170.444s] INFO:colcon.colcon_core.shell:Creating prefix chain script '/opt/avoidance_tools/install/setup.zsh'

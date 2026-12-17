@@ -1,0 +1,182 @@
+[INFO] [1797440316.957896166] [bt_navigator]: 
+	bt_navigator lifecycle node launched. 
+	Waiting on external lifecycle transitions to activate
+	See https://design.ros2.org/articles/node_lifecycle.html for more information.
+[INFO] [1797440316.958009135] [bt_navigator]: Creating
+[INFO] [1797440319.397190512] [bt_navigator]: Configuring
+[INFO] [1797440320.414075360] [bt_navigator]: Activating
+[INFO] [1797440320.466632132] [bt_navigator]: Creating bond (bt_navigator) to lifecycle manager.
+[INFO] [1797440330.434947661] [bt_navigator]: Begin navigating from current location through 67 poses to (-19.46, -40.96)
+[INFO] [1797440330.435042257] [bt_navigator]: Mission generation id=1: cleared stale path until planner completes
+[INFO] [1797440330.435394389] [bt_navigator_navigate_through_poses_rclcpp_node]: IsMoving: not moving (rolling ratio below threshold), ratio=0.00 (0/250), start rearm for 5.00 s
+[INFO] [1797440330.436179652] [bt_navigator_navigate_through_poses_rclcpp_node]: RemovePassedGoals: odom vx=0.0000 m/s
+[INFO] [1797440330.436216030] [bt_navigator_navigate_through_poses_rclcpp_node]: RemovePassedGoals: mission changed (tail_fp=b0988555d0383073), reload queue size=67
+[INFO] [1797440330.436267807] [bt_navigator_navigate_through_poses_rclcpp_node]: RemovePassedGoals: enable_backward=false (forward)
+[INFO] [1797440330.436349764] [bt_navigator_navigate_through_poses_rclcpp_node]: RemovePassedGoals: init gpp window z=[0,66] mission_goals=67
+[INFO] [1797440330.436376007] [bt_navigator_navigate_through_poses_rclcpp_node]: RemovePassedGoals: terminal goal z=66 entered gpp window, freeze stamps
+[INFO] [1797440331.535393261] [bt_navigator_navigate_through_poses_rclcpp_node]: IsMoving: rearm 1.10/5.00 s, ratio=0.00 (0/55), hold SUCCESS until window completes
+[INFO] [1797440332.235513272] [bt_navigator_navigate_through_poses_rclcpp_node]: RemovePassedGoals: teb plan received, poses=1340 length=132.678 m
+[INFO] [1797440332.635491510] [bt_navigator_navigate_through_poses_rclcpp_node]: IsMoving: motion resumed during rearm, ratio=0.22 (24/110), back to rolling check
+[INFO] [1797440334.635507038] [bt_navigator_navigate_through_poses_rclcpp_node]: RemovePassedGoals: radius/behind/yaw pass, record index=0
+[INFO] [1797440335.835474140] [bt_navigator_navigate_through_poses_rclcpp_node]: RemovePassedGoals: odom vx=1.0000 m/s
+[INFO] [1797440336.435512955] [bt_navigator_navigate_through_poses_rclcpp_node]: RemovePassedGoals: radius/behind/yaw pass, record index=1
+[INFO] [1797440337.635468131] [bt_navigator_navigate_through_poses_rclcpp_node]: RemovePassedGoals: teb plan received, poses=1297 length=128.409 m
+[INFO] [1797440338.235543682] [bt_navigator_navigate_through_poses_rclcpp_node]: RemovePassedGoals: radius/behind/yaw pass, record index=2
+[INFO] [1797440340.535581384] [bt_navigator]: Navigate through poses completed with status 2, publishing empty mission_poses
+[INFO] [1797440340.535651049] [bt_navigator]: Goal canceled
+[INFO] [1797440340.535662711] [bt_navigator]: [navigate_through_poses] [ActionServer] Client requested to cancel the goal. Cancelling.
+[INFO] [1797440386.118805622] [bt_navigator]: Begin navigating from current location through 63 poses to (-19.46, -40.96)
+[INFO] [1797440386.118877830] [bt_navigator]: Mission generation id=2: cleared stale path until planner completes
+[INFO] [1797440386.119040954] [bt_navigator_navigate_through_poses_rclcpp_node]: IsMoving: not moving (rolling ratio below threshold), ratio=0.00 (0/250), start rearm for 5.00 s
+[INFO] [1797440386.119851996] [bt_navigator_navigate_through_poses_rclcpp_node]: RemovePassedGoals: teb plan received, poses=1268 length=125.524 m
+[INFO] [1797440386.119897976] [bt_navigator_navigate_through_poses_rclcpp_node]: RemovePassedGoals: odom vx=0.0000 m/s
+[INFO] [1797440386.119911820] [bt_navigator_navigate_through_poses_rclcpp_node]: RemovePassedGoals: mission changed (tail_fp=4cbb25e9a534bd08), reload queue size=63
+[INFO] [1797440386.119971623] [bt_navigator_navigate_through_poses_rclcpp_node]: RemovePassedGoals: init gpp window z=[0,62] mission_goals=63
+[INFO] [1797440386.119987480] [bt_navigator_navigate_through_poses_rclcpp_node]: RemovePassedGoals: terminal goal z=62 entered gpp window, freeze stamps
+[INFO] [1797440386.319158396] [bt_navigator_navigate_through_poses_rclcpp_node]: GloballyUpdatedGoalCondition goal or goals changed
+[INFO] [1797440387.219128369] [bt_navigator_navigate_through_poses_rclcpp_node]: IsMoving: rearm 1.10/5.00 s, ratio=0.00 (0/55), hold SUCCESS until window completes
+[INFO] [1797440388.319164701] [bt_navigator_navigate_through_poses_rclcpp_node]: IsMoving: motion resumed during rearm, ratio=0.21 (23/110), back to rolling check
+[INFO] [1797440391.519259794] [bt_navigator_navigate_through_poses_rclcpp_node]: RemovePassedGoals: teb plan received, poses=1317 length=130.436 m
+[INFO] [1797440391.519304708] [bt_navigator_navigate_through_poses_rclcpp_node]: RemovePassedGoals: odom vx=1.0000 m/s
+[INFO] [1797440396.919216434] [bt_navigator_navigate_through_poses_rclcpp_node]: RemovePassedGoals: teb plan received, poses=1263 length=125.036 m
+[INFO] [1797440396.919265088] [bt_navigator_navigate_through_poses_rclcpp_node]: RemovePassedGoals: odom vx=1.0000 m/s
+[INFO] [1797440398.119445214] [bt_navigator_navigate_through_poses_rclcpp_node]: RemovePassedGoals: radius/behind/yaw pass, record index=0
+[INFO] [1797440400.519288465] [bt_navigator_navigate_through_poses_rclcpp_node]: RemovePassedGoals: radius/behind/yaw pass, record index=1
+[INFO] [1797440402.319239776] [bt_navigator_navigate_through_poses_rclcpp_node]: RemovePassedGoals: teb plan received, poses=1209 length=119.669 m
+[INFO] [1797440402.319287444] [bt_navigator_navigate_through_poses_rclcpp_node]: RemovePassedGoals: odom vx=1.0000 m/s
+[INFO] [1797440402.319320095] [bt_navigator_navigate_through_poses_rclcpp_node]: RemovePassedGoals: radius/behind/yaw pass, record index=2
+[INFO] [1797440404.119265014] [bt_navigator_navigate_through_poses_rclcpp_node]: RemovePassedGoals: radius/behind/yaw pass, record index=3
+[INFO] [1797440406.519295163] [bt_navigator_navigate_through_poses_rclcpp_node]: RemovePassedGoals: radius/behind/yaw pass, record index=4
+[INFO] [1797440407.719262647] [bt_navigator_navigate_through_poses_rclcpp_node]: RemovePassedGoals: teb plan received, poses=1154 length=114.215 m
+[INFO] [1797440407.719312553] [bt_navigator_navigate_through_poses_rclcpp_node]: RemovePassedGoals: odom vx=1.0000 m/s
+[INFO] [1797440408.319424363] [bt_navigator_navigate_through_poses_rclcpp_node]: RemovePassedGoals: radius/behind/yaw pass, record index=5
+[INFO] [1797440410.119290810] [bt_navigator_navigate_through_poses_rclcpp_node]: RemovePassedGoals: radius/behind/yaw pass, record index=6
+[INFO] [1797440412.519278319] [bt_navigator_navigate_through_poses_rclcpp_node]: RemovePassedGoals: radius/behind/yaw pass, record index=7
+[INFO] [1797440413.119253479] [bt_navigator_navigate_through_poses_rclcpp_node]: RemovePassedGoals: teb plan received, poses=1100 length=108.861 m
+[INFO] [1797440413.119302771] [bt_navigator_navigate_through_poses_rclcpp_node]: RemovePassedGoals: odom vx=1.0000 m/s
+[INFO] [1797440414.319270321] [bt_navigator_navigate_through_poses_rclcpp_node]: RemovePassedGoals: radius/behind/yaw pass, record index=8
+[INFO] [1797440416.119271972] [bt_navigator_navigate_through_poses_rclcpp_node]: RemovePassedGoals: radius/behind/yaw pass, record index=9
+[INFO] [1797440417.919278389] [bt_navigator_navigate_through_poses_rclcpp_node]: RemovePassedGoals: radius/behind/yaw pass, record index=10
+[INFO] [1797440418.519249476] [bt_navigator_navigate_through_poses_rclcpp_node]: RemovePassedGoals: teb plan received, poses=1045 length=103.391 m
+[INFO] [1797440418.519296183] [bt_navigator_navigate_through_poses_rclcpp_node]: RemovePassedGoals: odom vx=1.0000 m/s
+[INFO] [1797440420.319282512] [bt_navigator_navigate_through_poses_rclcpp_node]: RemovePassedGoals: radius/behind/yaw pass, record index=11
+[INFO] [1797440422.119304212] [bt_navigator_navigate_through_poses_rclcpp_node]: RemovePassedGoals: radius/behind/yaw pass, record index=12
+[INFO] [1797440422.119382530] [bt_navigator_navigate_through_poses_rclcpp_node]: RemovePassedGoals: advance gpp window, teb_len=99.822 m <= 100.000 m -> z=[13,62]
+[INFO] [1797440423.919225055] [bt_navigator_navigate_through_poses_rclcpp_node]: RemovePassedGoals: teb plan received, poses=991 length=98.037 m
+[INFO] [1797440423.919277071] [bt_navigator_navigate_through_poses_rclcpp_node]: RemovePassedGoals: odom vx=1.0000 m/s
+[INFO] [1797440423.919312609] [bt_navigator_navigate_through_poses_rclcpp_node]: RemovePassedGoals: radius/behind/yaw pass, record index=13
+[INFO] [1797440426.319270713] [bt_navigator_navigate_through_poses_rclcpp_node]: RemovePassedGoals: radius/behind/yaw pass, record index=14
+[INFO] [1797440427.519285114] [bt_navigator_navigate_through_poses_rclcpp_node]: RemovePassedGoals: advance gpp window, teb_len=94.467 m <= 100.000 m -> z=[15,62]
+[INFO] [1797440428.119258468] [bt_navigator_navigate_through_poses_rclcpp_node]: RemovePassedGoals: radius/behind/yaw pass, record index=15
+[INFO] [1797440429.319219079] [bt_navigator_navigate_through_poses_rclcpp_node]: RemovePassedGoals: teb plan received, poses=936 length=92.582 m
+[INFO] [1797440429.319266188] [bt_navigator_navigate_through_poses_rclcpp_node]: RemovePassedGoals: odom vx=1.0000 m/s
+[INFO] [1797440429.919260427] [bt_navigator_navigate_through_poses_rclcpp_node]: RemovePassedGoals: radius/behind/yaw pass, record index=16
+[INFO] [1797440432.319504766] [bt_navigator_navigate_through_poses_rclcpp_node]: RemovePassedGoals: radius/behind/yaw pass, record index=17
+[INFO] [1797440432.919298426] [bt_navigator_navigate_through_poses_rclcpp_node]: RemovePassedGoals: advance gpp window, teb_len=89.013 m <= 100.000 m -> z=[18,62]
+[INFO] [1797440434.119257559] [bt_navigator_navigate_through_poses_rclcpp_node]: RemovePassedGoals: radius/behind/yaw pass, record index=18
+[INFO] [1797440434.719229816] [bt_navigator_navigate_through_poses_rclcpp_node]: RemovePassedGoals: teb plan received, poses=882 length=87.213 m
+[INFO] [1797440434.719281357] [bt_navigator_navigate_through_poses_rclcpp_node]: RemovePassedGoals: odom vx=1.0000 m/s
+[INFO] [1797440435.919369767] [bt_navigator_navigate_through_poses_rclcpp_node]: RemovePassedGoals: radius/behind/yaw pass, record index=19
+[INFO] [1797440438.319280284] [bt_navigator_navigate_through_poses_rclcpp_node]: RemovePassedGoals: radius/behind/yaw pass, record index=20
+[INFO] [1797440438.319352788] [bt_navigator_navigate_through_poses_rclcpp_node]: RemovePassedGoals: advance gpp window, teb_len=83.643 m <= 100.000 m -> z=[21,62]
+[INFO] [1797440440.119250221] [bt_navigator_navigate_through_poses_rclcpp_node]: RemovePassedGoals: teb plan received, poses=828 length=81.858 m
+[INFO] [1797440440.119378467] [bt_navigator_navigate_through_poses_rclcpp_node]: RemovePassedGoals: odom vx=1.0000 m/s
+[INFO] [1797440440.119445893] [bt_navigator_navigate_through_poses_rclcpp_node]: RemovePassedGoals: radius/behind/yaw pass, record index=21
+[INFO] [1797440441.919259096] [bt_navigator_navigate_through_poses_rclcpp_node]: RemovePassedGoals: radius/behind/yaw pass, record index=22
+[INFO] [1797440443.719259316] [bt_navigator_navigate_through_poses_rclcpp_node]: RemovePassedGoals: radius/behind/yaw pass, record index=23
+[INFO] [1797440443.719330173] [bt_navigator_navigate_through_poses_rclcpp_node]: RemovePassedGoals: advance gpp window, teb_len=78.189 m <= 100.000 m -> z=[24,62]
+[INFO] [1797440445.519242557] [bt_navigator_navigate_through_poses_rclcpp_node]: RemovePassedGoals: teb plan received, poses=773 length=76.404 m
+[INFO] [1797440445.519290604] [bt_navigator_navigate_through_poses_rclcpp_node]: RemovePassedGoals: odom vx=1.0000 m/s
+[INFO] [1797440446.019744655] [bt_navigator_navigate_through_poses_rclcpp_node]: RemovePassedGoals: radius/behind/yaw pass, record index=24
+[INFO] [1797440447.819285076] [bt_navigator_navigate_through_poses_rclcpp_node]: RemovePassedGoals: radius/behind/yaw pass, record index=25
+[INFO] [1797440449.019338441] [bt_navigator_navigate_through_poses_rclcpp_node]: RemovePassedGoals: advance gpp window, teb_len=72.934 m <= 100.000 m -> z=[26,62]
+[INFO] [1797440450.219504451] [bt_navigator_navigate_through_poses_rclcpp_node]: RemovePassedGoals: radius/behind/yaw pass, record index=26
+[INFO] [1797440450.819223336] [bt_navigator_navigate_through_poses_rclcpp_node]: RemovePassedGoals: teb plan received, poses=720 length=71.150 m
+[INFO] [1797440450.819267611] [bt_navigator_navigate_through_poses_rclcpp_node]: RemovePassedGoals: odom vx=1.0000 m/s
+[INFO] [1797440452.019253622] [bt_navigator_navigate_through_poses_rclcpp_node]: RemovePassedGoals: radius/behind/yaw pass, record index=27
+[INFO] [1797440453.819237259] [bt_navigator_navigate_through_poses_rclcpp_node]: RemovePassedGoals: radius/behind/yaw pass, record index=28
+[INFO] [1797440454.419256785] [bt_navigator_navigate_through_poses_rclcpp_node]: RemovePassedGoals: advance gpp window, teb_len=67.565 m <= 100.000 m -> z=[29,62]
+[INFO] [1797440455.619243658] [bt_navigator_navigate_through_poses_rclcpp_node]: RemovePassedGoals: radius/behind/yaw pass, record index=29
+[INFO] [1797440456.219203498] [bt_navigator_navigate_through_poses_rclcpp_node]: RemovePassedGoals: teb plan received, poses=665 length=65.680 m
+[INFO] [1797440456.219249807] [bt_navigator_navigate_through_poses_rclcpp_node]: RemovePassedGoals: odom vx=1.0000 m/s
+[INFO] [1797440458.019261681] [bt_navigator_navigate_through_poses_rclcpp_node]: RemovePassedGoals: radius/behind/yaw pass, record index=30
+[INFO] [1797440459.819266260] [bt_navigator_navigate_through_poses_rclcpp_node]: RemovePassedGoals: radius/behind/yaw pass, record index=31
+[INFO] [1797440459.819338449] [bt_navigator_navigate_through_poses_rclcpp_node]: RemovePassedGoals: advance gpp window, teb_len=62.110 m <= 100.000 m -> z=[32,62]
+[INFO] [1797440461.619205065] [bt_navigator_navigate_through_poses_rclcpp_node]: RemovePassedGoals: teb plan received, poses=614 length=60.626 m
+[INFO] [1797440461.619253509] [bt_navigator_navigate_through_poses_rclcpp_node]: RemovePassedGoals: odom vx=0.4712 m/s
+[INFO] [1797440462.219255237] [bt_navigator_navigate_through_poses_rclcpp_node]: RemovePassedGoals: radius/behind/yaw pass, record index=32
+[INFO] [1797440464.619250588] [bt_navigator_navigate_through_poses_rclcpp_node]: RemovePassedGoals: radius/behind/yaw pass, record index=33
+[INFO] [1797440465.219253057] [bt_navigator_navigate_through_poses_rclcpp_node]: RemovePassedGoals: advance gpp window, teb_len=57.707 m <= 100.000 m -> z=[34,62]
+[INFO] [1797440467.019211379] [bt_navigator_navigate_through_poses_rclcpp_node]: RemovePassedGoals: teb plan received, poses=566 length=55.957 m
+[INFO] [1797440467.019258313] [bt_navigator_navigate_through_poses_rclcpp_node]: RemovePassedGoals: odom vx=1.0000 m/s
+[INFO] [1797440467.019291813] [bt_navigator_navigate_through_poses_rclcpp_node]: RemovePassedGoals: radius/behind/yaw pass, record index=34
+[INFO] [1797440468.819240348] [bt_navigator_navigate_through_poses_rclcpp_node]: RemovePassedGoals: radius/behind/yaw pass, record index=35
+[INFO] [1797440470.619281558] [bt_navigator_navigate_through_poses_rclcpp_node]: RemovePassedGoals: radius/behind/yaw pass, record index=36
+[INFO] [1797440470.619353546] [bt_navigator_navigate_through_poses_rclcpp_node]: RemovePassedGoals: advance gpp window, teb_len=52.387 m <= 100.000 m -> z=[37,62]
+[INFO] [1797440472.419195267] [bt_navigator_navigate_through_poses_rclcpp_node]: RemovePassedGoals: teb plan received, poses=512 length=50.602 m
+[INFO] [1797440472.419241879] [bt_navigator_navigate_through_poses_rclcpp_node]: RemovePassedGoals: odom vx=1.0000 m/s
+[INFO] [1797440473.019258188] [bt_navigator_navigate_through_poses_rclcpp_node]: RemovePassedGoals: radius/behind/yaw pass, record index=37
+[INFO] [1797440474.819253826] [bt_navigator_navigate_through_poses_rclcpp_node]: RemovePassedGoals: radius/behind/yaw pass, record index=38
+[INFO] [1797440476.019268785] [bt_navigator_navigate_through_poses_rclcpp_node]: RemovePassedGoals: advance gpp window, teb_len=46.933 m <= 100.000 m -> z=[39,62]
+[INFO] [1797440476.619249118] [bt_navigator_navigate_through_poses_rclcpp_node]: RemovePassedGoals: radius/behind/yaw pass, record index=39
+[INFO] [1797440477.819202619] [bt_navigator_navigate_through_poses_rclcpp_node]: RemovePassedGoals: teb plan received, poses=457 length=45.148 m
+[INFO] [1797440477.819298933] [bt_navigator_navigate_through_poses_rclcpp_node]: RemovePassedGoals: odom vx=1.0000 m/s
+[INFO] [1797440478.419239763] [bt_navigator_navigate_through_poses_rclcpp_node]: RemovePassedGoals: radius/behind/yaw pass, record index=40
+[INFO] [1797440480.819272522] [bt_navigator_navigate_through_poses_rclcpp_node]: RemovePassedGoals: radius/behind/yaw pass, record index=41
+[INFO] [1797440481.419228156] [bt_navigator_navigate_through_poses_rclcpp_node]: RemovePassedGoals: advance gpp window, teb_len=41.578 m <= 100.000 m -> z=[42,62]
+[INFO] [1797440482.619204451] [bt_navigator_navigate_through_poses_rclcpp_node]: RemovePassedGoals: radius/behind/yaw pass, record index=42
+[INFO] [1797440483.219198224] [bt_navigator_navigate_through_poses_rclcpp_node]: RemovePassedGoals: teb plan received, poses=403 length=39.778 m
+[INFO] [1797440483.219253865] [bt_navigator_navigate_through_poses_rclcpp_node]: RemovePassedGoals: odom vx=1.0000 m/s
+[INFO] [1797440485.019328222] [bt_navigator_navigate_through_poses_rclcpp_node]: RemovePassedGoals: radius/behind/yaw pass, record index=43
+[INFO] [1797440486.819347321] [bt_navigator_navigate_through_poses_rclcpp_node]: RemovePassedGoals: advance gpp window, teb_len=36.926 m <= 100.000 m -> z=[44,62]
+[INFO] [1797440487.419204992] [bt_navigator_navigate_through_poses_rclcpp_node]: RemovePassedGoals: radius/behind/yaw pass, record index=44
+[INFO] [1797440488.619189258] [bt_navigator_navigate_through_poses_rclcpp_node]: RemovePassedGoals: teb plan received, poses=358 length=35.424 m
+[INFO] [1797440488.619235937] [bt_navigator_navigate_through_poses_rclcpp_node]: RemovePassedGoals: odom vx=1.0000 m/s
+[INFO] [1797440489.819213038] [bt_navigator_navigate_through_poses_rclcpp_node]: RemovePassedGoals: radius/behind/yaw pass, record index=45
+[INFO] [1797440491.619208953] [bt_navigator_navigate_through_poses_rclcpp_node]: RemovePassedGoals: radius/behind/yaw pass, record index=46
+[INFO] [1797440492.219340390] [bt_navigator_navigate_through_poses_rclcpp_node]: RemovePassedGoals: advance gpp window, teb_len=31.942 m <= 100.000 m -> z=[47,62]
+[INFO] [1797440493.919172753] [bt_navigator_navigate_through_poses_rclcpp_node]: RemovePassedGoals: teb plan received, poses=306 length=30.257 m
+[INFO] [1797440493.919220686] [bt_navigator_navigate_through_poses_rclcpp_node]: RemovePassedGoals: odom vx=1.0000 m/s
+[INFO] [1797440493.919254741] [bt_navigator_navigate_through_poses_rclcpp_node]: RemovePassedGoals: radius/behind/yaw pass, record index=47
+[INFO] [1797440495.719326062] [bt_navigator_navigate_through_poses_rclcpp_node]: RemovePassedGoals: radius/behind/yaw pass, record index=48
+[INFO] [1797440497.519189609] [bt_navigator_navigate_through_poses_rclcpp_node]: RemovePassedGoals: radius/behind/yaw pass, record index=49
+[INFO] [1797440497.519249655] [bt_navigator_navigate_through_poses_rclcpp_node]: RemovePassedGoals: advance gpp window, teb_len=26.687 m <= 100.000 m -> z=[50,62]
+[INFO] [1797440499.319189979] [bt_navigator_navigate_through_poses_rclcpp_node]: RemovePassedGoals: teb plan received, poses=251 length=24.802 m
+[INFO] [1797440499.319237526] [bt_navigator_navigate_through_poses_rclcpp_node]: RemovePassedGoals: odom vx=1.0000 m/s
+[INFO] [1797440499.319271417] [bt_navigator_navigate_through_poses_rclcpp_node]: RemovePassedGoals: radius/behind/yaw pass, record index=50
+[INFO] [1797440501.719251984] [bt_navigator_navigate_through_poses_rclcpp_node]: RemovePassedGoals: radius/behind/yaw pass, record index=51
+[INFO] [1797440502.919347098] [bt_navigator_navigate_through_poses_rclcpp_node]: RemovePassedGoals: advance gpp window, teb_len=21.233 m <= 100.000 m -> z=[52,62]
+[INFO] [1797440503.519209945] [bt_navigator_navigate_through_poses_rclcpp_node]: RemovePassedGoals: radius/behind/yaw pass, record index=52
+[INFO] [1797440504.719159212] [bt_navigator_navigate_through_poses_rclcpp_node]: RemovePassedGoals: teb plan received, poses=197 length=19.448 m
+[INFO] [1797440504.719204814] [bt_navigator_navigate_through_poses_rclcpp_node]: RemovePassedGoals: odom vx=1.0000 m/s
+[INFO] [1797440505.319364037] [bt_navigator_navigate_through_poses_rclcpp_node]: RemovePassedGoals: radius/behind/yaw pass, record index=53
+[INFO] [1797440507.619287584] [bt_navigator_navigate_through_poses_rclcpp_node]: RemovePassedGoals: radius/behind/yaw pass, record index=54
+[INFO] [1797440508.219221589] [bt_navigator_navigate_through_poses_rclcpp_node]: RemovePassedGoals: advance gpp window, teb_len=15.963 m <= 100.000 m -> z=[55,62]
+[INFO] [1797440509.419197695] [bt_navigator_navigate_through_poses_rclcpp_node]: RemovePassedGoals: radius/behind/yaw pass, record index=55
+[INFO] [1797440510.019285939] [bt_navigator_navigate_through_poses_rclcpp_node]: RemovePassedGoals: teb plan received, poses=144 length=14.178 m
+[INFO] [1797440510.019335188] [bt_navigator_navigate_through_poses_rclcpp_node]: RemovePassedGoals: odom vx=1.0000 m/s
+[INFO] [1797440511.719339851] [bt_navigator_navigate_through_poses_rclcpp_node]: RemovePassedGoals: radius/behind/yaw pass, record index=56
+[INFO] [1797440513.519333498] [bt_navigator_navigate_through_poses_rclcpp_node]: RemovePassedGoals: radius/behind/yaw pass, record index=57
+[INFO] [1797440513.519390015] [bt_navigator_navigate_through_poses_rclcpp_node]: RemovePassedGoals: advance gpp window, teb_len=10.609 m <= 100.000 m -> z=[58,62]
+[INFO] [1797440515.319383670] [bt_navigator_navigate_through_poses_rclcpp_node]: RemovePassedGoals: teb plan received, poses=90 length=8.824 m
+[INFO] [1797440515.319436122] [bt_navigator_navigate_through_poses_rclcpp_node]: RemovePassedGoals: odom vx=1.0000 m/s
+[INFO] [1797440515.319476649] [bt_navigator_navigate_through_poses_rclcpp_node]: RemovePassedGoals: radius/behind/yaw pass, record index=58
+[INFO] [1797440517.619384467] [bt_navigator_navigate_through_poses_rclcpp_node]: RemovePassedGoals: radius/behind/yaw pass, record index=59
+[INFO] [1797440518.719369217] [bt_navigator_navigate_through_poses_rclcpp_node]: RemovePassedGoals: advance gpp window, teb_len=5.454 m <= 100.000 m -> z=[60,62]
+[INFO] [1797440519.319388347] [bt_navigator_navigate_through_poses_rclcpp_node]: RemovePassedGoals: radius/behind/yaw pass, record index=60
+[INFO] [1797440520.519231446] [bt_navigator_navigate_through_poses_rclcpp_node]: RemovePassedGoals: teb plan received, poses=38 length=3.670 m
+[INFO] [1797440520.519277646] [bt_navigator_navigate_through_poses_rclcpp_node]: RemovePassedGoals: odom vx=1.0000 m/s
+[INFO] [1797440520.519305011] [bt_navigator_navigate_through_poses_rclcpp_node]: RemovePassedGoals: tail pass, record index=61
+[INFO] [1797440522.319174410] [bt_navigator_navigate_through_poses_rclcpp_node]: RemovePassedGoals: tail pass, record index=62
+[INFO] [1797440522.319222064] [bt_navigator_navigate_through_poses_rclcpp_node]: RemovePassedGoals: init gpp window z=[62,62] mission_goals=0
+[WARN] [1797440522.319228136] [bt_navigator_navigate_through_poses_rclcpp_node]: RemovePassedGoals: prune removed all goals (was 0), keep previous gpp_goals count=1
+[WARN] [1797440522.919380793] [bt_navigator_navigate_through_poses_rclcpp_node]: RemovePassedGoals: prune removed all goals (was 0), keep previous gpp_goals count=1
+[INFO] [1797440523.119045347] [bt_navigator]: Navigate through poses completed with status 0, publishing empty mission_poses
+[INFO] [1797440523.119112323] [bt_navigator]: Goal succeeded
+[INFO] [1797440524.158031689] [rclcpp]: signal_handler(signum=2)
+[INFO] [1797440524.158115665] [bt_navigator]: Running Nav2 LifecycleNode rcl preshutdown (bt_navigator)
+[INFO] [1797440524.158253925] [bt_navigator]: Deactivating
+[INFO] [1797440524.158349376] [bt_navigator]: Destroying bond (bt_navigator) to lifecycle manager.
+[INFO] [1797440524.169640101] [bt_navigator]: Cleaning up
+[INFO] [1797440524.450785318] [bt_navigator]: Completed Cleaning up
+[INFO] [1797440524.450837203] [bt_navigator]: Destroying bond (bt_navigator) to lifecycle manager.

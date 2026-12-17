@@ -1,0 +1,108 @@
+[0.006s] Invoking command in '/opt/avoidance_tools/build/garage_vehicle_rviz': AMENT_PREFIX_PATH=/opt/avoidance_tools/install/capella_ros_msg:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/opt/avoidance_tools/install/capella_ros_msg:/opt/ros/humble:${CMAKE_PREFIX_PATH} LD_LIBRARY_PATH=/opt/avoidance_tools/install/capella_ros_msg/lib:${LD_LIBRARY_PATH} PYTHONPATH=/opt/avoidance_tools/install/capella_ros_msg/local/lib/python3.10/dist-packages:${PYTHONPATH} /usr/bin/cmake /opt/avoidance_tools/src/garage_vehicle_rviz -DBUILD_TESTING=OFF -DCMAKE_BUILD_TYPE=Release -DCMAKE_INSTALL_PREFIX=/opt/avoidance_tools/install/garage_vehicle_rviz
+[0.034s] -- The C compiler identification is GNU 11.4.0
+[0.066s] -- The CXX compiler identification is GNU 11.4.0
+[0.070s] -- Detecting C compiler ABI info
+[0.110s] -- Detecting C compiler ABI info - done
+[0.114s] -- Check for working C compiler: /usr/bin/cc - skipped
+[0.114s] -- Detecting C compile features
+[0.114s] -- Detecting C compile features - done
+[0.116s] -- Detecting CXX compiler ABI info
+[0.162s] -- Detecting CXX compiler ABI info - done
+[0.166s] -- Check for working CXX compiler: /usr/bin/c++ - skipped
+[0.166s] -- Detecting CXX compile features
+[0.166s] -- Detecting CXX compile features - done
+[0.168s] -- Found ament_cmake: 1.3.10 (/opt/ros/humble/share/ament_cmake/cmake)
+[0.255s] -- Found Python3: /usr/bin/python3 (found version "3.10.12") found components: Interpreter 
+[0.340s] -- Found capella_ros_msg: 0.0.0 (/opt/avoidance_tools/install/capella_ros_msg/share/capella_ros_msg/cmake)
+[0.359s] -- Found rosidl_generator_c: 3.1.5 (/opt/ros/humble/share/rosidl_generator_c/cmake)
+[0.363s] -- Found rosidl_adapter: 3.1.5 (/opt/ros/humble/share/rosidl_adapter/cmake)
+[0.368s] -- Found rosidl_generator_cpp: 3.1.5 (/opt/ros/humble/share/rosidl_generator_cpp/cmake)
+[0.375s] -- Using all available rosidl_typesupport_c: rosidl_typesupport_fastrtps_c;rosidl_typesupport_introspection_c
+[0.385s] -- Using all available rosidl_typesupport_cpp: rosidl_typesupport_fastrtps_cpp;rosidl_typesupport_introspection_cpp
+[0.454s] -- Found pluginlib: 5.1.0 (/opt/ros/humble/share/pluginlib/cmake)
+[0.487s] -- Found rclcpp: 16.0.10 (/opt/ros/humble/share/rclcpp/cmake)
+[0.528s] -- Found rmw_implementation_cmake: 6.1.2 (/opt/ros/humble/share/rmw_implementation_cmake/cmake)
+[0.532s] -- Found rmw_cyclonedds_cpp: 1.3.4 (/opt/ros/humble/share/rmw_cyclonedds_cpp/cmake)
+[0.558s] -- Using RMW implementation 'rmw_cyclonedds_cpp' as default
+[0.571s] -- Looking for pthread.h
+[0.613s] -- Looking for pthread.h - found
+[0.613s] -- Performing Test CMAKE_HAVE_LIBC_PTHREAD
+[0.655s] -- Performing Test CMAKE_HAVE_LIBC_PTHREAD - Success
+[0.655s] -- Found Threads: TRUE  
+[0.699s] -- Found rviz_common: 11.2.28 (/opt/ros/humble/share/rviz_common/cmake)
+[0.707s] -- Setting assimp_DIR to: '/opt/ros/humble/share/rviz_assimp_vendor/cmake/../../../opt/rviz_assimp_vendor/lib/cmake/assimp-4.1'
+[0.718s] -- Setting OGRE_DIR to: '/opt/ros/humble/share/rviz_ogre_vendor/cmake/../../../opt/rviz_ogre_vendor/lib/OGRE/cmake'
+[0.720s] -- Found OGRE
+[0.720s] --   static     : OFF
+[0.720s] --   components : HLMS;MeshLodGenerator;Overlay;Paging;Property;RTShaderSystem;Terrain;Volume
+[0.720s] --   plugins    : Plugin_BSPSceneManager;Plugin_OctreeSceneManager;Plugin_PCZSceneManager;Plugin_ParticleFX;RenderSystem_GL;RenderSystem_GL3Plus;Codec_STBI
+[0.720s] --   media      : /opt/ros/humble/opt/rviz_ogre_vendor/share/OGRE/Media
+[0.720s] -- OGRE_LIBRARIES: OgreHLMS;OgreMeshLodGenerator;OgreOverlay;OgrePaging;OgreProperty;OgreRTShaderSystem;OgreTerrain;OgreVolume;OgreMain
+[0.720s] -- OGRE_LIBRARY_DIRS: /opt/ros/humble/opt/rviz_ogre_vendor/lib
+[0.720s] -- OGRE_PLUGINS: Plugin_BSPSceneManager;Plugin_OctreeSceneManager;Plugin_PCZSceneManager;Plugin_ParticleFX;RenderSystem_GL;RenderSystem_GL3Plus;Codec_STBI
+[0.720s] -- OGRE_PLUGIN_DIR: /opt/ros/humble/opt/rviz_ogre_vendor/lib/OGRE
+[0.721s] -- rviz_ogre_vendor::OgreOverlay for IMPORTED_LOCATION_RELEASE: /opt/ros/humble/opt/rviz_ogre_vendor/lib/libOgreOverlay.so
+[0.721s] -- rviz_ogre_vendor::OgreOverlay for IMPORTED_LOCATION_DEBUG: /opt/ros/humble/opt/rviz_ogre_vendor/lib/libOgreOverlay.so
+[0.721s] -- rviz_ogre_vendor::OgreMain for IMPORTED_LOCATION_RELEASE: /opt/ros/humble/opt/rviz_ogre_vendor/lib/libOgreMain.so
+[0.721s] -- rviz_ogre_vendor::OgreMain for IMPORTED_LOCATION_DEBUG: /opt/ros/humble/opt/rviz_ogre_vendor/lib/libOgreMain.so
+[0.737s] -- Found ZLIB: /usr/lib/x86_64-linux-gnu/libz.so (found version "1.2.11") 
+[0.740s] -- Found OpenGL: /usr/lib/x86_64-linux-gnu/libOpenGL.so   
+[0.803s] -- Found X11: /usr/include   
+[0.803s] -- Looking for XOpenDisplay in /usr/lib/x86_64-linux-gnu/libX11.so;/usr/lib/x86_64-linux-gnu/libXext.so
+[0.856s] -- Looking for XOpenDisplay in /usr/lib/x86_64-linux-gnu/libX11.so;/usr/lib/x86_64-linux-gnu/libXext.so - found
+[0.856s] -- Looking for gethostbyname
+[0.898s] -- Looking for gethostbyname - found
+[0.898s] -- Looking for connect
+[0.939s] -- Looking for connect - found
+[0.939s] -- Looking for remove
+[0.980s] -- Looking for remove - found
+[0.980s] -- Looking for shmat
+[1.022s] -- Looking for shmat - found
+[1.022s] -- Looking for IceConnectionNumber in ICE
+[1.065s] -- Looking for IceConnectionNumber in ICE - found
+[1.130s] -- library: /usr/lib/x86_64-linux-gnu/libcurl.so
+[1.152s] -- Found Eigen3: TRUE (found version "3.4.0") 
+[1.152s] -- Ensuring Eigen3 include directory is part of orocos-kdl CMake target
+[1.239s] -- Found visualization_msgs: 4.2.4 (/opt/ros/humble/share/visualization_msgs/cmake)
+[1.356s] -- Configuring done
+[1.395s] -- Generating done
+[1.397s] -- Build files have been written to: /opt/avoidance_tools/build/garage_vehicle_rviz
+[1.405s] Invoked command in '/opt/avoidance_tools/build/garage_vehicle_rviz' returned '0': AMENT_PREFIX_PATH=/opt/avoidance_tools/install/capella_ros_msg:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/opt/avoidance_tools/install/capella_ros_msg:/opt/ros/humble:${CMAKE_PREFIX_PATH} LD_LIBRARY_PATH=/opt/avoidance_tools/install/capella_ros_msg/lib:${LD_LIBRARY_PATH} PYTHONPATH=/opt/avoidance_tools/install/capella_ros_msg/local/lib/python3.10/dist-packages:${PYTHONPATH} /usr/bin/cmake /opt/avoidance_tools/src/garage_vehicle_rviz -DBUILD_TESTING=OFF -DCMAKE_BUILD_TYPE=Release -DCMAKE_INSTALL_PREFIX=/opt/avoidance_tools/install/garage_vehicle_rviz
+[1.406s] Invoking command in '/opt/avoidance_tools/build/garage_vehicle_rviz': AMENT_PREFIX_PATH=/opt/avoidance_tools/install/capella_ros_msg:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/opt/avoidance_tools/install/capella_ros_msg:/opt/ros/humble:${CMAKE_PREFIX_PATH} LD_LIBRARY_PATH=/opt/avoidance_tools/install/capella_ros_msg/lib:${LD_LIBRARY_PATH} PYTHONPATH=/opt/avoidance_tools/install/capella_ros_msg/local/lib/python3.10/dist-packages:${PYTHONPATH} /usr/bin/cmake --build /opt/avoidance_tools/build/garage_vehicle_rviz
+[1.440s] [ 14%] Generating nav2_vehicles.rviz
+[1.441s] [ 28%] Automatic MOC for target garage_vehicle_rviz
+[1.511s] [ 28%] Built target vehicle_view
+[1.742s] [ 28%] Built target garage_vehicle_rviz_autogen
+[1.756s] [ 57%] Building CXX object CMakeFiles/garage_vehicle_rviz.dir/src/vehicle_panel.cpp.o
+[1.756s] [ 57%] Building CXX object CMakeFiles/garage_vehicle_rviz.dir/garage_vehicle_rviz_autogen/mocs_compilation.cpp.o
+[4.479s] [ 71%] Building CXX object CMakeFiles/garage_vehicle_rviz.dir/src/vehicle_tool.cpp.o
+[7.148s] [ 85%] Building CXX object CMakeFiles/garage_vehicle_rviz.dir/src/vehicles.cpp.o
+[7.904s] [100%] Linking CXX shared library libgarage_vehicle_rviz.so
+[9.107s] [100%] Built target garage_vehicle_rviz
+[9.114s] Invoked command in '/opt/avoidance_tools/build/garage_vehicle_rviz' returned '0': AMENT_PREFIX_PATH=/opt/avoidance_tools/install/capella_ros_msg:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/opt/avoidance_tools/install/capella_ros_msg:/opt/ros/humble:${CMAKE_PREFIX_PATH} LD_LIBRARY_PATH=/opt/avoidance_tools/install/capella_ros_msg/lib:${LD_LIBRARY_PATH} PYTHONPATH=/opt/avoidance_tools/install/capella_ros_msg/local/lib/python3.10/dist-packages:${PYTHONPATH} /usr/bin/cmake --build /opt/avoidance_tools/build/garage_vehicle_rviz
+[9.137s] Invoking command in '/opt/avoidance_tools/build/garage_vehicle_rviz': AMENT_PREFIX_PATH=/opt/avoidance_tools/install/capella_ros_msg:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/opt/avoidance_tools/install/capella_ros_msg:/opt/ros/humble:${CMAKE_PREFIX_PATH} LD_LIBRARY_PATH=/opt/avoidance_tools/install/capella_ros_msg/lib:${LD_LIBRARY_PATH} PYTHONPATH=/opt/avoidance_tools/install/capella_ros_msg/local/lib/python3.10/dist-packages:${PYTHONPATH} /usr/bin/cmake --install /opt/avoidance_tools/build/garage_vehicle_rviz
+[9.142s] -- Install configuration: "Release"
+[9.143s] -- Installing: /opt/avoidance_tools/install/garage_vehicle_rviz/share/garage_vehicle_rviz/plugin_description.xml
+[9.143s] -- Installing: /opt/avoidance_tools/install/garage_vehicle_rviz/lib/libgarage_vehicle_rviz.so
+[9.144s] -- Set runtime path of "/opt/avoidance_tools/install/garage_vehicle_rviz/lib/libgarage_vehicle_rviz.so" to ""
+[9.144s] -- Installing: /opt/avoidance_tools/install/garage_vehicle_rviz/share/garage_vehicle_rviz/icons
+[9.144s] -- Installing: /opt/avoidance_tools/install/garage_vehicle_rviz/share/garage_vehicle_rviz/icons/classes
+[9.144s] -- Installing: /opt/avoidance_tools/install/garage_vehicle_rviz/share/garage_vehicle_rviz/icons/classes/VehicleTool.svg
+[9.144s] -- Installing: /opt/avoidance_tools/install/garage_vehicle_rviz/share/garage_vehicle_rviz/rviz/nav2_vehicles.rviz
+[9.144s] -- Installing: /opt/avoidance_tools/install/garage_vehicle_rviz/share/ament_index/resource_index/package_run_dependencies/garage_vehicle_rviz
+[9.145s] -- Installing: /opt/avoidance_tools/install/garage_vehicle_rviz/share/ament_index/resource_index/parent_prefix_path/garage_vehicle_rviz
+[9.145s] -- Installing: /opt/avoidance_tools/install/garage_vehicle_rviz/share/garage_vehicle_rviz/environment/ament_prefix_path.sh
+[9.145s] -- Installing: /opt/avoidance_tools/install/garage_vehicle_rviz/share/garage_vehicle_rviz/environment/ament_prefix_path.dsv
+[9.145s] -- Installing: /opt/avoidance_tools/install/garage_vehicle_rviz/share/garage_vehicle_rviz/environment/path.sh
+[9.145s] -- Installing: /opt/avoidance_tools/install/garage_vehicle_rviz/share/garage_vehicle_rviz/environment/path.dsv
+[9.145s] -- Installing: /opt/avoidance_tools/install/garage_vehicle_rviz/share/garage_vehicle_rviz/local_setup.bash
+[9.145s] -- Installing: /opt/avoidance_tools/install/garage_vehicle_rviz/share/garage_vehicle_rviz/local_setup.sh
+[9.145s] -- Installing: /opt/avoidance_tools/install/garage_vehicle_rviz/share/garage_vehicle_rviz/local_setup.zsh
+[9.145s] -- Installing: /opt/avoidance_tools/install/garage_vehicle_rviz/share/garage_vehicle_rviz/local_setup.dsv
+[9.145s] -- Installing: /opt/avoidance_tools/install/garage_vehicle_rviz/share/garage_vehicle_rviz/package.dsv
+[9.146s] -- Installing: /opt/avoidance_tools/install/garage_vehicle_rviz/share/ament_index/resource_index/packages/garage_vehicle_rviz
+[9.146s] -- Installing: /opt/avoidance_tools/install/garage_vehicle_rviz/share/ament_index/resource_index/rviz_common__pluginlib__plugin/garage_vehicle_rviz
+[9.146s] -- Installing: /opt/avoidance_tools/install/garage_vehicle_rviz/share/garage_vehicle_rviz/cmake/garage_vehicle_rvizConfig.cmake
+[9.146s] -- Installing: /opt/avoidance_tools/install/garage_vehicle_rviz/share/garage_vehicle_rviz/cmake/garage_vehicle_rvizConfig-version.cmake
+[9.146s] -- Installing: /opt/avoidance_tools/install/garage_vehicle_rviz/share/garage_vehicle_rviz/package.xml
+[9.148s] Invoked command in '/opt/avoidance_tools/build/garage_vehicle_rviz' returned '0': AMENT_PREFIX_PATH=/opt/avoidance_tools/install/capella_ros_msg:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/opt/avoidance_tools/install/capella_ros_msg:/opt/ros/humble:${CMAKE_PREFIX_PATH} LD_LIBRARY_PATH=/opt/avoidance_tools/install/capella_ros_msg/lib:${LD_LIBRARY_PATH} PYTHONPATH=/opt/avoidance_tools/install/capella_ros_msg/local/lib/python3.10/dist-packages:${PYTHONPATH} /usr/bin/cmake --install /opt/avoidance_tools/build/garage_vehicle_rviz

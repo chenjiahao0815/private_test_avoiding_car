@@ -1,0 +1,10 @@
+<library path="garage_vehicle_rviz">
+  <class name="garage_vehicle_rviz/VehiclePanel"
+         type="garage_vehicle_rviz::VehiclePanel" base_class_type="rviz_common::Panel">
+    <description>在地图上放置、选择和删除仿真车辆，逐车设置发布话题和跟随模式。</description>
+  </class>
+  <class name="garage_vehicle_rviz/VehicleTool"
+         type="garage_vehicle_rviz::VehicleTool" base_class_type="rviz_common::Tool">
+    <description>配合车辆仿真面板使用。单击放车或选中车辆，拖动指定朝向，右键退出。</description>
+  </class>
+</library>

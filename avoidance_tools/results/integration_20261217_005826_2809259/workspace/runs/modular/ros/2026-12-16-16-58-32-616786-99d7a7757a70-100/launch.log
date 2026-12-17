@@ -1,0 +1,113 @@
+1797440312.6175659 [INFO] [launch]: All log files can be found below /root/mk38_rviz_avoid_ws/runs/modular/ros/2026-12-16-16-58-32-616786-99d7a7757a70-100
+1797440312.6177461 [INFO] [launch]: Default logging verbosity is set to INFO
+1797440316.9425147 [INFO] [map_server-1]: process started with pid [137]
+1797440316.9452763 [INFO] [lifecycle_manager-2]: process started with pid [139]
+1797440316.9454231 [INFO] [controller_server-3]: process started with pid [141]
+1797440316.9454913 [INFO] [smoother_server-4]: process started with pid [143]
+1797440316.9455533 [INFO] [planner_server-5]: process started with pid [145]
+1797440316.9456062 [INFO] [behavior_server-6]: process started with pid [147]
+1797440316.9456527 [INFO] [bt_navigator-7]: process started with pid [149]
+1797440316.9456947 [INFO] [waypoint_follower-8]: process started with pid [153]
+1797440316.9457371 [INFO] [velocity_smoother-9]: process started with pid [160]
+1797440316.9457784 [INFO] [collision_monitor-10]: process started with pid [162]
+1797440316.9458191 [INFO] [lifecycle_manager-11]: process started with pid [165]
+1797440316.9458632 [INFO] [collision_recover_node-12]: process started with pid [167]
+1797440316.9474785 [INFO] [path_check-13]: process started with pid [169]
+1797440316.9476912 [INFO] [robot_state_publisher-14]: process started with pid [172]
+1797440316.9477782 [INFO] [joint_state_publisher-15]: process started with pid [180]
+1797440316.9478376 [INFO] [search_poses_near_edge_node-16]: process started with pid [184]
+1797440316.9478898 [INFO] [fake_sensor_publisher-17]: process started with pid [190]
+1797440316.9479401 [INFO] [robot_state_publisher-18]: process started with pid [209]
+1797440316.9479880 [INFO] [joint_state_publisher-19]: process started with pid [215]
+1797440316.9502153 [map_server-1] [INFO] [1797440316.933679044] [map_server]: 
+1797440316.9511023 [map_server-1] 	map_server lifecycle node launched. 
+1797440316.9515321 [map_server-1] 	Waiting on external lifecycle transitions to activate
+1797440316.9520485 [map_server-1] 	See https://design.ros2.org/articles/node_lifecycle.html for more information.
+1797440316.9521174 [map_server-1] [INFO] [1797440316.933743209] [map_server]: Creating
+1797440316.9521675 [map_server-1] [INFO] [1797440316.941676731] [map_server]: Configuring
+1797440316.9522142 [map_server-1] [INFO] [1797440316.941731239] [map_io]: Loading yaml file: /root/mk38_rviz_avoid_ws/runs/modular/logs/scene/scene.yaml
+1797440316.9522605 [map_server-1] [INFO] [1797440316.941914417] [map_io]: resolution: 0.1
+1797440316.9523044 [map_server-1] [INFO] [1797440316.941921896] [map_io]: origin[0]: -74.3
+1797440316.9523470 [map_server-1] [INFO] [1797440316.941925117] [map_io]: origin[1]: -95.52
+1797440316.9523897 [map_server-1] [INFO] [1797440316.941927870] [map_io]: origin[2]: 0
+1797440316.9524570 [map_server-1] [INFO] [1797440316.941930528] [map_io]: free_thresh: 0.196
+1797440316.9525135 [map_server-1] [INFO] [1797440316.941933364] [map_io]: occupied_thresh: 0.65
+1797440316.9525583 [map_server-1] [INFO] [1797440316.941936997] [map_io]: mode: trinary
+1797440316.9526026 [map_server-1] [INFO] [1797440316.941940045] [map_io]: negate: 0
+1797440316.9530039 [lifecycle_manager-2] [INFO] [1797440316.931207384] [lifecycle_manager_localization]: Creating
+1797440316.9530768 [lifecycle_manager-2] [INFO] [1797440316.933423735] [lifecycle_manager_localization]: [34m[1mCreating and initializing lifecycle service clients[0m[0m
+1797440316.9531229 [lifecycle_manager-2] [INFO] [1797440316.937983573] [lifecycle_manager_localization]: [34m[1mStarting managed nodes bringup...[0m[0m
+1797440316.9531906 [lifecycle_manager-2] [INFO] [1797440316.938020045] [lifecycle_manager_localization]: [34m[1mConfiguring map_server[0m[0m
+1797440316.9554279 [map_server-1] [INFO] [1797440316.942540933] [map_io]: Loading image_file: /root/mk38_rviz_avoid_ws/runs/modular/logs/scene/map.png
+1797440316.9589930 [robot_state_publisher-14] [INFO] [1797440316.951604361] [robot_state_publisher]: got segment base_footprint
+1797440316.9591060 [robot_state_publisher-14] [INFO] [1797440316.951683328] [robot_state_publisher]: got segment base_link
+1797440316.9591660 [robot_state_publisher-14] [INFO] [1797440316.951695332] [robot_state_publisher]: got segment base_scan
+1797440316.9592087 [robot_state_publisher-14] [INFO] [1797440316.951703473] [robot_state_publisher]: got segment camera_depth_frame
+1797440316.9592526 [robot_state_publisher-14] [INFO] [1797440316.951711297] [robot_state_publisher]: got segment camera_depth_optical_frame
+1797440316.9592917 [robot_state_publisher-14] [INFO] [1797440316.951719227] [robot_state_publisher]: got segment camera_link
+1797440316.9593637 [robot_state_publisher-14] [INFO] [1797440316.951726535] [robot_state_publisher]: got segment camera_rgb_frame
+1797440316.9594040 [robot_state_publisher-14] [INFO] [1797440316.951733721] [robot_state_publisher]: got segment camera_rgb_optical_frame
+1797440316.9594429 [robot_state_publisher-14] [INFO] [1797440316.951740951] [robot_state_publisher]: got segment caster_back_left_link
+1797440316.9594808 [robot_state_publisher-14] [INFO] [1797440316.951749362] [robot_state_publisher]: got segment caster_back_right_link
+1797440316.9595180 [robot_state_publisher-14] [INFO] [1797440316.951756473] [robot_state_publisher]: got segment imu_link
+1797440316.9595551 [robot_state_publisher-14] [INFO] [1797440316.951763305] [robot_state_publisher]: got segment ultrasonic_sensor_link
+1797440316.9595919 [robot_state_publisher-14] [INFO] [1797440316.951770386] [robot_state_publisher]: got segment wheel_left_link
+1797440316.9596288 [robot_state_publisher-14] [INFO] [1797440316.951777328] [robot_state_publisher]: got segment wheel_right_link
+1797440317.1521277 [map_server-1] [INFO] [1797440317.151855135] [map_io]: Read map /root/mk38_rviz_avoid_ws/runs/modular/logs/scene/map.png: 1797 X 2133 map @ 0.1 m/cell
+1797440317.1595104 [lifecycle_manager-2] [INFO] [1797440317.159369069] [lifecycle_manager_localization]: [34m[1mActivating map_server[0m[0m
+1797440317.1597719 [map_server-1] [INFO] [1797440317.159467408] [map_server]: Activating
+1797440317.1619825 [map_server-1] [INFO] [1797440317.161753690] [map_server]: Creating bond (map_server) to lifecycle manager.
+1797440317.2641301 [lifecycle_manager-2] [INFO] [1797440317.263863054] [lifecycle_manager_localization]: Server map_server connected with bond.
+1797440317.2642620 [lifecycle_manager-2] [INFO] [1797440317.263910444] [lifecycle_manager_localization]: [34m[1mManaged nodes are active[0m[0m
+1797440317.2642882 [lifecycle_manager-2] [INFO] [1797440317.263916832] [lifecycle_manager_localization]: [34m[1mCreating bond timer...[0m[0m
+1797440524.1110034 [WARNING] [launch]: user interrupted with ctrl-c (SIGINT)
+1797440524.1188309 [INFO] [joint_state_publisher-19]: sending signal 'SIGINT' to process[joint_state_publisher-19]
+1797440524.1209846 [INFO] [robot_state_publisher-18]: sending signal 'SIGINT' to process[robot_state_publisher-18]
+1797440524.1316984 [INFO] [fake_sensor_publisher-17]: sending signal 'SIGINT' to process[fake_sensor_publisher-17]
+1797440524.1333375 [INFO] [search_poses_near_edge_node-16]: sending signal 'SIGINT' to process[search_poses_near_edge_node-16]
+1797440524.1397235 [INFO] [joint_state_publisher-15]: sending signal 'SIGINT' to process[joint_state_publisher-15]
+1797440524.1414180 [INFO] [robot_state_publisher-14]: sending signal 'SIGINT' to process[robot_state_publisher-14]
+1797440524.1444879 [INFO] [path_check-13]: sending signal 'SIGINT' to process[path_check-13]
+1797440524.1468947 [INFO] [collision_recover_node-12]: sending signal 'SIGINT' to process[collision_recover_node-12]
+1797440524.1486771 [INFO] [lifecycle_manager-11]: sending signal 'SIGINT' to process[lifecycle_manager-11]
+1797440524.1508646 [INFO] [collision_monitor-10]: sending signal 'SIGINT' to process[collision_monitor-10]
+1797440524.1525214 [INFO] [velocity_smoother-9]: sending signal 'SIGINT' to process[velocity_smoother-9]
+1797440524.1556761 [INFO] [waypoint_follower-8]: sending signal 'SIGINT' to process[waypoint_follower-8]
+1797440524.1577523 [INFO] [bt_navigator-7]: sending signal 'SIGINT' to process[bt_navigator-7]
+1797440524.1595223 [INFO] [behavior_server-6]: sending signal 'SIGINT' to process[behavior_server-6]
+1797440524.1611407 [INFO] [planner_server-5]: sending signal 'SIGINT' to process[planner_server-5]
+1797440524.1627638 [INFO] [smoother_server-4]: sending signal 'SIGINT' to process[smoother_server-4]
+1797440524.1642358 [INFO] [controller_server-3]: sending signal 'SIGINT' to process[controller_server-3]
+1797440524.1664155 [INFO] [lifecycle_manager-2]: sending signal 'SIGINT' to process[lifecycle_manager-2]
+1797440524.1683178 [INFO] [map_server-1]: sending signal 'SIGINT' to process[map_server-1]
+1797440524.1693521 [robot_state_publisher-14] [INFO] [1797440524.142288523] [rclcpp]: signal_handler(signum=2)
+1797440524.1723537 [lifecycle_manager-2] [INFO] [1797440524.166622936] [rclcpp]: signal_handler(signum=2)
+1797440524.1726937 [lifecycle_manager-2] [INFO] [1797440524.167059359] [lifecycle_manager_localization]: Running Nav2 LifecycleManager rcl preshutdown (lifecycle_manager_localization)
+1797440524.1727536 [lifecycle_manager-2] [INFO] [1797440524.167115131] [lifecycle_manager_localization]: [34m[1mTerminating bond timer...[0m[0m
+1797440524.1730442 [map_server-1] [INFO] [1797440524.168584828] [rclcpp]: signal_handler(signum=2)
+1797440524.1731973 [map_server-1] [INFO] [1797440524.168722002] [map_server]: Running Nav2 LifecycleNode rcl preshutdown (map_server)
+1797440524.1732423 [map_server-1] [INFO] [1797440524.168811433] [map_server]: Deactivating
+1797440524.1732724 [map_server-1] [INFO] [1797440524.168828250] [map_server]: Destroying bond (map_server) to lifecycle manager.
+1797440524.1795754 [map_server-1] [INFO] [1797440524.179278292] [map_server]: Cleaning up
+1797440524.1799879 [map_server-1] [INFO] [1797440524.179581867] [map_server]: Destroying bond (map_server) to lifecycle manager.
+1797440524.3476892 [INFO] [robot_state_publisher-18]: process has finished cleanly [pid 209]
+1797440524.3506653 [INFO] [search_poses_near_edge_node-16]: process has finished cleanly [pid 184]
+1797440524.3586190 [INFO] [robot_state_publisher-14]: process has finished cleanly [pid 172]
+1797440524.3664534 [INFO] [path_check-13]: process has finished cleanly [pid 169]
+1797440524.3682568 [map_server-1] [INFO] [1797440524.367599770] [map_server]: Destroying
+1797440524.3689263 [INFO] [collision_recover_node-12]: process has finished cleanly [pid 167]
+1797440524.3711464 [lifecycle_manager-2] [INFO] [1797440524.370601775] [lifecycle_manager_localization]: Destroying lifecycle_manager_localization
+1797440524.3822188 [INFO] [waypoint_follower-8]: process has finished cleanly [pid 153]
+1797440524.3849728 [INFO] [velocity_smoother-9]: process has finished cleanly [pid 160]
+1797440524.3969612 [INFO] [joint_state_publisher-19]: process has finished cleanly [pid 215]
+1797440524.4025915 [INFO] [joint_state_publisher-15]: process has finished cleanly [pid 180]
+1797440524.4716616 [INFO] [collision_monitor-10]: process has finished cleanly [pid 162]
+1797440524.4816766 [INFO] [behavior_server-6]: process has finished cleanly [pid 147]
+1797440524.5430198 [INFO] [fake_sensor_publisher-17]: process has finished cleanly [pid 190]
+1797440524.5592411 [INFO] [lifecycle_manager-11]: process has finished cleanly [pid 165]
+1797440524.5753465 [INFO] [lifecycle_manager-2]: process has finished cleanly [pid 139]
+1797440524.5789959 [INFO] [planner_server-5]: process has finished cleanly [pid 145]
+1797440524.5844865 [INFO] [smoother_server-4]: process has finished cleanly [pid 143]
+1797440524.5866256 [INFO] [map_server-1]: process has finished cleanly [pid 137]
+1797440524.5897546 [INFO] [bt_navigator-7]: process has finished cleanly [pid 149]
+1797440524.5954776 [INFO] [controller_server-3]: process has finished cleanly [pid 141]

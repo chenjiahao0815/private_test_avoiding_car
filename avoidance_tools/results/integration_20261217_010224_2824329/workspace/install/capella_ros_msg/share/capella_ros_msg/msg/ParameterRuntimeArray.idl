@@ -1,0 +1,19 @@
+// generated from rosidl_adapter/resource/msg.idl.em
+// with input from capella_ros_msg/msg/ParameterRuntimeArray.msg
+// generated code does not contain a copyright notice
+
+#include "capella_ros_msg/msg/ParameterRuntime.idl"
+
+module capella_ros_msg {
+  module msg {
+    struct ParameterRuntimeArray {
+      @verbatim (language="comment", text=
+        "版本信息")
+      uint64 revision;
+
+      @verbatim (language="comment", text=
+        "参数名/参数值/参数说明/app参数名称/app组名")
+      sequence<capella_ros_msg::msg::ParameterRuntime> parameters;
+    };
+  };
+};

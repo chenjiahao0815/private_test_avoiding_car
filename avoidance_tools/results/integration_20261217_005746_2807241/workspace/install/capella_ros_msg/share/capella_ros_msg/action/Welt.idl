@@ -1,0 +1,23 @@
+// generated from rosidl_adapter/resource/action.idl.em
+// with input from capella_ros_msg/action/Welt.action
+// generated code does not contain a copyright notice
+
+#include "geometry_msgs/msg/PoseStamped.idl"
+
+module capella_ros_msg {
+  module action {
+    struct Welt_Goal {
+      geometry_msgs::msg::PoseStamped goal_pose;
+    };
+    @verbatim (language="comment", text=
+      "result defination")
+    struct Welt_Result {
+      uint8 structure_needs_at_least_one_member;
+    };
+    @verbatim (language="comment", text=
+      "feedback defination")
+    struct Welt_Feedback {
+      uint8 structure_needs_at_least_one_member;
+    };
+  };
+};

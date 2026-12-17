@@ -1,0 +1,35 @@
+// generated from rosidl_adapter/resource/msg.idl.em
+// with input from garage_utils_msgs/msg/State.msg
+// generated code does not contain a copyright notice
+
+
+module garage_utils_msgs {
+  module msg {
+    module State_Constants {
+      @verbatim (language="comment", text=
+        "初始化状态")
+      const uint8 INIT = 0;
+      @verbatim (language="comment", text=
+        "搜寻停靠点")
+      const uint8 SEARCHING_PARKING_SPACE = 1;
+      @verbatim (language="comment", text=
+        "navigate_to_pose")
+      const uint8 NAVIGATE_TO_POSE = 21;
+      @verbatim (language="comment", text=
+        "贴边停靠")
+      const uint8 WELT = 2;
+      @verbatim (language="comment", text=
+        "生成路径")
+      const uint8 GENERATE_PATH = 3;
+      @verbatim (language="comment", text=
+        "navigate_through_poses")
+      const uint8 NAVIGATE_THROUGH_POSES = 22;
+      @verbatim (language="comment", text=
+        "等待车辆通过")
+      const uint8 WAITING = 99;
+    };
+    struct State {
+      uint8 state;
+    };
+  };
+};

@@ -1,0 +1,24 @@
+// generated from rosidl_adapter/resource/srv.idl.em
+// with input from capella_ros_service_interfaces/srv/DockStart.srv
+// generated code does not contain a copyright notice
+
+#include "geometry_msgs/msg/Pose.idl"
+
+module capella_ros_service_interfaces {
+  module srv {
+    struct DockStart_Request {
+      string mac;
+
+      string marker;
+
+      string protocol;
+
+      geometry_msgs::msg::Pose delta;
+    };
+    struct DockStart_Response {
+      uint16 code;
+
+      string message;
+    };
+  };
+};

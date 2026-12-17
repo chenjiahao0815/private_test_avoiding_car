@@ -1,0 +1,36 @@
+[INFO] [1797440250.357726202] [planner_server]: 
+	planner_server lifecycle node launched. 
+	Waiting on external lifecycle transitions to activate
+	See https://design.ros2.org/articles/node_lifecycle.html for more information.
+[INFO] [1797440250.370669980] [planner_server]: Creating
+[INFO] [1797440250.383730460] [global_costmap.global_costmap]: 
+	global_costmap lifecycle node launched. 
+	Waiting on external lifecycle transitions to activate
+	See https://design.ros2.org/articles/node_lifecycle.html for more information.
+[INFO] [1797440250.388127501] [global_costmap.global_costmap]: Creating Costmap
+[INFO] [1797440250.873597222] [planner_server]: Configuring
+[INFO] [1797440250.903512716] [ignore_polygon_manager]: ignore_width=50, ignore_range=5.20, debug_mode=1, ignore_height_above=0.25
+[INFO] [1797440250.904149071] [ignore_polygon_manager]: Subscribed to edge_reference_paths_no_collision_check
+[INFO] [1797440250.904448382] [ignore_polygon_manager]: Debug mode enabled: publishing collision points to 'global_costmap/spatio_temporal_voxel_layer/collision_points' topic
+[INFO] [1797440250.974820186] [planner_server]: Created global planner plugin GridBased of type nav2_smac_planner/SmacPlannerHybrid
+[INFO] [1797440250.974886433] [planner_server]: Configuring GridBased of type SmacPlannerHybrid
+[INFO] [1797440250.977699167] [planner_server]: Even sized heuristic lookup table size set 200.000000, increasing size by 1 to make odd
+[INFO] [1797440252.933481336] [planner_server]: 狭窄通道: 已预计算 DUBIN / REEDS_SHEPP 两套距离启发式缓存 (lookup_dim=201, angle_bins=72)
+[INFO] [1797440252.937160565] [planner_server]: 狭窄通道: 已订阅 /narrow_passages，默认非窄通道模式(DUBIN)
+[INFO] [1797440252.937192185] [planner_server]: 已订阅 /enable_backward，true 时强制 REEDS_SHEPP 倒车规划
+[INFO] [1797440252.937196048] [planner_server]: Configured plugin GridBased of type SmacPlannerHybrid with maximum iterations 5000000, max on approach iterations 1000, and allowing unknown traversal. Tolerance 0.50.Using motion model: Dubin.
+[INFO] [1797440252.937563181] [planner_server]: [FastPath] configured: goal_occupied_tolerance=1.00 goal_search_resolution=0.20 footprint_extend=(back=-0.50, front=0.20, y=0.00) straight_check_length_ratio=0.50 straight_path_resolution=0.10 planner_ids=1
+[INFO] [1797440252.937575608] [planner_server]: Planner Server has GridBased  planners available. enable_straight_expand=true
+[INFO] [1797440253.494169309] [planner_server]: Activating
+[INFO] [1797440253.746559111] [planner_server]: Activating plugin GridBased of type SmacPlannerHybrid
+[INFO] [1797440253.747004826] [planner_server]: Creating bond (planner_server) to lifecycle manager.
+[INFO] [1797440258.851677126] [rclcpp]: signal_handler(signum=2)
+[INFO] [1797440258.851919912] [planner_server]: Running Nav2 LifecycleNode rcl preshutdown (planner_server)
+[INFO] [1797440258.851998887] [planner_server]: Deactivating
+[INFO] [1797440258.894522873] [planner_server]: Deactivating plugin GridBased of type SmacPlannerHybrid
+[INFO] [1797440258.894570502] [planner_server]: Destroying bond (planner_server) to lifecycle manager.
+[INFO] [1797440258.994845718] [planner_server]: Cleaning up
+[INFO] [1797440259.044842731] [planner_server]: Cleaning up plugin GridBased of type SmacPlannerHybrid
+[INFO] [1797440259.049590917] [planner_server]: Destroying plugin GridBased of type SmacPlannerHybrid
+[INFO] [1797440259.050227965] [planner_server]: [FastPath] cleanup
+[INFO] [1797440259.072630925] [planner_server]: Destroying bond (planner_server) to lifecycle manager.

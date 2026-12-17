@@ -1,0 +1,367 @@
+[0.008s] Invoking command in '/opt/avoidance_tools/build/garage_road_model': AMENT_PREFIX_PATH=/opt/avoidance_tools/install/garage_utils_msgs:/opt/avoidance_tools/install/capella_ros_msg:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/opt/avoidance_tools/install/garage_utils_msgs:/opt/avoidance_tools/install/capella_ros_msg:/opt/ros/humble:${CMAKE_PREFIX_PATH} LD_LIBRARY_PATH=/opt/avoidance_tools/install/garage_utils_msgs/lib:/opt/avoidance_tools/install/capella_ros_msg/lib:${LD_LIBRARY_PATH} PYTHONPATH=/opt/avoidance_tools/install/garage_utils_msgs/local/lib/python3.10/dist-packages:/opt/avoidance_tools/install/capella_ros_msg/local/lib/python3.10/dist-packages:${PYTHONPATH} /usr/bin/cmake /opt/avoidance_tools/src/garage_avoidance_pkg/garage_road_model -DBUILD_TESTING=OFF -DCMAKE_BUILD_TYPE=Release -DCMAKE_INSTALL_PREFIX=/opt/avoidance_tools/install/garage_road_model
+[0.039s] -- The C compiler identification is GNU 11.4.0
+[0.072s] -- The CXX compiler identification is GNU 11.4.0
+[0.076s] -- Detecting C compiler ABI info
+[0.120s] -- Detecting C compiler ABI info - done
+[0.125s] -- Check for working C compiler: /usr/bin/cc - skipped
+[0.125s] -- Detecting C compile features
+[0.125s] -- Detecting C compile features - done
+[0.126s] -- Detecting CXX compiler ABI info
+[0.176s] -- Detecting CXX compiler ABI info - done
+[0.180s] -- Check for working CXX compiler: /usr/bin/c++ - skipped
+[0.180s] -- Detecting CXX compile features
+[0.181s] -- Detecting CXX compile features - done
+[0.183s] -- Found ament_cmake: 1.3.10 (/opt/ros/humble/share/ament_cmake/cmake)
+[0.277s] -- Found Python3: /usr/bin/python3 (found version "3.10.12") found components: Interpreter 
+[0.335s] -- Found rosidl_default_generators: 1.2.0 (/opt/ros/humble/share/rosidl_default_generators/cmake)
+[0.337s] -- Using all available rosidl_typesupport_c: rosidl_typesupport_fastrtps_c;rosidl_typesupport_introspection_c
+[0.343s] -- Found rosidl_adapter: 3.1.5 (/opt/ros/humble/share/rosidl_adapter/cmake)
+[0.372s] -- Using all available rosidl_typesupport_cpp: rosidl_typesupport_fastrtps_cpp;rosidl_typesupport_introspection_cpp
+[0.394s] -- Found rclcpp: 16.0.10 (/opt/ros/humble/share/rclcpp/cmake)
+[0.428s] -- Found rmw_implementation_cmake: 6.1.2 (/opt/ros/humble/share/rmw_implementation_cmake/cmake)
+[0.430s] -- Found rmw_cyclonedds_cpp: 1.3.4 (/opt/ros/humble/share/rmw_cyclonedds_cpp/cmake)
+[0.443s] -- Using RMW implementation 'rmw_cyclonedds_cpp' as default
+[0.450s] -- Looking for pthread.h
+[0.495s] -- Looking for pthread.h - found
+[0.495s] -- Performing Test CMAKE_HAVE_LIBC_PTHREAD
+[0.542s] -- Performing Test CMAKE_HAVE_LIBC_PTHREAD - Success
+[0.542s] -- Found Threads: TRUE  
+[0.575s] -- Found geometry_msgs: 4.2.4 (/opt/ros/humble/share/geometry_msgs/cmake)
+[0.583s] -- Found nav_msgs: 4.2.4 (/opt/ros/humble/share/nav_msgs/cmake)
+[0.593s] -- Found visualization_msgs: 4.2.4 (/opt/ros/humble/share/visualization_msgs/cmake)
+[0.826s] -- Found ament_cmake_ros: 0.10.0 (/opt/ros/humble/share/ament_cmake_ros/cmake)
+[0.974s] -- Using all available rosidl_typesupport_c: rosidl_typesupport_fastrtps_c;rosidl_typesupport_introspection_c
+[1.172s] -- Using all available rosidl_typesupport_cpp: rosidl_typesupport_fastrtps_cpp;rosidl_typesupport_introspection_cpp
+[1.186s] -- Found PythonInterp: /usr/bin/python3 (found suitable version "3.10.12", minimum required is "3.6") 
+[1.187s] -- Found python_cmake_module: 0.10.0 (/opt/ros/humble/share/python_cmake_module/cmake)
+[1.204s] -- Found PythonLibs: /usr/lib/x86_64-linux-gnu/libpython3.10.so (found suitable version "3.10.12", minimum required is "3.5") 
+[1.204s] -- Using PYTHON_EXECUTABLE: /usr/bin/python3
+[1.204s] -- Using PYTHON_INCLUDE_DIRS: /usr/include/python3.10
+[1.204s] -- Using PYTHON_LIBRARIES: /usr/lib/x86_64-linux-gnu/libpython3.10.so
+[1.218s] -- Found PythonExtra: .so  
+[1.265s] -- Found Boost: /usr/lib/x86_64-linux-gnu/cmake/Boost-1.74.0/BoostConfig.cmake (found version "1.74.0")  
+[1.368s] -- Found Python3: /usr/bin/python3 (found version "3.10.12") found components: Interpreter Development Development.Module Development.Embed 
+[1.400s] -- Performing Test HAS_FLTO
+[1.521s] -- Performing Test HAS_FLTO - Success
+[1.521s] -- Found pybind11: /usr/include (found version "2.9.1")
+[1.527s] -- Configuring done
+[1.568s] -- Generating done
+[1.570s] -- Build files have been written to: /opt/avoidance_tools/build/garage_road_model
+[1.578s] Invoked command in '/opt/avoidance_tools/build/garage_road_model' returned '0': AMENT_PREFIX_PATH=/opt/avoidance_tools/install/garage_utils_msgs:/opt/avoidance_tools/install/capella_ros_msg:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/opt/avoidance_tools/install/garage_utils_msgs:/opt/avoidance_tools/install/capella_ros_msg:/opt/ros/humble:${CMAKE_PREFIX_PATH} LD_LIBRARY_PATH=/opt/avoidance_tools/install/garage_utils_msgs/lib:/opt/avoidance_tools/install/capella_ros_msg/lib:${LD_LIBRARY_PATH} PYTHONPATH=/opt/avoidance_tools/install/garage_utils_msgs/local/lib/python3.10/dist-packages:/opt/avoidance_tools/install/capella_ros_msg/local/lib/python3.10/dist-packages:${PYTHONPATH} /usr/bin/cmake /opt/avoidance_tools/src/garage_avoidance_pkg/garage_road_model -DBUILD_TESTING=OFF -DCMAKE_BUILD_TYPE=Release -DCMAKE_INSTALL_PREFIX=/opt/avoidance_tools/install/garage_road_model
+[1.579s] Invoking command in '/opt/avoidance_tools/build/garage_road_model': AMENT_PREFIX_PATH=/opt/avoidance_tools/install/garage_utils_msgs:/opt/avoidance_tools/install/capella_ros_msg:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/opt/avoidance_tools/install/garage_utils_msgs:/opt/avoidance_tools/install/capella_ros_msg:/opt/ros/humble:${CMAKE_PREFIX_PATH} LD_LIBRARY_PATH=/opt/avoidance_tools/install/garage_utils_msgs/lib:/opt/avoidance_tools/install/capella_ros_msg/lib:${LD_LIBRARY_PATH} PYTHONPATH=/opt/avoidance_tools/install/garage_utils_msgs/local/lib/python3.10/dist-packages:/opt/avoidance_tools/install/capella_ros_msg/local/lib/python3.10/dist-packages:${PYTHONPATH} /usr/bin/cmake --build /opt/avoidance_tools/build/garage_road_model
+[1.607s] [  1%] Generating C code for ROS interfaces
+[1.614s] [  3%] Generating C++ code for ROS interfaces
+[1.957s] [  3%] Built target garage_road_model__cpp
+[1.977s] [  3%] Built target ament_cmake_python_copy_garage_road_model
+[1.990s] [  4%] Building C object CMakeFiles/garage_road_model__rosidl_generator_c.dir/rosidl_generator_c/garage_road_model/msg/detail/road_sample__functions.c.o
+[1.990s] [  6%] Building CXX object CMakeFiles/road_model_core.dir/src/polygon_processor.cpp.o
+[2.043s] [  7%] Building C object CMakeFiles/garage_road_model__rosidl_generator_c.dir/rosidl_generator_c/garage_road_model/msg/detail/side_boundary__functions.c.o
+[2.099s] [  9%] Building C object CMakeFiles/garage_road_model__rosidl_generator_c.dir/rosidl_generator_c/garage_road_model/msg/detail/road_model__functions.c.o
+[2.157s] [ 10%] Building C object CMakeFiles/garage_road_model__rosidl_generator_c.dir/rosidl_generator_c/garage_road_model/msg/detail/road_model_array__functions.c.o
+[2.214s] [ 12%] Linking C shared library libgarage_road_model__rosidl_generator_c.so
+[2.239s] [ 12%] Built target garage_road_model__rosidl_generator_c
+[2.252s] [ 13%] Building CXX object CMakeFiles/road_centerlines.dir/src/centerlines.cpp.o
+[2.931s] [ 15%] Building CXX object CMakeFiles/road_model_core.dir/src/road_end_edges_from_centerlines.cpp.o
+[4.043s] [ 16%] Building CXX object CMakeFiles/road_model_core.dir/src/road_model_query.cpp.o
+[4.333s] In file included from /usr/include/boost/math/tools/cxx03_warn.hpp:9,
+[4.333s]                  from /usr/include/boost/math/constants/constants.hpp:11,
+[4.333s]                  from /usr/include/boost/geometry/util/math.hpp:29,
+[4.333s]                  from /usr/include/boost/geometry/core/radian_access.hpp:33,
+[4.333s]                  from /usr/include/boost/geometry/geometry.hpp:51,
+[4.333s]                  from /usr/include/boost/geometry.hpp:17,
+[4.333s]                  from /opt/avoidance_tools/src/garage_avoidance_pkg/garage_road_model/src/centerlines.cpp:3:
+[4.333s] /usr/include/boost/detail/no_exceptions_support.hpp:17:1: note: ‘#pragma message: This header is deprecated. Use <boost/core/no_exceptions_support.hpp> instead.’
+[4.333s]    17 | BOOST_HEADER_DEPRECATED("<boost/core/no_exceptions_support.hpp>")
+[4.333s]       | ^~~~~~~~~~~~~~~~~~~~~~~
+[4.794s] [ 18%] Linking CXX shared library libroad_model_core.so
+[4.842s] [ 18%] Built target road_model_core
+[4.849s] [ 19%] Generating C++ type support dispatch for ROS interfaces
+[5.099s] [ 21%] Building CXX object CMakeFiles/garage_road_model__rosidl_typesupport_cpp.dir/rosidl_typesupport_cpp/garage_road_model/msg/road_sample__type_support.cpp.o
+[5.244s] [ 22%] Building CXX object CMakeFiles/garage_road_model__rosidl_typesupport_cpp.dir/rosidl_typesupport_cpp/garage_road_model/msg/side_boundary__type_support.cpp.o
+[5.387s] [ 24%] Building CXX object CMakeFiles/garage_road_model__rosidl_typesupport_cpp.dir/rosidl_typesupport_cpp/garage_road_model/msg/road_model__type_support.cpp.o
+[5.533s] [ 25%] Building CXX object CMakeFiles/garage_road_model__rosidl_typesupport_cpp.dir/rosidl_typesupport_cpp/garage_road_model/msg/road_model_array__type_support.cpp.o
+[5.680s] [ 27%] Linking CXX shared library libgarage_road_model__rosidl_typesupport_cpp.so
+[5.706s] [ 27%] Built target garage_road_model__rosidl_typesupport_cpp
+[5.713s] [ 28%] Generating C type support for eProsima Fast-RTPS
+[6.007s] [ 30%] Building CXX object CMakeFiles/garage_road_model__rosidl_typesupport_fastrtps_c.dir/rosidl_typesupport_fastrtps_c/garage_road_model/msg/detail/road_sample__type_support_c.cpp.o
+[6.203s] [ 31%] Building CXX object CMakeFiles/garage_road_model__rosidl_typesupport_fastrtps_c.dir/rosidl_typesupport_fastrtps_c/garage_road_model/msg/detail/side_boundary__type_support_c.cpp.o
+[6.396s] [ 33%] Building CXX object CMakeFiles/garage_road_model__rosidl_typesupport_fastrtps_c.dir/rosidl_typesupport_fastrtps_c/garage_road_model/msg/detail/road_model__type_support_c.cpp.o
+[6.591s] [ 34%] Building CXX object CMakeFiles/garage_road_model__rosidl_typesupport_fastrtps_c.dir/rosidl_typesupport_fastrtps_c/garage_road_model/msg/detail/road_model_array__type_support_c.cpp.o
+[6.782s] [ 36%] Linking CXX shared library libgarage_road_model__rosidl_typesupport_fastrtps_c.so
+[6.826s] [ 36%] Built target garage_road_model__rosidl_typesupport_fastrtps_c
+[6.833s] [ 37%] Generating C introspection for ROS interfaces
+[7.120s] [ 39%] Building C object CMakeFiles/garage_road_model__rosidl_typesupport_introspection_c.dir/rosidl_typesupport_introspection_c/garage_road_model/msg/detail/road_sample__type_support.c.o
+[7.142s] [ 40%] Building C object CMakeFiles/garage_road_model__rosidl_typesupport_introspection_c.dir/rosidl_typesupport_introspection_c/garage_road_model/msg/detail/side_boundary__type_support.c.o
+[7.171s] [ 42%] Building C object CMakeFiles/garage_road_model__rosidl_typesupport_introspection_c.dir/rosidl_typesupport_introspection_c/garage_road_model/msg/detail/road_model__type_support.c.o
+[7.200s] [ 43%] Building C object CMakeFiles/garage_road_model__rosidl_typesupport_introspection_c.dir/rosidl_typesupport_introspection_c/garage_road_model/msg/detail/road_model_array__type_support.c.o
+[7.228s] [ 45%] Linking C shared library libgarage_road_model__rosidl_typesupport_introspection_c.so
+[7.248s] [ 45%] Built target garage_road_model__rosidl_typesupport_introspection_c
+[7.255s] [ 46%] Generating C type support dispatch for ROS interfaces
+[7.498s] [ 48%] Building CXX object CMakeFiles/garage_road_model__rosidl_typesupport_c.dir/rosidl_typesupport_c/garage_road_model/msg/road_sample__type_support.cpp.o
+[7.516s] [ 50%] Building CXX object CMakeFiles/garage_road_model__rosidl_typesupport_c.dir/rosidl_typesupport_c/garage_road_model/msg/side_boundary__type_support.cpp.o
+[7.535s] [ 51%] Building CXX object CMakeFiles/garage_road_model__rosidl_typesupport_c.dir/rosidl_typesupport_c/garage_road_model/msg/road_model__type_support.cpp.o
+[7.554s] [ 53%] Building CXX object CMakeFiles/garage_road_model__rosidl_typesupport_c.dir/rosidl_typesupport_c/garage_road_model/msg/road_model_array__type_support.cpp.o
+[7.574s] [ 54%] Linking CXX shared library libgarage_road_model__rosidl_typesupport_c.so
+[7.601s] [ 54%] Built target garage_road_model__rosidl_typesupport_c
+[7.608s] [ 56%] Generating C++ type support for eProsima Fast-RTPS
+[7.910s] [ 57%] Building CXX object CMakeFiles/garage_road_model__rosidl_typesupport_fastrtps_cpp.dir/rosidl_typesupport_fastrtps_cpp/garage_road_model/msg/detail/dds_fastrtps/road_sample__type_support.cpp.o
+[8.146s] [ 59%] Building CXX object CMakeFiles/garage_road_model__rosidl_typesupport_fastrtps_cpp.dir/rosidl_typesupport_fastrtps_cpp/garage_road_model/msg/detail/dds_fastrtps/side_boundary__type_support.cpp.o
+[8.411s] [ 60%] Building CXX object CMakeFiles/garage_road_model__rosidl_typesupport_fastrtps_cpp.dir/rosidl_typesupport_fastrtps_cpp/garage_road_model/msg/detail/dds_fastrtps/road_model__type_support.cpp.o
+[8.605s] [ 62%] Linking CXX shared library libroad_centerlines.so
+[8.682s] [ 63%] Building CXX object CMakeFiles/garage_road_model__rosidl_typesupport_fastrtps_cpp.dir/rosidl_typesupport_fastrtps_cpp/garage_road_model/msg/detail/dds_fastrtps/road_model_array__type_support.cpp.o
+[8.691s] [ 63%] Built target road_centerlines
+[8.698s] [ 65%] Generating C++ introspection for ROS interfaces
+[8.963s] [ 66%] Linking CXX shared library libgarage_road_model__rosidl_typesupport_fastrtps_cpp.so
+[8.977s] [ 68%] Building CXX object CMakeFiles/garage_road_model__rosidl_typesupport_introspection_cpp.dir/rosidl_typesupport_introspection_cpp/garage_road_model/msg/detail/road_sample__type_support.cpp.o
+[9.009s] [ 68%] Built target garage_road_model__rosidl_typesupport_fastrtps_cpp
+[9.140s] running egg_info
+[9.140s] creating garage_road_model.egg-info
+[9.140s] writing garage_road_model.egg-info/PKG-INFO
+[9.140s] writing dependency_links to garage_road_model.egg-info/dependency_links.txt
+[9.141s] writing top-level names to garage_road_model.egg-info/top_level.txt
+[9.141s] writing manifest file 'garage_road_model.egg-info/SOURCES.txt'
+[9.142s] reading manifest file 'garage_road_model.egg-info/SOURCES.txt'
+[9.142s] writing manifest file 'garage_road_model.egg-info/SOURCES.txt'
+[9.158s] [ 68%] Built target ament_cmake_python_build_garage_road_model_egg
+[9.171s] [ 69%] Building CXX object CMakeFiles/road_model_node.dir/src/main.cpp.o
+[9.178s] [ 71%] Building CXX object CMakeFiles/garage_road_model__rosidl_typesupport_introspection_cpp.dir/rosidl_typesupport_introspection_cpp/garage_road_model/msg/detail/side_boundary__type_support.cpp.o
+[9.187s] [ 72%] Building CXX object CMakeFiles/road_model_node.dir/src/fit_centerlines.cpp.o
+[9.409s] [ 74%] Building CXX object CMakeFiles/garage_road_model__rosidl_typesupport_introspection_cpp.dir/rosidl_typesupport_introspection_cpp/garage_road_model/msg/detail/road_model__type_support.cpp.o
+[9.705s] [ 75%] Building CXX object CMakeFiles/garage_road_model__rosidl_typesupport_introspection_cpp.dir/rosidl_typesupport_introspection_cpp/garage_road_model/msg/detail/road_model_array__type_support.cpp.o
+[10.089s] [ 77%] Linking CXX shared library libgarage_road_model__rosidl_typesupport_introspection_cpp.so
+[10.133s] [ 77%] Built target garage_road_model__rosidl_typesupport_introspection_cpp
+[10.139s] [ 78%] Building CXX object CMakeFiles/road_model_node.dir/src/road_model_node.cpp.o
+[12.013s] [ 80%] Building CXX object CMakeFiles/road_model_node.dir/src/visualization.cpp.o
+[13.139s] [ 80%] Built target garage_road_model
+[13.153s] [ 81%] Generating Python code for ROS interfaces
+[13.656s] [ 81%] Built target garage_road_model__py
+[13.669s] [ 83%] Building C object CMakeFiles/garage_road_model__rosidl_generator_py.dir/rosidl_generator_py/garage_road_model/msg/_road_sample_s.c.o
+[13.741s] [ 84%] Building C object CMakeFiles/garage_road_model__rosidl_generator_py.dir/rosidl_generator_py/garage_road_model/msg/_side_boundary_s.c.o
+[13.823s] [ 86%] Building C object CMakeFiles/garage_road_model__rosidl_generator_py.dir/rosidl_generator_py/garage_road_model/msg/_road_model_s.c.o
+[13.907s] [ 87%] Building C object CMakeFiles/garage_road_model__rosidl_generator_py.dir/rosidl_generator_py/garage_road_model/msg/_road_model_array_s.c.o
+[13.986s] [ 89%] Linking C shared library rosidl_generator_py/garage_road_model/libgarage_road_model__rosidl_generator_py.so
+[14.013s] [ 89%] Built target garage_road_model__rosidl_generator_py
+[14.027s] [ 90%] Building C object CMakeFiles/garage_road_model__rosidl_typesupport_fastrtps_c__pyext.dir/rosidl_generator_py/garage_road_model/_garage_road_model_s.ep.rosidl_typesupport_fastrtps_c.c.o
+[14.120s] [ 92%] Linking C shared library rosidl_generator_py/garage_road_model/garage_road_model_s__rosidl_typesupport_fastrtps_c.cpython-310-x86_64-linux-gnu.so
+[14.145s] [ 92%] Built target garage_road_model__rosidl_typesupport_fastrtps_c__pyext
+[14.160s] [ 93%] Building C object CMakeFiles/garage_road_model__rosidl_typesupport_introspection_c__pyext.dir/rosidl_generator_py/garage_road_model/_garage_road_model_s.ep.rosidl_typesupport_introspection_c.c.o
+[14.245s] [ 95%] Linking C shared library rosidl_generator_py/garage_road_model/garage_road_model_s__rosidl_typesupport_introspection_c.cpython-310-x86_64-linux-gnu.so
+[14.271s] [ 95%] Built target garage_road_model__rosidl_typesupport_introspection_c__pyext
+[14.285s] [ 96%] Building C object CMakeFiles/garage_road_model__rosidl_typesupport_c__pyext.dir/rosidl_generator_py/garage_road_model/_garage_road_model_s.ep.rosidl_typesupport_c.c.o
+[14.370s] [ 98%] Linking C shared library rosidl_generator_py/garage_road_model/garage_road_model_s__rosidl_typesupport_c.cpython-310-x86_64-linux-gnu.so
+[14.397s] [ 98%] Built target garage_road_model__rosidl_typesupport_c__pyext
+[22.869s] [100%] Linking CXX executable road_model_node
+[23.035s] [100%] Built target road_model_node
+[23.043s] Invoked command in '/opt/avoidance_tools/build/garage_road_model' returned '0': AMENT_PREFIX_PATH=/opt/avoidance_tools/install/garage_utils_msgs:/opt/avoidance_tools/install/capella_ros_msg:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/opt/avoidance_tools/install/garage_utils_msgs:/opt/avoidance_tools/install/capella_ros_msg:/opt/ros/humble:${CMAKE_PREFIX_PATH} LD_LIBRARY_PATH=/opt/avoidance_tools/install/garage_utils_msgs/lib:/opt/avoidance_tools/install/capella_ros_msg/lib:${LD_LIBRARY_PATH} PYTHONPATH=/opt/avoidance_tools/install/garage_utils_msgs/local/lib/python3.10/dist-packages:/opt/avoidance_tools/install/capella_ros_msg/local/lib/python3.10/dist-packages:${PYTHONPATH} /usr/bin/cmake --build /opt/avoidance_tools/build/garage_road_model
+[23.132s] Invoking command in '/opt/avoidance_tools/build/garage_road_model': AMENT_PREFIX_PATH=/opt/avoidance_tools/install/garage_utils_msgs:/opt/avoidance_tools/install/capella_ros_msg:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/opt/avoidance_tools/install/garage_utils_msgs:/opt/avoidance_tools/install/capella_ros_msg:/opt/ros/humble:${CMAKE_PREFIX_PATH} LD_LIBRARY_PATH=/opt/avoidance_tools/install/garage_utils_msgs/lib:/opt/avoidance_tools/install/capella_ros_msg/lib:${LD_LIBRARY_PATH} PYTHONPATH=/opt/avoidance_tools/install/garage_utils_msgs/local/lib/python3.10/dist-packages:/opt/avoidance_tools/install/capella_ros_msg/local/lib/python3.10/dist-packages:${PYTHONPATH} /usr/bin/cmake --install /opt/avoidance_tools/build/garage_road_model
+[23.138s] -- Install configuration: "Release"
+[23.138s] -- Installing: /opt/avoidance_tools/install/garage_road_model/share/ament_index/resource_index/rosidl_interfaces/garage_road_model
+[23.139s] -- Installing: /opt/avoidance_tools/install/garage_road_model/include/garage_road_model/garage_road_model
+[23.139s] -- Installing: /opt/avoidance_tools/install/garage_road_model/include/garage_road_model/garage_road_model/msg
+[23.139s] -- Installing: /opt/avoidance_tools/install/garage_road_model/include/garage_road_model/garage_road_model/msg/rosidl_generator_c__visibility_control.h
+[23.139s] -- Installing: /opt/avoidance_tools/install/garage_road_model/include/garage_road_model/garage_road_model/msg/road_model.h
+[23.139s] -- Installing: /opt/avoidance_tools/install/garage_road_model/include/garage_road_model/garage_road_model/msg/road_sample.h
+[23.140s] -- Installing: /opt/avoidance_tools/install/garage_road_model/include/garage_road_model/garage_road_model/msg/side_boundary.h
+[23.140s] -- Installing: /opt/avoidance_tools/install/garage_road_model/include/garage_road_model/garage_road_model/msg/road_model_array.h
+[23.140s] -- Installing: /opt/avoidance_tools/install/garage_road_model/include/garage_road_model/garage_road_model/msg/detail
+[23.140s] -- Installing: /opt/avoidance_tools/install/garage_road_model/include/garage_road_model/garage_road_model/msg/detail/road_sample__functions.c
+[23.140s] -- Installing: /opt/avoidance_tools/install/garage_road_model/include/garage_road_model/garage_road_model/msg/detail/road_sample__functions.h
+[23.140s] -- Installing: /opt/avoidance_tools/install/garage_road_model/include/garage_road_model/garage_road_model/msg/detail/side_boundary__functions.h
+[23.140s] -- Installing: /opt/avoidance_tools/install/garage_road_model/include/garage_road_model/garage_road_model/msg/detail/road_sample__struct.h
+[23.140s] -- Installing: /opt/avoidance_tools/install/garage_road_model/include/garage_road_model/garage_road_model/msg/detail/side_boundary__functions.c
+[23.140s] -- Installing: /opt/avoidance_tools/install/garage_road_model/include/garage_road_model/garage_road_model/msg/detail/road_model_array__type_support.h
+[23.140s] -- Installing: /opt/avoidance_tools/install/garage_road_model/include/garage_road_model/garage_road_model/msg/detail/road_model__struct.h
+[23.140s] -- Installing: /opt/avoidance_tools/install/garage_road_model/include/garage_road_model/garage_road_model/msg/detail/side_boundary__type_support.h
+[23.140s] -- Installing: /opt/avoidance_tools/install/garage_road_model/include/garage_road_model/garage_road_model/msg/detail/road_model_array__functions.h
+[23.140s] -- Installing: /opt/avoidance_tools/install/garage_road_model/include/garage_road_model/garage_road_model/msg/detail/road_model_array__functions.c
+[23.140s] -- Installing: /opt/avoidance_tools/install/garage_road_model/include/garage_road_model/garage_road_model/msg/detail/road_model_array__struct.h
+[23.141s] -- Installing: /opt/avoidance_tools/install/garage_road_model/include/garage_road_model/garage_road_model/msg/detail/road_model__functions.c
+[23.141s] -- Installing: /opt/avoidance_tools/install/garage_road_model/include/garage_road_model/garage_road_model/msg/detail/road_model__type_support.h
+[23.141s] -- Installing: /opt/avoidance_tools/install/garage_road_model/include/garage_road_model/garage_road_model/msg/detail/road_sample__type_support.h
+[23.141s] -- Installing: /opt/avoidance_tools/install/garage_road_model/include/garage_road_model/garage_road_model/msg/detail/side_boundary__struct.h
+[23.141s] -- Installing: /opt/avoidance_tools/install/garage_road_model/include/garage_road_model/garage_road_model/msg/detail/road_model__functions.h
+[23.141s] -- Installing: /opt/avoidance_tools/install/garage_road_model/share/garage_road_model/environment/library_path.sh
+[23.141s] -- Installing: /opt/avoidance_tools/install/garage_road_model/share/garage_road_model/environment/library_path.dsv
+[23.141s] -- Installing: /opt/avoidance_tools/install/garage_road_model/lib/libgarage_road_model__rosidl_generator_c.so
+[23.142s] -- Set runtime path of "/opt/avoidance_tools/install/garage_road_model/lib/libgarage_road_model__rosidl_generator_c.so" to ""
+[23.142s] -- Up-to-date: /opt/avoidance_tools/install/garage_road_model/include/garage_road_model/garage_road_model
+[23.142s] -- Up-to-date: /opt/avoidance_tools/install/garage_road_model/include/garage_road_model/garage_road_model/msg
+[23.142s] -- Up-to-date: /opt/avoidance_tools/install/garage_road_model/include/garage_road_model/garage_road_model/msg/detail
+[23.142s] -- Installing: /opt/avoidance_tools/install/garage_road_model/include/garage_road_model/garage_road_model/msg/detail/road_sample__rosidl_typesupport_fastrtps_c.h
+[23.142s] -- Installing: /opt/avoidance_tools/install/garage_road_model/include/garage_road_model/garage_road_model/msg/detail/road_model__rosidl_typesupport_fastrtps_c.h
+[23.143s] -- Installing: /opt/avoidance_tools/install/garage_road_model/include/garage_road_model/garage_road_model/msg/detail/road_model_array__rosidl_typesupport_fastrtps_c.h
+[23.143s] -- Installing: /opt/avoidance_tools/install/garage_road_model/include/garage_road_model/garage_road_model/msg/detail/side_boundary__rosidl_typesupport_fastrtps_c.h
+[23.143s] -- Installing: /opt/avoidance_tools/install/garage_road_model/include/garage_road_model/garage_road_model/msg/rosidl_typesupport_fastrtps_c__visibility_control.h
+[23.143s] -- Installing: /opt/avoidance_tools/install/garage_road_model/lib/libgarage_road_model__rosidl_typesupport_fastrtps_c.so
+[23.143s] -- Set runtime path of "/opt/avoidance_tools/install/garage_road_model/lib/libgarage_road_model__rosidl_typesupport_fastrtps_c.so" to ""
+[23.143s] -- Up-to-date: /opt/avoidance_tools/install/garage_road_model/include/garage_road_model/garage_road_model
+[23.143s] -- Up-to-date: /opt/avoidance_tools/install/garage_road_model/include/garage_road_model/garage_road_model/msg
+[23.143s] -- Up-to-date: /opt/avoidance_tools/install/garage_road_model/include/garage_road_model/garage_road_model/msg/detail
+[23.144s] -- Installing: /opt/avoidance_tools/install/garage_road_model/include/garage_road_model/garage_road_model/msg/detail/side_boundary__type_support.c
+[23.144s] -- Installing: /opt/avoidance_tools/install/garage_road_model/include/garage_road_model/garage_road_model/msg/detail/road_model_array__rosidl_typesupport_introspection_c.h
+[23.144s] -- Installing: /opt/avoidance_tools/install/garage_road_model/include/garage_road_model/garage_road_model/msg/detail/side_boundary__rosidl_typesupport_introspection_c.h
+[23.144s] -- Installing: /opt/avoidance_tools/install/garage_road_model/include/garage_road_model/garage_road_model/msg/detail/road_model__type_support.c
+[23.144s] -- Installing: /opt/avoidance_tools/install/garage_road_model/include/garage_road_model/garage_road_model/msg/detail/road_sample__type_support.c
+[23.144s] -- Installing: /opt/avoidance_tools/install/garage_road_model/include/garage_road_model/garage_road_model/msg/detail/road_sample__rosidl_typesupport_introspection_c.h
+[23.144s] -- Installing: /opt/avoidance_tools/install/garage_road_model/include/garage_road_model/garage_road_model/msg/detail/road_model__rosidl_typesupport_introspection_c.h
+[23.144s] -- Installing: /opt/avoidance_tools/install/garage_road_model/include/garage_road_model/garage_road_model/msg/detail/road_model_array__type_support.c
+[23.144s] -- Installing: /opt/avoidance_tools/install/garage_road_model/include/garage_road_model/garage_road_model/msg/rosidl_typesupport_introspection_c__visibility_control.h
+[23.144s] -- Installing: /opt/avoidance_tools/install/garage_road_model/lib/libgarage_road_model__rosidl_typesupport_introspection_c.so
+[23.144s] -- Set runtime path of "/opt/avoidance_tools/install/garage_road_model/lib/libgarage_road_model__rosidl_typesupport_introspection_c.so" to ""
+[23.145s] -- Installing: /opt/avoidance_tools/install/garage_road_model/lib/libgarage_road_model__rosidl_typesupport_c.so
+[23.145s] -- Set runtime path of "/opt/avoidance_tools/install/garage_road_model/lib/libgarage_road_model__rosidl_typesupport_c.so" to ""
+[23.145s] -- Up-to-date: /opt/avoidance_tools/install/garage_road_model/include/garage_road_model/garage_road_model
+[23.145s] -- Up-to-date: /opt/avoidance_tools/install/garage_road_model/include/garage_road_model/garage_road_model/msg
+[23.145s] -- Installing: /opt/avoidance_tools/install/garage_road_model/include/garage_road_model/garage_road_model/msg/side_boundary.hpp
+[23.145s] -- Installing: /opt/avoidance_tools/install/garage_road_model/include/garage_road_model/garage_road_model/msg/road_model_array.hpp
+[23.145s] -- Installing: /opt/avoidance_tools/install/garage_road_model/include/garage_road_model/garage_road_model/msg/road_sample.hpp
+[23.145s] -- Up-to-date: /opt/avoidance_tools/install/garage_road_model/include/garage_road_model/garage_road_model/msg/detail
+[23.145s] -- Installing: /opt/avoidance_tools/install/garage_road_model/include/garage_road_model/garage_road_model/msg/detail/side_boundary__struct.hpp
+[23.145s] -- Installing: /opt/avoidance_tools/install/garage_road_model/include/garage_road_model/garage_road_model/msg/detail/road_model_array__struct.hpp
+[23.145s] -- Installing: /opt/avoidance_tools/install/garage_road_model/include/garage_road_model/garage_road_model/msg/detail/road_model__struct.hpp
+[23.145s] -- Installing: /opt/avoidance_tools/install/garage_road_model/include/garage_road_model/garage_road_model/msg/detail/road_sample__builder.hpp
+[23.145s] -- Installing: /opt/avoidance_tools/install/garage_road_model/include/garage_road_model/garage_road_model/msg/detail/road_sample__traits.hpp
+[23.146s] -- Installing: /opt/avoidance_tools/install/garage_road_model/include/garage_road_model/garage_road_model/msg/detail/road_model__traits.hpp
+[23.146s] -- Installing: /opt/avoidance_tools/install/garage_road_model/include/garage_road_model/garage_road_model/msg/detail/road_model_array__builder.hpp
+[23.146s] -- Installing: /opt/avoidance_tools/install/garage_road_model/include/garage_road_model/garage_road_model/msg/detail/side_boundary__builder.hpp
+[23.146s] -- Installing: /opt/avoidance_tools/install/garage_road_model/include/garage_road_model/garage_road_model/msg/detail/road_sample__struct.hpp
+[23.146s] -- Installing: /opt/avoidance_tools/install/garage_road_model/include/garage_road_model/garage_road_model/msg/detail/road_model__builder.hpp
+[23.146s] -- Installing: /opt/avoidance_tools/install/garage_road_model/include/garage_road_model/garage_road_model/msg/detail/road_model_array__traits.hpp
+[23.146s] -- Installing: /opt/avoidance_tools/install/garage_road_model/include/garage_road_model/garage_road_model/msg/detail/side_boundary__traits.hpp
+[23.146s] -- Installing: /opt/avoidance_tools/install/garage_road_model/include/garage_road_model/garage_road_model/msg/road_model.hpp
+[23.147s] -- Up-to-date: /opt/avoidance_tools/install/garage_road_model/include/garage_road_model/garage_road_model
+[23.147s] -- Up-to-date: /opt/avoidance_tools/install/garage_road_model/include/garage_road_model/garage_road_model/msg
+[23.147s] -- Up-to-date: /opt/avoidance_tools/install/garage_road_model/include/garage_road_model/garage_road_model/msg/detail
+[23.147s] -- Installing: /opt/avoidance_tools/install/garage_road_model/include/garage_road_model/garage_road_model/msg/detail/road_sample__rosidl_typesupport_fastrtps_cpp.hpp
+[23.147s] -- Installing: /opt/avoidance_tools/install/garage_road_model/include/garage_road_model/garage_road_model/msg/detail/road_model_array__rosidl_typesupport_fastrtps_cpp.hpp
+[23.147s] -- Installing: /opt/avoidance_tools/install/garage_road_model/include/garage_road_model/garage_road_model/msg/detail/side_boundary__rosidl_typesupport_fastrtps_cpp.hpp
+[23.147s] -- Installing: /opt/avoidance_tools/install/garage_road_model/include/garage_road_model/garage_road_model/msg/detail/dds_fastrtps
+[23.147s] -- Installing: /opt/avoidance_tools/install/garage_road_model/include/garage_road_model/garage_road_model/msg/detail/road_model__rosidl_typesupport_fastrtps_cpp.hpp
+[23.148s] -- Installing: /opt/avoidance_tools/install/garage_road_model/include/garage_road_model/garage_road_model/msg/rosidl_typesupport_fastrtps_cpp__visibility_control.h
+[23.148s] -- Installing: /opt/avoidance_tools/install/garage_road_model/lib/libgarage_road_model__rosidl_typesupport_fastrtps_cpp.so
+[23.148s] -- Set runtime path of "/opt/avoidance_tools/install/garage_road_model/lib/libgarage_road_model__rosidl_typesupport_fastrtps_cpp.so" to ""
+[23.148s] -- Up-to-date: /opt/avoidance_tools/install/garage_road_model/include/garage_road_model/garage_road_model
+[23.148s] -- Up-to-date: /opt/avoidance_tools/install/garage_road_model/include/garage_road_model/garage_road_model/msg
+[23.148s] -- Up-to-date: /opt/avoidance_tools/install/garage_road_model/include/garage_road_model/garage_road_model/msg/detail
+[23.148s] -- Installing: /opt/avoidance_tools/install/garage_road_model/include/garage_road_model/garage_road_model/msg/detail/side_boundary__rosidl_typesupport_introspection_cpp.hpp
+[23.148s] -- Installing: /opt/avoidance_tools/install/garage_road_model/include/garage_road_model/garage_road_model/msg/detail/road_model_array__rosidl_typesupport_introspection_cpp.hpp
+[23.148s] -- Installing: /opt/avoidance_tools/install/garage_road_model/include/garage_road_model/garage_road_model/msg/detail/road_model_array__type_support.cpp
+[23.148s] -- Installing: /opt/avoidance_tools/install/garage_road_model/include/garage_road_model/garage_road_model/msg/detail/road_model__rosidl_typesupport_introspection_cpp.hpp
+[23.148s] -- Installing: /opt/avoidance_tools/install/garage_road_model/include/garage_road_model/garage_road_model/msg/detail/side_boundary__type_support.cpp
+[23.148s] -- Installing: /opt/avoidance_tools/install/garage_road_model/include/garage_road_model/garage_road_model/msg/detail/road_model__type_support.cpp
+[23.148s] -- Installing: /opt/avoidance_tools/install/garage_road_model/include/garage_road_model/garage_road_model/msg/detail/road_sample__rosidl_typesupport_introspection_cpp.hpp
+[23.148s] -- Installing: /opt/avoidance_tools/install/garage_road_model/include/garage_road_model/garage_road_model/msg/detail/road_sample__type_support.cpp
+[23.149s] -- Installing: /opt/avoidance_tools/install/garage_road_model/lib/libgarage_road_model__rosidl_typesupport_introspection_cpp.so
+[23.149s] -- Set runtime path of "/opt/avoidance_tools/install/garage_road_model/lib/libgarage_road_model__rosidl_typesupport_introspection_cpp.so" to ""
+[23.149s] -- Installing: /opt/avoidance_tools/install/garage_road_model/lib/libgarage_road_model__rosidl_typesupport_cpp.so
+[23.149s] -- Set runtime path of "/opt/avoidance_tools/install/garage_road_model/lib/libgarage_road_model__rosidl_typesupport_cpp.so" to ""
+[23.149s] -- Installing: /opt/avoidance_tools/install/garage_road_model/share/garage_road_model/environment/pythonpath.sh
+[23.149s] -- Installing: /opt/avoidance_tools/install/garage_road_model/share/garage_road_model/environment/pythonpath.dsv
+[23.149s] -- Installing: /opt/avoidance_tools/install/garage_road_model/local/lib/python3.10/dist-packages/garage_road_model-0.1.0-py3.10.egg-info
+[23.149s] -- Installing: /opt/avoidance_tools/install/garage_road_model/local/lib/python3.10/dist-packages/garage_road_model-0.1.0-py3.10.egg-info/SOURCES.txt
+[23.149s] -- Installing: /opt/avoidance_tools/install/garage_road_model/local/lib/python3.10/dist-packages/garage_road_model-0.1.0-py3.10.egg-info/dependency_links.txt
+[23.149s] -- Installing: /opt/avoidance_tools/install/garage_road_model/local/lib/python3.10/dist-packages/garage_road_model-0.1.0-py3.10.egg-info/top_level.txt
+[23.149s] -- Installing: /opt/avoidance_tools/install/garage_road_model/local/lib/python3.10/dist-packages/garage_road_model-0.1.0-py3.10.egg-info/PKG-INFO
+[23.149s] -- Installing: /opt/avoidance_tools/install/garage_road_model/local/lib/python3.10/dist-packages/garage_road_model
+[23.150s] -- Installing: /opt/avoidance_tools/install/garage_road_model/local/lib/python3.10/dist-packages/garage_road_model/_garage_road_model_s.ep.rosidl_typesupport_c.c
+[23.150s] -- Installing: /opt/avoidance_tools/install/garage_road_model/local/lib/python3.10/dist-packages/garage_road_model/_garage_road_model_s.ep.rosidl_typesupport_fastrtps_c.c
+[23.150s] -- Installing: /opt/avoidance_tools/install/garage_road_model/local/lib/python3.10/dist-packages/garage_road_model/garage_road_model_s__rosidl_typesupport_fastrtps_c.cpython-310-x86_64-linux-gnu.so
+[23.150s] -- Installing: /opt/avoidance_tools/install/garage_road_model/local/lib/python3.10/dist-packages/garage_road_model/_garage_road_model_s.ep.rosidl_typesupport_introspection_c.c
+[23.150s] -- Installing: /opt/avoidance_tools/install/garage_road_model/local/lib/python3.10/dist-packages/garage_road_model/libgarage_road_model__rosidl_generator_py.so
+[23.150s] -- Installing: /opt/avoidance_tools/install/garage_road_model/local/lib/python3.10/dist-packages/garage_road_model/garage_road_model_s__rosidl_typesupport_c.cpython-310-x86_64-linux-gnu.so
+[23.150s] -- Installing: /opt/avoidance_tools/install/garage_road_model/local/lib/python3.10/dist-packages/garage_road_model/msg
+[23.150s] -- Installing: /opt/avoidance_tools/install/garage_road_model/local/lib/python3.10/dist-packages/garage_road_model/msg/_road_model_array.py
+[23.150s] -- Installing: /opt/avoidance_tools/install/garage_road_model/local/lib/python3.10/dist-packages/garage_road_model/msg/_road_sample.py
+[23.150s] -- Installing: /opt/avoidance_tools/install/garage_road_model/local/lib/python3.10/dist-packages/garage_road_model/msg/_side_boundary_s.c
+[23.150s] -- Installing: /opt/avoidance_tools/install/garage_road_model/local/lib/python3.10/dist-packages/garage_road_model/msg/_road_model_array_s.c
+[23.150s] -- Installing: /opt/avoidance_tools/install/garage_road_model/local/lib/python3.10/dist-packages/garage_road_model/msg/_side_boundary.py
+[23.150s] -- Installing: /opt/avoidance_tools/install/garage_road_model/local/lib/python3.10/dist-packages/garage_road_model/msg/_road_model.py
+[23.150s] -- Installing: /opt/avoidance_tools/install/garage_road_model/local/lib/python3.10/dist-packages/garage_road_model/msg/_road_model_s.c
+[23.151s] -- Installing: /opt/avoidance_tools/install/garage_road_model/local/lib/python3.10/dist-packages/garage_road_model/msg/_road_sample_s.c
+[23.151s] -- Installing: /opt/avoidance_tools/install/garage_road_model/local/lib/python3.10/dist-packages/garage_road_model/msg/__init__.py
+[23.151s] -- Installing: /opt/avoidance_tools/install/garage_road_model/local/lib/python3.10/dist-packages/garage_road_model/garage_road_model_s__rosidl_typesupport_introspection_c.cpython-310-x86_64-linux-gnu.so
+[23.151s] -- Installing: /opt/avoidance_tools/install/garage_road_model/local/lib/python3.10/dist-packages/garage_road_model/__init__.py
+[23.172s] Listing '/opt/avoidance_tools/install/garage_road_model/local/lib/python3.10/dist-packages/garage_road_model'...
+[23.172s] Compiling '/opt/avoidance_tools/install/garage_road_model/local/lib/python3.10/dist-packages/garage_road_model/__init__.py'...
+[23.172s] Listing '/opt/avoidance_tools/install/garage_road_model/local/lib/python3.10/dist-packages/garage_road_model/msg'...
+[23.172s] Compiling '/opt/avoidance_tools/install/garage_road_model/local/lib/python3.10/dist-packages/garage_road_model/msg/__init__.py'...
+[23.172s] Compiling '/opt/avoidance_tools/install/garage_road_model/local/lib/python3.10/dist-packages/garage_road_model/msg/_road_model.py'...
+[23.172s] Compiling '/opt/avoidance_tools/install/garage_road_model/local/lib/python3.10/dist-packages/garage_road_model/msg/_road_model_array.py'...
+[23.172s] Compiling '/opt/avoidance_tools/install/garage_road_model/local/lib/python3.10/dist-packages/garage_road_model/msg/_road_sample.py'...
+[23.172s] Compiling '/opt/avoidance_tools/install/garage_road_model/local/lib/python3.10/dist-packages/garage_road_model/msg/_side_boundary.py'...
+[23.175s] -- Installing: /opt/avoidance_tools/install/garage_road_model/local/lib/python3.10/dist-packages/garage_road_model/garage_road_model_s__rosidl_typesupport_fastrtps_c.cpython-310-x86_64-linux-gnu.so
+[23.175s] -- Set runtime path of "/opt/avoidance_tools/install/garage_road_model/local/lib/python3.10/dist-packages/garage_road_model/garage_road_model_s__rosidl_typesupport_fastrtps_c.cpython-310-x86_64-linux-gnu.so" to ""
+[23.175s] -- Installing: /opt/avoidance_tools/install/garage_road_model/local/lib/python3.10/dist-packages/garage_road_model/garage_road_model_s__rosidl_typesupport_introspection_c.cpython-310-x86_64-linux-gnu.so
+[23.175s] -- Set runtime path of "/opt/avoidance_tools/install/garage_road_model/local/lib/python3.10/dist-packages/garage_road_model/garage_road_model_s__rosidl_typesupport_introspection_c.cpython-310-x86_64-linux-gnu.so" to ""
+[23.176s] -- Installing: /opt/avoidance_tools/install/garage_road_model/local/lib/python3.10/dist-packages/garage_road_model/garage_road_model_s__rosidl_typesupport_c.cpython-310-x86_64-linux-gnu.so
+[23.176s] -- Set runtime path of "/opt/avoidance_tools/install/garage_road_model/local/lib/python3.10/dist-packages/garage_road_model/garage_road_model_s__rosidl_typesupport_c.cpython-310-x86_64-linux-gnu.so" to ""
+[23.176s] -- Installing: /opt/avoidance_tools/install/garage_road_model/lib/libgarage_road_model__rosidl_generator_py.so
+[23.176s] -- Set runtime path of "/opt/avoidance_tools/install/garage_road_model/lib/libgarage_road_model__rosidl_generator_py.so" to ""
+[23.176s] -- Installing: /opt/avoidance_tools/install/garage_road_model/share/garage_road_model/msg/RoadSample.idl
+[23.176s] -- Installing: /opt/avoidance_tools/install/garage_road_model/share/garage_road_model/msg/SideBoundary.idl
+[23.176s] -- Installing: /opt/avoidance_tools/install/garage_road_model/share/garage_road_model/msg/RoadModel.idl
+[23.177s] -- Installing: /opt/avoidance_tools/install/garage_road_model/share/garage_road_model/msg/RoadModelArray.idl
+[23.177s] -- Installing: /opt/avoidance_tools/install/garage_road_model/share/garage_road_model/msg/RoadSample.msg
+[23.177s] -- Installing: /opt/avoidance_tools/install/garage_road_model/share/garage_road_model/msg/SideBoundary.msg
+[23.177s] -- Installing: /opt/avoidance_tools/install/garage_road_model/share/garage_road_model/msg/RoadModel.msg
+[23.177s] -- Installing: /opt/avoidance_tools/install/garage_road_model/share/garage_road_model/msg/RoadModelArray.msg
+[23.177s] -- Installing: /opt/avoidance_tools/install/garage_road_model/lib/libroad_centerlines.so
+[23.178s] -- Set runtime path of "/opt/avoidance_tools/install/garage_road_model/lib/libroad_centerlines.so" to ""
+[23.178s] -- Installing: /opt/avoidance_tools/install/garage_road_model/local/lib/python3.10/dist-packages/garage_centerline_fit.py
+[23.178s] -- Installing: /opt/avoidance_tools/install/garage_road_model/lib/garage_road_model/road_model_node
+[23.179s] -- Set runtime path of "/opt/avoidance_tools/install/garage_road_model/lib/garage_road_model/road_model_node" to ""
+[23.179s] -- Installing: /opt/avoidance_tools/install/garage_road_model/lib/libroad_model_core.so
+[23.179s] -- Up-to-date: /opt/avoidance_tools/install/garage_road_model/include
+[23.179s] -- Up-to-date: /opt/avoidance_tools/install/garage_road_model/include/garage_road_model
+[23.179s] -- Installing: /opt/avoidance_tools/install/garage_road_model/include/garage_road_model/polygon_processor.hpp
+[23.180s] -- Installing: /opt/avoidance_tools/install/garage_road_model/include/garage_road_model/centerlines.hpp
+[23.180s] -- Installing: /opt/avoidance_tools/install/garage_road_model/include/garage_road_model/types.hpp
+[23.180s] -- Installing: /opt/avoidance_tools/install/garage_road_model/include/garage_road_model/road_end_edges_from_centerlines.hpp
+[23.180s] -- Installing: /opt/avoidance_tools/install/garage_road_model/include/garage_road_model/road_model_query.hpp
+[23.180s] -- Installing: /opt/avoidance_tools/install/garage_road_model/share/garage_road_model/config
+[23.180s] -- Installing: /opt/avoidance_tools/install/garage_road_model/share/garage_road_model/config/params.yaml
+[23.180s] -- Installing: /opt/avoidance_tools/install/garage_road_model/share/garage_road_model/config/生成最近通道中心线.sh
+[23.180s] -- Installing: /opt/avoidance_tools/install/garage_road_model/share/garage_road_model/launch
+[23.180s] -- Installing: /opt/avoidance_tools/install/garage_road_model/share/garage_road_model/launch/road_model.launch.xml
+[23.180s] -- Installing: /opt/avoidance_tools/install/garage_road_model/share/ament_index/resource_index/package_run_dependencies/garage_road_model
+[23.180s] -- Installing: /opt/avoidance_tools/install/garage_road_model/share/ament_index/resource_index/parent_prefix_path/garage_road_model
+[23.181s] -- Installing: /opt/avoidance_tools/install/garage_road_model/share/garage_road_model/environment/ament_prefix_path.sh
+[23.181s] -- Installing: /opt/avoidance_tools/install/garage_road_model/share/garage_road_model/environment/ament_prefix_path.dsv
+[23.181s] -- Installing: /opt/avoidance_tools/install/garage_road_model/share/garage_road_model/environment/path.sh
+[23.181s] -- Installing: /opt/avoidance_tools/install/garage_road_model/share/garage_road_model/environment/path.dsv
+[23.181s] -- Installing: /opt/avoidance_tools/install/garage_road_model/share/garage_road_model/local_setup.bash
+[23.181s] -- Installing: /opt/avoidance_tools/install/garage_road_model/share/garage_road_model/local_setup.sh
+[23.181s] -- Installing: /opt/avoidance_tools/install/garage_road_model/share/garage_road_model/local_setup.zsh
+[23.181s] -- Installing: /opt/avoidance_tools/install/garage_road_model/share/garage_road_model/local_setup.dsv
+[23.181s] -- Installing: /opt/avoidance_tools/install/garage_road_model/share/garage_road_model/package.dsv
+[23.181s] -- Installing: /opt/avoidance_tools/install/garage_road_model/share/ament_index/resource_index/packages/garage_road_model
+[23.182s] -- Installing: /opt/avoidance_tools/install/garage_road_model/share/garage_road_model/cmake/export_garage_road_model__rosidl_generator_cExport.cmake
+[23.182s] -- Installing: /opt/avoidance_tools/install/garage_road_model/share/garage_road_model/cmake/export_garage_road_model__rosidl_generator_cExport-release.cmake
+[23.182s] -- Installing: /opt/avoidance_tools/install/garage_road_model/share/garage_road_model/cmake/export_garage_road_model__rosidl_typesupport_fastrtps_cExport.cmake
+[23.182s] -- Installing: /opt/avoidance_tools/install/garage_road_model/share/garage_road_model/cmake/export_garage_road_model__rosidl_typesupport_fastrtps_cExport-release.cmake
+[23.182s] -- Installing: /opt/avoidance_tools/install/garage_road_model/share/garage_road_model/cmake/garage_road_model__rosidl_typesupport_introspection_cExport.cmake
+[23.182s] -- Installing: /opt/avoidance_tools/install/garage_road_model/share/garage_road_model/cmake/garage_road_model__rosidl_typesupport_introspection_cExport-release.cmake
+[23.182s] -- Installing: /opt/avoidance_tools/install/garage_road_model/share/garage_road_model/cmake/garage_road_model__rosidl_typesupport_cExport.cmake
+[23.182s] -- Installing: /opt/avoidance_tools/install/garage_road_model/share/garage_road_model/cmake/garage_road_model__rosidl_typesupport_cExport-release.cmake
+[23.183s] -- Installing: /opt/avoidance_tools/install/garage_road_model/share/garage_road_model/cmake/export_garage_road_model__rosidl_generator_cppExport.cmake
+[23.183s] -- Installing: /opt/avoidance_tools/install/garage_road_model/share/garage_road_model/cmake/export_garage_road_model__rosidl_typesupport_fastrtps_cppExport.cmake
+[23.183s] -- Installing: /opt/avoidance_tools/install/garage_road_model/share/garage_road_model/cmake/export_garage_road_model__rosidl_typesupport_fastrtps_cppExport-release.cmake
+[23.183s] -- Installing: /opt/avoidance_tools/install/garage_road_model/share/garage_road_model/cmake/garage_road_model__rosidl_typesupport_introspection_cppExport.cmake
+[23.183s] -- Installing: /opt/avoidance_tools/install/garage_road_model/share/garage_road_model/cmake/garage_road_model__rosidl_typesupport_introspection_cppExport-release.cmake
+[23.183s] -- Installing: /opt/avoidance_tools/install/garage_road_model/share/garage_road_model/cmake/garage_road_model__rosidl_typesupport_cppExport.cmake
+[23.183s] -- Installing: /opt/avoidance_tools/install/garage_road_model/share/garage_road_model/cmake/garage_road_model__rosidl_typesupport_cppExport-release.cmake
+[23.183s] -- Installing: /opt/avoidance_tools/install/garage_road_model/share/garage_road_model/cmake/export_garage_road_model__rosidl_generator_pyExport.cmake
+[23.184s] -- Installing: /opt/avoidance_tools/install/garage_road_model/share/garage_road_model/cmake/export_garage_road_model__rosidl_generator_pyExport-release.cmake
+[23.184s] -- Installing: /opt/avoidance_tools/install/garage_road_model/share/garage_road_model/cmake/export_road_model_coreExport.cmake
+[23.184s] -- Installing: /opt/avoidance_tools/install/garage_road_model/share/garage_road_model/cmake/export_road_model_coreExport-release.cmake
+[23.184s] -- Installing: /opt/avoidance_tools/install/garage_road_model/share/garage_road_model/cmake/rosidl_cmake-extras.cmake
+[23.184s] -- Installing: /opt/avoidance_tools/install/garage_road_model/share/garage_road_model/cmake/ament_cmake_export_dependencies-extras.cmake
+[23.184s] -- Installing: /opt/avoidance_tools/install/garage_road_model/share/garage_road_model/cmake/ament_cmake_export_include_directories-extras.cmake
+[23.184s] -- Installing: /opt/avoidance_tools/install/garage_road_model/share/garage_road_model/cmake/ament_cmake_export_libraries-extras.cmake
+[23.184s] -- Installing: /opt/avoidance_tools/install/garage_road_model/share/garage_road_model/cmake/ament_cmake_export_targets-extras.cmake
+[23.184s] -- Installing: /opt/avoidance_tools/install/garage_road_model/share/garage_road_model/cmake/rosidl_cmake_export_typesupport_targets-extras.cmake
+[23.184s] -- Installing: /opt/avoidance_tools/install/garage_road_model/share/garage_road_model/cmake/rosidl_cmake_export_typesupport_libraries-extras.cmake
+[23.184s] -- Installing: /opt/avoidance_tools/install/garage_road_model/share/garage_road_model/cmake/garage_road_modelConfig.cmake
+[23.184s] -- Installing: /opt/avoidance_tools/install/garage_road_model/share/garage_road_model/cmake/garage_road_modelConfig-version.cmake
+[23.184s] -- Installing: /opt/avoidance_tools/install/garage_road_model/share/garage_road_model/package.xml
+[23.186s] Invoked command in '/opt/avoidance_tools/build/garage_road_model' returned '0': AMENT_PREFIX_PATH=/opt/avoidance_tools/install/garage_utils_msgs:/opt/avoidance_tools/install/capella_ros_msg:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/opt/avoidance_tools/install/garage_utils_msgs:/opt/avoidance_tools/install/capella_ros_msg:/opt/ros/humble:${CMAKE_PREFIX_PATH} LD_LIBRARY_PATH=/opt/avoidance_tools/install/garage_utils_msgs/lib:/opt/avoidance_tools/install/capella_ros_msg/lib:${LD_LIBRARY_PATH} PYTHONPATH=/opt/avoidance_tools/install/garage_utils_msgs/local/lib/python3.10/dist-packages:/opt/avoidance_tools/install/capella_ros_msg/local/lib/python3.10/dist-packages:${PYTHONPATH} /usr/bin/cmake --install /opt/avoidance_tools/build/garage_road_model

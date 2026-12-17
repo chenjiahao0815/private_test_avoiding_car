@@ -1,0 +1,33 @@
+// generated from rosidl_adapter/resource/action.idl.em
+// with input from capella_ros_msg/action/FollowPerson.action
+// generated code does not contain a copyright notice
+
+
+module capella_ros_msg {
+  module action {
+    @verbatim (language="comment", text=
+      "Request" "\n"
+      "启动跟随时，搜索跟随目标超时时间")
+    struct FollowPerson_Goal {
+      float start_timeout;
+
+      @verbatim (language="comment", text=
+        "跟随中，搜索跟随目标超时时间")
+      float execute_timeout;
+    };
+    @verbatim (language="comment", text=
+      "Result" "\n"
+      "执行跟随时超时退出：true; 启动跟随时超时退出：false")
+    struct FollowPerson_Result {
+      boolean exit;
+    };
+    @verbatim (language="comment", text=
+      "目标跟随的执行状态:" "\n"
+      "0: 正在寻找目标;" "\n"
+      "1: 正在跟随目标;" "\n"
+      "2: 目标丢失，正在重新寻找目标")
+    struct FollowPerson_Feedback {
+      uint8 status;
+    };
+  };
+};

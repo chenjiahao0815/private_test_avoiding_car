@@ -1,0 +1,217 @@
+[0.009s] Invoking command in '/opt/avoidance_tools/build/garage_utils': AMENT_PREFIX_PATH=/opt/avoidance_tools/install/garage_road_model:/opt/avoidance_tools/install/garage_utils_msgs:/opt/avoidance_tools/install/capella_ros_msg:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/opt/avoidance_tools/install/garage_road_model:/opt/avoidance_tools/install/garage_utils_msgs:/opt/avoidance_tools/install/capella_ros_msg:/opt/ros/humble:${CMAKE_PREFIX_PATH} LD_LIBRARY_PATH=/opt/avoidance_tools/install/garage_road_model/lib:/opt/avoidance_tools/install/garage_utils_msgs/lib:/opt/avoidance_tools/install/capella_ros_msg/lib:${LD_LIBRARY_PATH} PYTHONPATH=/opt/avoidance_tools/install/garage_road_model/local/lib/python3.10/dist-packages:/opt/avoidance_tools/install/garage_utils_msgs/local/lib/python3.10/dist-packages:/opt/avoidance_tools/install/capella_ros_msg/local/lib/python3.10/dist-packages:${PYTHONPATH} /usr/bin/cmake /opt/avoidance_tools/src/garage_avoidance_pkg/garage_utils -DBUILD_TESTING=OFF -DCMAKE_BUILD_TYPE=Release -DCMAKE_INSTALL_PREFIX=/opt/avoidance_tools/install/garage_utils
+[0.042s] -- The C compiler identification is GNU 11.4.0
+[0.076s] -- The CXX compiler identification is GNU 11.4.0
+[0.080s] -- Detecting C compiler ABI info
+[0.124s] -- Detecting C compiler ABI info - done
+[0.127s] -- Check for working C compiler: /usr/bin/cc - skipped
+[0.127s] -- Detecting C compile features
+[0.127s] -- Detecting C compile features - done
+[0.129s] -- Detecting CXX compiler ABI info
+[0.179s] -- Detecting CXX compiler ABI info - done
+[0.183s] -- Check for working CXX compiler: /usr/bin/c++ - skipped
+[0.183s] -- Detecting CXX compile features
+[0.183s] -- Detecting CXX compile features - done
+[0.185s] -- Found ament_cmake: 1.3.10 (/opt/ros/humble/share/ament_cmake/cmake)
+[0.280s] -- Found Python3: /usr/bin/python3 (found version "3.10.12") found components: Interpreter 
+[0.338s] -- Found rclcpp: 16.0.10 (/opt/ros/humble/share/rclcpp/cmake)
+[0.366s] -- Found rosidl_generator_c: 3.1.5 (/opt/ros/humble/share/rosidl_generator_c/cmake)
+[0.369s] -- Found rosidl_adapter: 3.1.5 (/opt/ros/humble/share/rosidl_adapter/cmake)
+[0.375s] -- Found rosidl_generator_cpp: 3.1.5 (/opt/ros/humble/share/rosidl_generator_cpp/cmake)
+[0.383s] -- Using all available rosidl_typesupport_c: rosidl_typesupport_fastrtps_c;rosidl_typesupport_introspection_c
+[0.393s] -- Using all available rosidl_typesupport_cpp: rosidl_typesupport_fastrtps_cpp;rosidl_typesupport_introspection_cpp
+[0.423s] -- Found rmw_implementation_cmake: 6.1.2 (/opt/ros/humble/share/rmw_implementation_cmake/cmake)
+[0.425s] -- Found rmw_cyclonedds_cpp: 1.3.4 (/opt/ros/humble/share/rmw_cyclonedds_cpp/cmake)
+[0.439s] -- Using RMW implementation 'rmw_cyclonedds_cpp' as default
+[0.446s] -- Looking for pthread.h
+[0.491s] -- Looking for pthread.h - found
+[0.492s] -- Performing Test CMAKE_HAVE_LIBC_PTHREAD
+[0.537s] -- Performing Test CMAKE_HAVE_LIBC_PTHREAD - Success
+[0.537s] -- Found Threads: TRUE  
+[0.570s] -- Found rclcpp_action: 16.0.10 (/opt/ros/humble/share/rclcpp_action/cmake)
+[0.592s] -- Found rclcpp_components: 16.0.10 (/opt/ros/humble/share/rclcpp_components/cmake)
+[0.610s] -- Found garage_utils_msgs: 0.0.0 (/opt/avoidance_tools/install/garage_utils_msgs/share/garage_utils_msgs/cmake)
+[0.666s] -- Found garage_road_model: 0.1.0 (/opt/avoidance_tools/install/garage_road_model/share/garage_road_model/cmake)
+[0.692s] -- Found nav2_msgs: 1.1.20 (/opt/ros/humble/share/nav2_msgs/cmake)
+[0.705s] -- Found tf2_geometry_msgs: 0.25.8 (/opt/ros/humble/share/tf2_geometry_msgs/cmake)
+[0.712s] -- Found eigen3_cmake_module: 0.1.1 (/opt/ros/humble/share/eigen3_cmake_module/cmake)
+[0.713s] -- Found Eigen3: TRUE (found version "3.4.0") 
+[0.713s] -- Ensuring Eigen3 include directory is part of orocos-kdl CMake target
+[0.739s] -- Found nav2_util: 1.1.20 (/opt/ros/humble/share/nav2_util/cmake)
+[0.900s] -- Configuring done
+[1.028s] -- Generating done
+[1.030s] -- Build files have been written to: /opt/avoidance_tools/build/garage_utils
+[1.037s] Invoked command in '/opt/avoidance_tools/build/garage_utils' returned '0': AMENT_PREFIX_PATH=/opt/avoidance_tools/install/garage_road_model:/opt/avoidance_tools/install/garage_utils_msgs:/opt/avoidance_tools/install/capella_ros_msg:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/opt/avoidance_tools/install/garage_road_model:/opt/avoidance_tools/install/garage_utils_msgs:/opt/avoidance_tools/install/capella_ros_msg:/opt/ros/humble:${CMAKE_PREFIX_PATH} LD_LIBRARY_PATH=/opt/avoidance_tools/install/garage_road_model/lib:/opt/avoidance_tools/install/garage_utils_msgs/lib:/opt/avoidance_tools/install/capella_ros_msg/lib:${LD_LIBRARY_PATH} PYTHONPATH=/opt/avoidance_tools/install/garage_road_model/local/lib/python3.10/dist-packages:/opt/avoidance_tools/install/garage_utils_msgs/local/lib/python3.10/dist-packages:/opt/avoidance_tools/install/capella_ros_msg/local/lib/python3.10/dist-packages:${PYTHONPATH} /usr/bin/cmake /opt/avoidance_tools/src/garage_avoidance_pkg/garage_utils -DBUILD_TESTING=OFF -DCMAKE_BUILD_TYPE=Release -DCMAKE_INSTALL_PREFIX=/opt/avoidance_tools/install/garage_utils
+[1.038s] Invoking command in '/opt/avoidance_tools/build/garage_utils': AMENT_PREFIX_PATH=/opt/avoidance_tools/install/garage_road_model:/opt/avoidance_tools/install/garage_utils_msgs:/opt/avoidance_tools/install/capella_ros_msg:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/opt/avoidance_tools/install/garage_road_model:/opt/avoidance_tools/install/garage_utils_msgs:/opt/avoidance_tools/install/capella_ros_msg:/opt/ros/humble:${CMAKE_PREFIX_PATH} LD_LIBRARY_PATH=/opt/avoidance_tools/install/garage_road_model/lib:/opt/avoidance_tools/install/garage_utils_msgs/lib:/opt/avoidance_tools/install/capella_ros_msg/lib:${LD_LIBRARY_PATH} PYTHONPATH=/opt/avoidance_tools/install/garage_road_model/local/lib/python3.10/dist-packages:/opt/avoidance_tools/install/garage_utils_msgs/local/lib/python3.10/dist-packages:/opt/avoidance_tools/install/capella_ros_msg/local/lib/python3.10/dist-packages:${PYTHONPATH} /usr/bin/cmake --build /opt/avoidance_tools/build/garage_utils
+[1.072s] [  9%] Building CXX object CMakeFiles/shortest_path_search.dir/src/shortest_path_search.cpp.o
+[1.072s] [  9%] Building CXX object CMakeFiles/generate_model.dir/src/generate_model.cpp.o
+[2.498s] /opt/avoidance_tools/src/garage_avoidance_pkg/garage_utils/src/shortest_path_search.cpp: In member function ‘std::vector<int> garage_utils_pkg::ShortestPathSearch::generate_path1(const std::vector<garage_utils_pkg::EnhancedPoint>&)’:
+[2.498s] /opt/avoidance_tools/src/garage_avoidance_pkg/garage_utils/src/shortest_path_search.cpp:96:9: warning: no return statement in function returning non-void [-Wreturn-type]
+[2.498s]    96 |         }
+[2.498s]       |         ^
+[2.498s] /opt/avoidance_tools/src/garage_avoidance_pkg/garage_utils/src/shortest_path_search.cpp: In member function ‘std::vector<int> garage_utils_pkg::ShortestPathSearch::generate_path2(const std::vector<garage_utils_pkg::EnhancedPoint>&)’:
+[2.498s] /opt/avoidance_tools/src/garage_avoidance_pkg/garage_utils/src/shortest_path_search.cpp:101:9: warning: no return statement in function returning non-void [-Wreturn-type]
+[2.498s]   101 |         }
+[2.498s]       |         ^
+[2.498s] /opt/avoidance_tools/src/garage_avoidance_pkg/garage_utils/src/shortest_path_search.cpp:98:95: warning: unused parameter ‘points’ [-Wunused-parameter]
+[2.498s]    98 |         std::vector<int> ShortestPathSearch::generate_path2(const std::vector<EnhancedPoint>& points) // 深度优先，不存在环路，多个子结点时，深度低的优先。
+[2.498s]       |                                                             ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^~~~~~
+[2.518s] /opt/avoidance_tools/src/garage_avoidance_pkg/garage_utils/src/generate_model.cpp: In member function ‘void garage_utils_pkg::GenerateModel::merge_edges(std::vector<garage_utils_pkg::Edge>&, const int&, const std::vector<garage_utils_pkg::Edge>&)’:
+[2.519s] /opt/avoidance_tools/src/garage_avoidance_pkg/garage_utils/src/generate_model.cpp:384:39: warning: comparison of integer expressions of different signedness: ‘const int’ and ‘std::vector<garage_utils_pkg::Edge>::size_type’ {aka ‘long unsigned int’} [-Wsign-compare]
+[2.519s]   384 |                 assert_(index_compare < edges_origin.size(), "index_compare shall less than vector edges_origin's size.");
+[2.519s]       |                         ~~~~~~~~~~~~~~^~~~~~~~~~~~~~~~~~~~~
+[2.522s] In file included from /opt/ros/humble/include/rclcpp/rclcpp/logging.hpp:24,
+[2.522s]                  from /opt/ros/humble/include/rclcpp/rclcpp/client.hpp:40,
+[2.522s]                  from /opt/ros/humble/include/rclcpp/rclcpp/callback_group.hpp:24,
+[2.522s]                  from /opt/ros/humble/include/rclcpp/rclcpp/any_executable.hpp:20,
+[2.522s]                  from /opt/ros/humble/include/rclcpp/rclcpp/memory_strategy.hpp:25,
+[2.522s]                  from /opt/ros/humble/include/rclcpp/rclcpp/memory_strategies.hpp:18,
+[2.522s]                  from /opt/ros/humble/include/rclcpp/rclcpp/executor_options.hpp:20,
+[2.522s]                  from /opt/ros/humble/include/rclcpp/rclcpp/executor.hpp:37,
+[2.522s]                  from /opt/ros/humble/include/rclcpp/rclcpp/executors/multi_threaded_executor.hpp:25,
+[2.522s]                  from /opt/ros/humble/include/rclcpp/rclcpp/executors.hpp:21,
+[2.522s]                  from /opt/ros/humble/include/rclcpp/rclcpp/rclcpp.hpp:155,
+[2.522s]                  from /opt/avoidance_tools/src/garage_avoidance_pkg/garage_utils/include/garage_utils/generate_model.hpp:5,
+[2.522s]                  from /opt/avoidance_tools/src/garage_avoidance_pkg/garage_utils/src/generate_model.cpp:1:
+[2.522s] /opt/avoidance_tools/src/garage_avoidance_pkg/garage_utils/src/generate_model.cpp: In member function ‘void garage_utils_pkg::GenerateModel::process_intersected_edges(garage_utils_pkg::Edge&, garage_utils_pkg::Edge&, std::vector<garage_utils_pkg::Edge>&, std::vector<garage_utils_pkg::EnhancedPoint>&)’:
+[2.522s] /opt/avoidance_tools/src/garage_avoidance_pkg/garage_utils/src/generate_model.cpp:514:50: warning: format ‘%d’ expects argument of type ‘int’, but argument 5 has type ‘size_t’ {aka ‘long unsigned int’} [-Wformat=]
+[2.522s]   514 |                 RCLCPP_INFO(node_->get_logger(), " [generate_model] in points_origin_vec, the intersection_index : %d, coord: (%.1f, %.1f)", index_intersection, pt_intersection.first, pt_intersection.second);
+[2.522s]       |                                                  ^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~  ~~~~~~~~~~~~~~~~~~
+[2.522s]       |                                                                                                                                              |
+[2.522s]       |                                                                                                                                              size_t {aka long unsigned int}
+[2.522s] /opt/avoidance_tools/src/garage_avoidance_pkg/garage_utils/src/generate_model.cpp:514:117: note: format string is defined here
+[2.522s]   514 |                 RCLCPP_INFO(node_->get_logger(), " [generate_model] in points_origin_vec, the intersection_index : %d, coord: (%.1f, %.1f)", index_intersection, pt_intersection.first, pt_intersection.second);
+[2.522s]       |                                                                                                                    ~^
+[2.522s]       |                                                                                                                     |
+[2.522s]       |                                                                                                                     int
+[2.522s]       |                                                                                                                    %ld
+[3.273s] [ 13%] Linking CXX shared library libshortest_path_search.so
+[3.397s] [ 13%] Built target shortest_path_search
+[3.412s] [ 18%] Building CXX object CMakeFiles/generate_path.dir/src/generate_path.cpp.o
+[3.537s] /opt/avoidance_tools/src/garage_avoidance_pkg/garage_utils/src/generate_model.cpp: In member function ‘void garage_utils_pkg::GenerateModel::generate_middle_long_line(garage_utils_pkg::EnhancedRect&)’:
+[3.537s] /opt/avoidance_tools/src/garage_avoidance_pkg/garage_utils/src/generate_model.cpp:208:52: warning: ‘index_end’ may be used uninitialized in this function [-Wmaybe-uninitialized]
+[3.537s]   208 |                 pt1.first = rect.vertices[index_end].x;
+[3.537s]       |                                                    ^
+[3.537s] /opt/avoidance_tools/src/garage_avoidance_pkg/garage_utils/src/generate_model.cpp:206:54: warning: ‘index_start’ may be used uninitialized in this function [-Wmaybe-uninitialized]
+[3.537s]   206 |                 pt0.first = rect.vertices[index_start].x;
+[3.537s]       |                                                      ^
+[3.690s] /opt/avoidance_tools/src/garage_avoidance_pkg/garage_utils/src/generate_model.cpp: In member function ‘void garage_utils_pkg::GenerateModel::process_intersected_edges(garage_utils_pkg::Edge&, garage_utils_pkg::Edge&, std::vector<garage_utils_pkg::Edge>&, std::vector<garage_utils_pkg::EnhancedPoint>&)’:
+[3.691s] /opt/avoidance_tools/src/garage_avoidance_pkg/garage_utils/src/generate_model.cpp:726:33: warning: ‘edge_intersection.garage_utils_pkg::Edge::pt1_index’ may be used uninitialized in this function [-Wmaybe-uninitialized]
+[3.691s]   726 |                                 if (body_is_old_edge)  // 除了交点，只需要增加一个点（edge_new的另一个点）
+[3.691s]       |                                 ^~
+[3.691s] /opt/avoidance_tools/src/garage_avoidance_pkg/garage_utils/src/generate_model.cpp:566:33: warning: ‘index_intersection’ may be used uninitialized in this function [-Wmaybe-uninitialized]
+[3.691s]   566 |                                 if (index_intersection > 1) // 初始的相交顶点取在edge_old上,对edge_old的处理只需更新points中对应的点的坐标值。
+[3.691s]       |                                 ^~
+[4.300s] [ 22%] Linking CXX shared library libgenerate_model.so
+[4.424s] [ 22%] Built target generate_model
+[4.438s] [ 27%] Building CXX object CMakeFiles/compute_right_edge_path_server_node.dir/rclcpp_components/node_main_compute_right_edge_path_server_node.cpp.o
+[5.189s] /opt/avoidance_tools/src/garage_avoidance_pkg/garage_utils/src/generate_path.cpp: In member function ‘bool garage_utils_pkg::GeneratePath::isPointInPolygon(double, double, std::vector<garage_utils_pkg::Vertex>)’:
+[5.189s] /opt/avoidance_tools/src/garage_avoidance_pkg/garage_utils/src/generate_path.cpp:618:30: warning: unused variable ‘infinity’ [-Wunused-variable]
+[5.189s]   618 |                 const double infinity = std::numeric_limits<double>::max();
+[5.189s]       |                              ^~~~~~~~
+[6.367s] [ 31%] Building CXX object CMakeFiles/generate_path.dir/src/footprint_check.cpp.o
+[6.410s] [ 36%] Linking CXX executable compute_right_edge_path_server_node
+[6.474s] [ 36%] Built target compute_right_edge_path_server_node
+[6.488s] [ 40%] Building CXX object CMakeFiles/test_generate_model.dir/src/test_generate_model.cpp.o
+[8.285s] [ 45%] Building CXX object CMakeFiles/generate_path.dir/src/fitted_edge_path.cpp.o
+[8.621s] [ 50%] Linking CXX executable test_generate_model
+[8.742s] [ 50%] Built target test_generate_model
+[8.758s] [ 54%] Building CXX object CMakeFiles/test_shortest_path_search.dir/src/test_shortest_path_search.cpp.o
+[10.794s] [ 59%] Linking CXX executable test_shortest_path_search
+[10.897s] [ 59%] Built target test_shortest_path_search
+[10.911s] [ 63%] Building CXX object CMakeFiles/test_find_car_avoidance_point.dir/src/test_find_car_avoidance_point.cpp.o
+[11.540s] [ 68%] Linking CXX shared library libgenerate_path.so
+[11.659s] [ 68%] Built target generate_path
+[11.674s] [ 72%] Building CXX object CMakeFiles/compute_right_edge_path_server.dir/src/compute_right_edge_path.cpp.o
+[13.739s] In file included from /opt/avoidance_tools/src/garage_avoidance_pkg/garage_utils/src/compute_right_edge_path.cpp:1:
+[13.739s] /opt/avoidance_tools/src/garage_avoidance_pkg/garage_utils/include/garage_utils/compute_right_edge_path.hpp: In member function ‘int garage_utils_pkg::ComputeRightEdgePathActionServer::selectRightEdge(const garage_utils_pkg::EnhancedRect&, const std::pair<double, double>&)’:
+[13.739s] /opt/avoidance_tools/src/garage_avoidance_pkg/garage_utils/include/garage_utils/compute_right_edge_path.hpp:99:23: warning: comparison of integer expressions of different signedness: ‘int’ and ‘std::vector<std::pair<long unsigned int, long unsigned int> >::size_type’ {aka ‘long unsigned int’} [-Wsign-compare]
+[13.739s]    99 |     for (int i = 0; i < rect.edges.size(); ++i)
+[13.739s]       |                     ~~^~~~~~~~~~~~~~~~~~~
+[17.899s] [ 77%] Linking CXX executable test_find_car_avoidance_point
+[18.043s] [ 77%] Built target test_find_car_avoidance_point
+[18.057s] [ 81%] Building CXX object CMakeFiles/test_generate_path.dir/src/test_generate_path.cpp.o
+[19.562s] In file included from /opt/ros/humble/include/rclcpp/rclcpp/logging.hpp:24,
+[19.562s]                  from /opt/ros/humble/include/rclcpp/rclcpp/client.hpp:40,
+[19.562s]                  from /opt/ros/humble/include/rclcpp/rclcpp/callback_group.hpp:24,
+[19.562s]                  from /opt/ros/humble/include/rclcpp/rclcpp/any_executable.hpp:20,
+[19.562s]                  from /opt/ros/humble/include/rclcpp/rclcpp/memory_strategy.hpp:25,
+[19.562s]                  from /opt/ros/humble/include/rclcpp/rclcpp/memory_strategies.hpp:18,
+[19.562s]                  from /opt/ros/humble/include/rclcpp/rclcpp/executor_options.hpp:20,
+[19.562s]                  from /opt/ros/humble/include/rclcpp/rclcpp/executor.hpp:37,
+[19.562s]                  from /opt/ros/humble/include/rclcpp/rclcpp/executors/multi_threaded_executor.hpp:25,
+[19.562s]                  from /opt/ros/humble/include/rclcpp/rclcpp/executors.hpp:21,
+[19.562s]                  from /opt/ros/humble/include/rclcpp/rclcpp/rclcpp.hpp:155,
+[19.562s]                  from /opt/avoidance_tools/src/garage_avoidance_pkg/garage_utils/include/garage_utils/generate_path.hpp:6,
+[19.562s]                  from /opt/avoidance_tools/src/garage_avoidance_pkg/garage_utils/src/test_generate_path.cpp:1:
+[19.562s] /opt/avoidance_tools/src/garage_avoidance_pkg/garage_utils/src/test_generate_path.cpp: In function ‘int main(int, char**)’:
+[19.562s] /opt/avoidance_tools/src/garage_avoidance_pkg/garage_utils/src/test_generate_path.cpp:115:65: warning: format ‘%zd’ expects argument of type ‘signed size_t’, but argument 5 has type ‘__gnu_cxx::__alloc_traits<std::allocator<int>, int>::value_type’ {aka ‘int’} [-Wformat=]
+[19.562s]   115 |                                 RCLCPP_INFO(node->get_logger(), "order: %zd", order[i]);
+[19.562s]       |                                                                 ^~~~~~~~~~~~
+[19.562s] /opt/avoidance_tools/src/garage_avoidance_pkg/garage_utils/src/test_generate_path.cpp:115:75: note: format string is defined here
+[19.562s]   115 |                                 RCLCPP_INFO(node->get_logger(), "order: %zd", order[i]);
+[19.562s]       |                                                                         ~~^
+[19.562s]       |                                                                           |
+[19.563s]       |                                                                           long int
+[19.563s]       |                                                                         %d
+[21.459s] [ 86%] Linking CXX executable test_generate_path
+[21.582s] [ 86%] Built target test_generate_path
+[21.598s] [ 90%] Building CXX object CMakeFiles/test_compute_right_edge_path.dir/src/test_compute_right_edge_path.cpp.o
+[24.619s] [ 95%] Linking CXX executable test_compute_right_edge_path
+[24.735s] [ 95%] Built target test_compute_right_edge_path
+[25.117s] [100%] Linking CXX shared library libcompute_right_edge_path_server.so
+[25.345s] [100%] Built target compute_right_edge_path_server
+[25.353s] Invoked command in '/opt/avoidance_tools/build/garage_utils' returned '0': AMENT_PREFIX_PATH=/opt/avoidance_tools/install/garage_road_model:/opt/avoidance_tools/install/garage_utils_msgs:/opt/avoidance_tools/install/capella_ros_msg:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/opt/avoidance_tools/install/garage_road_model:/opt/avoidance_tools/install/garage_utils_msgs:/opt/avoidance_tools/install/capella_ros_msg:/opt/ros/humble:${CMAKE_PREFIX_PATH} LD_LIBRARY_PATH=/opt/avoidance_tools/install/garage_road_model/lib:/opt/avoidance_tools/install/garage_utils_msgs/lib:/opt/avoidance_tools/install/capella_ros_msg/lib:${LD_LIBRARY_PATH} PYTHONPATH=/opt/avoidance_tools/install/garage_road_model/local/lib/python3.10/dist-packages:/opt/avoidance_tools/install/garage_utils_msgs/local/lib/python3.10/dist-packages:/opt/avoidance_tools/install/capella_ros_msg/local/lib/python3.10/dist-packages:${PYTHONPATH} /usr/bin/cmake --build /opt/avoidance_tools/build/garage_utils
+[25.388s] Invoking command in '/opt/avoidance_tools/build/garage_utils': AMENT_PREFIX_PATH=/opt/avoidance_tools/install/garage_road_model:/opt/avoidance_tools/install/garage_utils_msgs:/opt/avoidance_tools/install/capella_ros_msg:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/opt/avoidance_tools/install/garage_road_model:/opt/avoidance_tools/install/garage_utils_msgs:/opt/avoidance_tools/install/capella_ros_msg:/opt/ros/humble:${CMAKE_PREFIX_PATH} LD_LIBRARY_PATH=/opt/avoidance_tools/install/garage_road_model/lib:/opt/avoidance_tools/install/garage_utils_msgs/lib:/opt/avoidance_tools/install/capella_ros_msg/lib:${LD_LIBRARY_PATH} PYTHONPATH=/opt/avoidance_tools/install/garage_road_model/local/lib/python3.10/dist-packages:/opt/avoidance_tools/install/garage_utils_msgs/local/lib/python3.10/dist-packages:/opt/avoidance_tools/install/capella_ros_msg/local/lib/python3.10/dist-packages:${PYTHONPATH} /usr/bin/cmake --install /opt/avoidance_tools/build/garage_utils
+[25.394s] -- Install configuration: "Release"
+[25.394s] -- Installing: /opt/avoidance_tools/install/garage_utils/lib/garage_utils/compute_right_edge_path_server_node
+[25.394s] -- Set runtime path of "/opt/avoidance_tools/install/garage_utils/lib/garage_utils/compute_right_edge_path_server_node" to ""
+[25.394s] -- Installing: /opt/avoidance_tools/install/garage_utils/lib/libcompute_right_edge_path_server.so
+[25.396s] -- Set runtime path of "/opt/avoidance_tools/install/garage_utils/lib/libcompute_right_edge_path_server.so" to ""
+[25.396s] -- Installing: /opt/avoidance_tools/install/garage_utils/bin/test_compute_right_edge_path
+[25.396s] -- Set runtime path of "/opt/avoidance_tools/install/garage_utils/bin/test_compute_right_edge_path" to ""
+[25.396s] -- Installing: /opt/avoidance_tools/install/garage_utils/lib/libgenerate_model.so
+[25.397s] -- Set runtime path of "/opt/avoidance_tools/install/garage_utils/lib/libgenerate_model.so" to ""
+[25.397s] -- Installing: /opt/avoidance_tools/install/garage_utils/bin/test_generate_model
+[25.397s] -- Set runtime path of "/opt/avoidance_tools/install/garage_utils/bin/test_generate_model" to ""
+[25.397s] -- Installing: /opt/avoidance_tools/install/garage_utils/lib/libshortest_path_search.so
+[25.397s] -- Set runtime path of "/opt/avoidance_tools/install/garage_utils/lib/libshortest_path_search.so" to ""
+[25.397s] -- Installing: /opt/avoidance_tools/install/garage_utils/bin/test_shortest_path_search
+[25.397s] -- Set runtime path of "/opt/avoidance_tools/install/garage_utils/bin/test_shortest_path_search" to ""
+[25.397s] -- Installing: /opt/avoidance_tools/install/garage_utils/lib/libgenerate_path.so
+[25.398s] -- Set runtime path of "/opt/avoidance_tools/install/garage_utils/lib/libgenerate_path.so" to ""
+[25.398s] -- Up-to-date: /opt/avoidance_tools/install/garage_utils/lib/libgenerate_path.so
+[25.398s] -- Installing: /opt/avoidance_tools/install/garage_utils/bin/test_generate_path
+[25.398s] -- Set runtime path of "/opt/avoidance_tools/install/garage_utils/bin/test_generate_path" to ""
+[25.398s] -- Installing: /opt/avoidance_tools/install/garage_utils/bin/test_find_car_avoidance_point
+[25.399s] -- Set runtime path of "/opt/avoidance_tools/install/garage_utils/bin/test_find_car_avoidance_point" to ""
+[25.399s] -- Installing: /opt/avoidance_tools/install/garage_utils/share/garage_utils/launch
+[25.399s] -- Installing: /opt/avoidance_tools/install/garage_utils/share/garage_utils/launch/compute_right_edge_path.launch.py
+[25.399s] -- Installing: /opt/avoidance_tools/install/garage_utils/share/garage_utils/params
+[25.399s] -- Installing: /opt/avoidance_tools/install/garage_utils/share/garage_utils/params/config.yaml
+[25.399s] -- Installing: /opt/avoidance_tools/install/garage_utils/lib/garage_utils/test_generate_model
+[25.400s] -- Set runtime path of "/opt/avoidance_tools/install/garage_utils/lib/garage_utils/test_generate_model" to ""
+[25.400s] -- Installing: /opt/avoidance_tools/install/garage_utils/lib/garage_utils/test_shortest_path_search
+[25.400s] -- Set runtime path of "/opt/avoidance_tools/install/garage_utils/lib/garage_utils/test_shortest_path_search" to ""
+[25.400s] -- Installing: /opt/avoidance_tools/install/garage_utils/lib/garage_utils/test_generate_path
+[25.400s] -- Set runtime path of "/opt/avoidance_tools/install/garage_utils/lib/garage_utils/test_generate_path" to ""
+[25.400s] -- Installing: /opt/avoidance_tools/install/garage_utils/lib/garage_utils/test_compute_right_edge_path
+[25.401s] -- Set runtime path of "/opt/avoidance_tools/install/garage_utils/lib/garage_utils/test_compute_right_edge_path" to ""
+[25.401s] -- Installing: /opt/avoidance_tools/install/garage_utils/lib/garage_utils/test_find_car_avoidance_point
+[25.401s] -- Set runtime path of "/opt/avoidance_tools/install/garage_utils/lib/garage_utils/test_find_car_avoidance_point" to ""
+[25.401s] -- Installing: /opt/avoidance_tools/install/garage_utils/share/ament_index/resource_index/package_run_dependencies/garage_utils
+[25.402s] -- Installing: /opt/avoidance_tools/install/garage_utils/share/ament_index/resource_index/parent_prefix_path/garage_utils
+[25.402s] -- Installing: /opt/avoidance_tools/install/garage_utils/share/garage_utils/environment/ament_prefix_path.sh
+[25.402s] -- Installing: /opt/avoidance_tools/install/garage_utils/share/garage_utils/environment/ament_prefix_path.dsv
+[25.402s] -- Installing: /opt/avoidance_tools/install/garage_utils/share/garage_utils/environment/path.sh
+[25.402s] -- Installing: /opt/avoidance_tools/install/garage_utils/share/garage_utils/environment/path.dsv
+[25.403s] -- Installing: /opt/avoidance_tools/install/garage_utils/share/garage_utils/local_setup.bash
+[25.403s] -- Installing: /opt/avoidance_tools/install/garage_utils/share/garage_utils/local_setup.sh
+[25.403s] -- Installing: /opt/avoidance_tools/install/garage_utils/share/garage_utils/local_setup.zsh
+[25.403s] -- Installing: /opt/avoidance_tools/install/garage_utils/share/garage_utils/local_setup.dsv
+[25.403s] -- Installing: /opt/avoidance_tools/install/garage_utils/share/garage_utils/package.dsv
+[25.403s] -- Installing: /opt/avoidance_tools/install/garage_utils/share/ament_index/resource_index/packages/garage_utils
+[25.403s] -- Installing: /opt/avoidance_tools/install/garage_utils/share/ament_index/resource_index/rclcpp_components/garage_utils
+[25.404s] -- Installing: /opt/avoidance_tools/install/garage_utils/share/garage_utils/cmake/garage_utilsConfig.cmake
+[25.404s] -- Installing: /opt/avoidance_tools/install/garage_utils/share/garage_utils/cmake/garage_utilsConfig-version.cmake
+[25.404s] -- Installing: /opt/avoidance_tools/install/garage_utils/share/garage_utils/package.xml
+[25.405s] Invoked command in '/opt/avoidance_tools/build/garage_utils' returned '0': AMENT_PREFIX_PATH=/opt/avoidance_tools/install/garage_road_model:/opt/avoidance_tools/install/garage_utils_msgs:/opt/avoidance_tools/install/capella_ros_msg:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/opt/avoidance_tools/install/garage_road_model:/opt/avoidance_tools/install/garage_utils_msgs:/opt/avoidance_tools/install/capella_ros_msg:/opt/ros/humble:${CMAKE_PREFIX_PATH} LD_LIBRARY_PATH=/opt/avoidance_tools/install/garage_road_model/lib:/opt/avoidance_tools/install/garage_utils_msgs/lib:/opt/avoidance_tools/install/capella_ros_msg/lib:${LD_LIBRARY_PATH} PYTHONPATH=/opt/avoidance_tools/install/garage_road_model/local/lib/python3.10/dist-packages:/opt/avoidance_tools/install/garage_utils_msgs/local/lib/python3.10/dist-packages:/opt/avoidance_tools/install/capella_ros_msg/local/lib/python3.10/dist-packages:${PYTHONPATH} /usr/bin/cmake --install /opt/avoidance_tools/build/garage_utils

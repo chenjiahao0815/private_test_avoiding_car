@@ -1,0 +1,25 @@
+// generated from rosidl_adapter/resource/action.idl.em
+// with input from capella_ros_msg/action/RelocalizationSpin.action
+// generated code does not contain a copyright notice
+
+
+module capella_ros_msg {
+  module action {
+    @verbatim (language="comment", text=
+      "gola defination" "\n"
+      " spin until target localization score")
+    struct RelocalizationSpin_Goal {
+      float target;
+    };
+    @verbatim (language="comment", text=
+      "result defination")
+    struct RelocalizationSpin_Result {
+      float final_localization_score;
+    };
+    @verbatim (language="comment", text=
+      "feedback defination")
+    struct RelocalizationSpin_Feedback {
+      float localizaiton_score;
+    };
+  };
+};

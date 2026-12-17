@@ -1,0 +1,49 @@
+﻿// NOLINT: This file starts with a BOM since it contain non-ASCII characters
+// generated from rosidl_generator_c/resource/idl__struct.h.em
+// with input from capella_ros_msg:msg/ParameterRuntime.idl
+// generated code does not contain a copyright notice
+
+#ifndef CAPELLA_ROS_MSG__MSG__DETAIL__PARAMETER_RUNTIME__STRUCT_H_
+#define CAPELLA_ROS_MSG__MSG__DETAIL__PARAMETER_RUNTIME__STRUCT_H_
+
+#ifdef __cplusplus
+extern "C"
+{
+#endif
+
+#include <stdbool.h>
+#include <stddef.h>
+#include <stdint.h>
+
+
+// Constants defined in the message
+
+// Include directives for member types
+// Member 'parameter_name'
+// Member 'value'
+#include "rosidl_runtime_c/string.h"
+
+/// Struct defined in msg/ParameterRuntime in the package capella_ros_msg.
+typedef struct capella_ros_msg__msg__ParameterRuntime
+{
+  /// 参数名称 如：/serial_port_node/.../linear_scale
+  rosidl_runtime_c__String parameter_name;
+  /// 参数默认值 如："1.01"
+  rosidl_runtime_c__String value;
+} capella_ros_msg__msg__ParameterRuntime;
+
+// Struct for a sequence of capella_ros_msg__msg__ParameterRuntime.
+typedef struct capella_ros_msg__msg__ParameterRuntime__Sequence
+{
+  capella_ros_msg__msg__ParameterRuntime * data;
+  /// The number of valid items in data
+  size_t size;
+  /// The number of allocated items in data
+  size_t capacity;
+} capella_ros_msg__msg__ParameterRuntime__Sequence;
+
+#ifdef __cplusplus
+}
+#endif
+
+#endif  // CAPELLA_ROS_MSG__MSG__DETAIL__PARAMETER_RUNTIME__STRUCT_H_

@@ -1,0 +1,1035 @@
+// generated from rosidl_typesupport_c/resource/idl__type_support.cpp.em
+// with input from capella_ros_msg:action/PathCheck.idl
+// generated code does not contain a copyright notice
+
+#include "cstddef"
+#include "rosidl_runtime_c/message_type_support_struct.h"
+#include "capella_ros_msg/action/detail/path_check__struct.h"
+#include "capella_ros_msg/action/detail/path_check__type_support.h"
+#include "rosidl_typesupport_c/identifier.h"
+#include "rosidl_typesupport_c/message_type_support_dispatch.h"
+#include "rosidl_typesupport_c/type_support_map.h"
+#include "rosidl_typesupport_c/visibility_control.h"
+#include "rosidl_typesupport_interface/macros.h"
+
+namespace capella_ros_msg
+{
+
+namespace action
+{
+
+namespace rosidl_typesupport_c
+{
+
+typedef struct _PathCheck_Goal_type_support_ids_t
+{
+  const char * typesupport_identifier[2];
+} _PathCheck_Goal_type_support_ids_t;
+
+static const _PathCheck_Goal_type_support_ids_t _PathCheck_Goal_message_typesupport_ids = {
+  {
+    "rosidl_typesupport_fastrtps_c",  // ::rosidl_typesupport_fastrtps_c::typesupport_identifier,
+    "rosidl_typesupport_introspection_c",  // ::rosidl_typesupport_introspection_c::typesupport_identifier,
+  }
+};
+
+typedef struct _PathCheck_Goal_type_support_symbol_names_t
+{
+  const char * symbol_name[2];
+} _PathCheck_Goal_type_support_symbol_names_t;
+
+#define STRINGIFY_(s) #s
+#define STRINGIFY(s) STRINGIFY_(s)
+
+static const _PathCheck_Goal_type_support_symbol_names_t _PathCheck_Goal_message_typesupport_symbol_names = {
+  {
+    STRINGIFY(ROSIDL_TYPESUPPORT_INTERFACE__MESSAGE_SYMBOL_NAME(rosidl_typesupport_fastrtps_c, capella_ros_msg, action, PathCheck_Goal)),
+    STRINGIFY(ROSIDL_TYPESUPPORT_INTERFACE__MESSAGE_SYMBOL_NAME(rosidl_typesupport_introspection_c, capella_ros_msg, action, PathCheck_Goal)),
+  }
+};
+
+typedef struct _PathCheck_Goal_type_support_data_t
+{
+  void * data[2];
+} _PathCheck_Goal_type_support_data_t;
+
+static _PathCheck_Goal_type_support_data_t _PathCheck_Goal_message_typesupport_data = {
+  {
+    0,  // will store the shared library later
+    0,  // will store the shared library later
+  }
+};
+
+static const type_support_map_t _PathCheck_Goal_message_typesupport_map = {
+  2,
+  "capella_ros_msg",
+  &_PathCheck_Goal_message_typesupport_ids.typesupport_identifier[0],
+  &_PathCheck_Goal_message_typesupport_symbol_names.symbol_name[0],
+  &_PathCheck_Goal_message_typesupport_data.data[0],
+};
+
+static const rosidl_message_type_support_t PathCheck_Goal_message_type_support_handle = {
+  rosidl_typesupport_c__typesupport_identifier,
+  reinterpret_cast<const type_support_map_t *>(&_PathCheck_Goal_message_typesupport_map),
+  rosidl_typesupport_c__get_message_typesupport_handle_function,
+};
+
+}  // namespace rosidl_typesupport_c
+
+}  // namespace action
+
+}  // namespace capella_ros_msg
+
+#ifdef __cplusplus
+extern "C"
+{
+#endif
+
+const rosidl_message_type_support_t *
+ROSIDL_TYPESUPPORT_INTERFACE__MESSAGE_SYMBOL_NAME(rosidl_typesupport_c, capella_ros_msg, action, PathCheck_Goal)() {
+  return &::capella_ros_msg::action::rosidl_typesupport_c::PathCheck_Goal_message_type_support_handle;
+}
+
+#ifdef __cplusplus
+}
+#endif
+
+// already included above
+// #include "cstddef"
+// already included above
+// #include "rosidl_runtime_c/message_type_support_struct.h"
+// already included above
+// #include "capella_ros_msg/action/detail/path_check__struct.h"
+// already included above
+// #include "capella_ros_msg/action/detail/path_check__type_support.h"
+// already included above
+// #include "rosidl_typesupport_c/identifier.h"
+// already included above
+// #include "rosidl_typesupport_c/message_type_support_dispatch.h"
+// already included above
+// #include "rosidl_typesupport_c/type_support_map.h"
+// already included above
+// #include "rosidl_typesupport_c/visibility_control.h"
+// already included above
+// #include "rosidl_typesupport_interface/macros.h"
+
+namespace capella_ros_msg
+{
+
+namespace action
+{
+
+namespace rosidl_typesupport_c
+{
+
+typedef struct _PathCheck_Result_type_support_ids_t
+{
+  const char * typesupport_identifier[2];
+} _PathCheck_Result_type_support_ids_t;
+
+static const _PathCheck_Result_type_support_ids_t _PathCheck_Result_message_typesupport_ids = {
+  {
+    "rosidl_typesupport_fastrtps_c",  // ::rosidl_typesupport_fastrtps_c::typesupport_identifier,
+    "rosidl_typesupport_introspection_c",  // ::rosidl_typesupport_introspection_c::typesupport_identifier,
+  }
+};
+
+typedef struct _PathCheck_Result_type_support_symbol_names_t
+{
+  const char * symbol_name[2];
+} _PathCheck_Result_type_support_symbol_names_t;
+
+#define STRINGIFY_(s) #s
+#define STRINGIFY(s) STRINGIFY_(s)
+
+static const _PathCheck_Result_type_support_symbol_names_t _PathCheck_Result_message_typesupport_symbol_names = {
+  {
+    STRINGIFY(ROSIDL_TYPESUPPORT_INTERFACE__MESSAGE_SYMBOL_NAME(rosidl_typesupport_fastrtps_c, capella_ros_msg, action, PathCheck_Result)),
+    STRINGIFY(ROSIDL_TYPESUPPORT_INTERFACE__MESSAGE_SYMBOL_NAME(rosidl_typesupport_introspection_c, capella_ros_msg, action, PathCheck_Result)),
+  }
+};
+
+typedef struct _PathCheck_Result_type_support_data_t
+{
+  void * data[2];
+} _PathCheck_Result_type_support_data_t;
+
+static _PathCheck_Result_type_support_data_t _PathCheck_Result_message_typesupport_data = {
+  {
+    0,  // will store the shared library later
+    0,  // will store the shared library later
+  }
+};
+
+static const type_support_map_t _PathCheck_Result_message_typesupport_map = {
+  2,
+  "capella_ros_msg",
+  &_PathCheck_Result_message_typesupport_ids.typesupport_identifier[0],
+  &_PathCheck_Result_message_typesupport_symbol_names.symbol_name[0],
+  &_PathCheck_Result_message_typesupport_data.data[0],
+};
+
+static const rosidl_message_type_support_t PathCheck_Result_message_type_support_handle = {
+  rosidl_typesupport_c__typesupport_identifier,
+  reinterpret_cast<const type_support_map_t *>(&_PathCheck_Result_message_typesupport_map),
+  rosidl_typesupport_c__get_message_typesupport_handle_function,
+};
+
+}  // namespace rosidl_typesupport_c
+
+}  // namespace action
+
+}  // namespace capella_ros_msg
+
+#ifdef __cplusplus
+extern "C"
+{
+#endif
+
+const rosidl_message_type_support_t *
+ROSIDL_TYPESUPPORT_INTERFACE__MESSAGE_SYMBOL_NAME(rosidl_typesupport_c, capella_ros_msg, action, PathCheck_Result)() {
+  return &::capella_ros_msg::action::rosidl_typesupport_c::PathCheck_Result_message_type_support_handle;
+}
+
+#ifdef __cplusplus
+}
+#endif
+
+// already included above
+// #include "cstddef"
+// already included above
+// #include "rosidl_runtime_c/message_type_support_struct.h"
+// already included above
+// #include "capella_ros_msg/action/detail/path_check__struct.h"
+// already included above
+// #include "capella_ros_msg/action/detail/path_check__type_support.h"
+// already included above
+// #include "rosidl_typesupport_c/identifier.h"
+// already included above
+// #include "rosidl_typesupport_c/message_type_support_dispatch.h"
+// already included above
+// #include "rosidl_typesupport_c/type_support_map.h"
+// already included above
+// #include "rosidl_typesupport_c/visibility_control.h"
+// already included above
+// #include "rosidl_typesupport_interface/macros.h"
+
+namespace capella_ros_msg
+{
+
+namespace action
+{
+
+namespace rosidl_typesupport_c
+{
+
+typedef struct _PathCheck_Feedback_type_support_ids_t
+{
+  const char * typesupport_identifier[2];
+} _PathCheck_Feedback_type_support_ids_t;
+
+static const _PathCheck_Feedback_type_support_ids_t _PathCheck_Feedback_message_typesupport_ids = {
+  {
+    "rosidl_typesupport_fastrtps_c",  // ::rosidl_typesupport_fastrtps_c::typesupport_identifier,
+    "rosidl_typesupport_introspection_c",  // ::rosidl_typesupport_introspection_c::typesupport_identifier,
+  }
+};
+
+typedef struct _PathCheck_Feedback_type_support_symbol_names_t
+{
+  const char * symbol_name[2];
+} _PathCheck_Feedback_type_support_symbol_names_t;
+
+#define STRINGIFY_(s) #s
+#define STRINGIFY(s) STRINGIFY_(s)
+
+static const _PathCheck_Feedback_type_support_symbol_names_t _PathCheck_Feedback_message_typesupport_symbol_names = {
+  {
+    STRINGIFY(ROSIDL_TYPESUPPORT_INTERFACE__MESSAGE_SYMBOL_NAME(rosidl_typesupport_fastrtps_c, capella_ros_msg, action, PathCheck_Feedback)),
+    STRINGIFY(ROSIDL_TYPESUPPORT_INTERFACE__MESSAGE_SYMBOL_NAME(rosidl_typesupport_introspection_c, capella_ros_msg, action, PathCheck_Feedback)),
+  }
+};
+
+typedef struct _PathCheck_Feedback_type_support_data_t
+{
+  void * data[2];
+} _PathCheck_Feedback_type_support_data_t;
+
+static _PathCheck_Feedback_type_support_data_t _PathCheck_Feedback_message_typesupport_data = {
+  {
+    0,  // will store the shared library later
+    0,  // will store the shared library later
+  }
+};
+
+static const type_support_map_t _PathCheck_Feedback_message_typesupport_map = {
+  2,
+  "capella_ros_msg",
+  &_PathCheck_Feedback_message_typesupport_ids.typesupport_identifier[0],
+  &_PathCheck_Feedback_message_typesupport_symbol_names.symbol_name[0],
+  &_PathCheck_Feedback_message_typesupport_data.data[0],
+};
+
+static const rosidl_message_type_support_t PathCheck_Feedback_message_type_support_handle = {
+  rosidl_typesupport_c__typesupport_identifier,
+  reinterpret_cast<const type_support_map_t *>(&_PathCheck_Feedback_message_typesupport_map),
+  rosidl_typesupport_c__get_message_typesupport_handle_function,
+};
+
+}  // namespace rosidl_typesupport_c
+
+}  // namespace action
+
+}  // namespace capella_ros_msg
+
+#ifdef __cplusplus
+extern "C"
+{
+#endif
+
+const rosidl_message_type_support_t *
+ROSIDL_TYPESUPPORT_INTERFACE__MESSAGE_SYMBOL_NAME(rosidl_typesupport_c, capella_ros_msg, action, PathCheck_Feedback)() {
+  return &::capella_ros_msg::action::rosidl_typesupport_c::PathCheck_Feedback_message_type_support_handle;
+}
+
+#ifdef __cplusplus
+}
+#endif
+
+// already included above
+// #include "cstddef"
+// already included above
+// #include "rosidl_runtime_c/message_type_support_struct.h"
+// already included above
+// #include "capella_ros_msg/action/detail/path_check__struct.h"
+// already included above
+// #include "capella_ros_msg/action/detail/path_check__type_support.h"
+// already included above
+// #include "rosidl_typesupport_c/identifier.h"
+// already included above
+// #include "rosidl_typesupport_c/message_type_support_dispatch.h"
+// already included above
+// #include "rosidl_typesupport_c/type_support_map.h"
+// already included above
+// #include "rosidl_typesupport_c/visibility_control.h"
+// already included above
+// #include "rosidl_typesupport_interface/macros.h"
+
+namespace capella_ros_msg
+{
+
+namespace action
+{
+
+namespace rosidl_typesupport_c
+{
+
+typedef struct _PathCheck_SendGoal_Request_type_support_ids_t
+{
+  const char * typesupport_identifier[2];
+} _PathCheck_SendGoal_Request_type_support_ids_t;
+
+static const _PathCheck_SendGoal_Request_type_support_ids_t _PathCheck_SendGoal_Request_message_typesupport_ids = {
+  {
+    "rosidl_typesupport_fastrtps_c",  // ::rosidl_typesupport_fastrtps_c::typesupport_identifier,
+    "rosidl_typesupport_introspection_c",  // ::rosidl_typesupport_introspection_c::typesupport_identifier,
+  }
+};
+
+typedef struct _PathCheck_SendGoal_Request_type_support_symbol_names_t
+{
+  const char * symbol_name[2];
+} _PathCheck_SendGoal_Request_type_support_symbol_names_t;
+
+#define STRINGIFY_(s) #s
+#define STRINGIFY(s) STRINGIFY_(s)
+
+static const _PathCheck_SendGoal_Request_type_support_symbol_names_t _PathCheck_SendGoal_Request_message_typesupport_symbol_names = {
+  {
+    STRINGIFY(ROSIDL_TYPESUPPORT_INTERFACE__MESSAGE_SYMBOL_NAME(rosidl_typesupport_fastrtps_c, capella_ros_msg, action, PathCheck_SendGoal_Request)),
+    STRINGIFY(ROSIDL_TYPESUPPORT_INTERFACE__MESSAGE_SYMBOL_NAME(rosidl_typesupport_introspection_c, capella_ros_msg, action, PathCheck_SendGoal_Request)),
+  }
+};
+
+typedef struct _PathCheck_SendGoal_Request_type_support_data_t
+{
+  void * data[2];
+} _PathCheck_SendGoal_Request_type_support_data_t;
+
+static _PathCheck_SendGoal_Request_type_support_data_t _PathCheck_SendGoal_Request_message_typesupport_data = {
+  {
+    0,  // will store the shared library later
+    0,  // will store the shared library later
+  }
+};
+
+static const type_support_map_t _PathCheck_SendGoal_Request_message_typesupport_map = {
+  2,
+  "capella_ros_msg",
+  &_PathCheck_SendGoal_Request_message_typesupport_ids.typesupport_identifier[0],
+  &_PathCheck_SendGoal_Request_message_typesupport_symbol_names.symbol_name[0],
+  &_PathCheck_SendGoal_Request_message_typesupport_data.data[0],
+};
+
+static const rosidl_message_type_support_t PathCheck_SendGoal_Request_message_type_support_handle = {
+  rosidl_typesupport_c__typesupport_identifier,
+  reinterpret_cast<const type_support_map_t *>(&_PathCheck_SendGoal_Request_message_typesupport_map),
+  rosidl_typesupport_c__get_message_typesupport_handle_function,
+};
+
+}  // namespace rosidl_typesupport_c
+
+}  // namespace action
+
+}  // namespace capella_ros_msg
+
+#ifdef __cplusplus
+extern "C"
+{
+#endif
+
+const rosidl_message_type_support_t *
+ROSIDL_TYPESUPPORT_INTERFACE__MESSAGE_SYMBOL_NAME(rosidl_typesupport_c, capella_ros_msg, action, PathCheck_SendGoal_Request)() {
+  return &::capella_ros_msg::action::rosidl_typesupport_c::PathCheck_SendGoal_Request_message_type_support_handle;
+}
+
+#ifdef __cplusplus
+}
+#endif
+
+// already included above
+// #include "cstddef"
+// already included above
+// #include "rosidl_runtime_c/message_type_support_struct.h"
+// already included above
+// #include "capella_ros_msg/action/detail/path_check__struct.h"
+// already included above
+// #include "capella_ros_msg/action/detail/path_check__type_support.h"
+// already included above
+// #include "rosidl_typesupport_c/identifier.h"
+// already included above
+// #include "rosidl_typesupport_c/message_type_support_dispatch.h"
+// already included above
+// #include "rosidl_typesupport_c/type_support_map.h"
+// already included above
+// #include "rosidl_typesupport_c/visibility_control.h"
+// already included above
+// #include "rosidl_typesupport_interface/macros.h"
+
+namespace capella_ros_msg
+{
+
+namespace action
+{
+
+namespace rosidl_typesupport_c
+{
+
+typedef struct _PathCheck_SendGoal_Response_type_support_ids_t
+{
+  const char * typesupport_identifier[2];
+} _PathCheck_SendGoal_Response_type_support_ids_t;
+
+static const _PathCheck_SendGoal_Response_type_support_ids_t _PathCheck_SendGoal_Response_message_typesupport_ids = {
+  {
+    "rosidl_typesupport_fastrtps_c",  // ::rosidl_typesupport_fastrtps_c::typesupport_identifier,
+    "rosidl_typesupport_introspection_c",  // ::rosidl_typesupport_introspection_c::typesupport_identifier,
+  }
+};
+
+typedef struct _PathCheck_SendGoal_Response_type_support_symbol_names_t
+{
+  const char * symbol_name[2];
+} _PathCheck_SendGoal_Response_type_support_symbol_names_t;
+
+#define STRINGIFY_(s) #s
+#define STRINGIFY(s) STRINGIFY_(s)
+
+static const _PathCheck_SendGoal_Response_type_support_symbol_names_t _PathCheck_SendGoal_Response_message_typesupport_symbol_names = {
+  {
+    STRINGIFY(ROSIDL_TYPESUPPORT_INTERFACE__MESSAGE_SYMBOL_NAME(rosidl_typesupport_fastrtps_c, capella_ros_msg, action, PathCheck_SendGoal_Response)),
+    STRINGIFY(ROSIDL_TYPESUPPORT_INTERFACE__MESSAGE_SYMBOL_NAME(rosidl_typesupport_introspection_c, capella_ros_msg, action, PathCheck_SendGoal_Response)),
+  }
+};
+
+typedef struct _PathCheck_SendGoal_Response_type_support_data_t
+{
+  void * data[2];
+} _PathCheck_SendGoal_Response_type_support_data_t;
+
+static _PathCheck_SendGoal_Response_type_support_data_t _PathCheck_SendGoal_Response_message_typesupport_data = {
+  {
+    0,  // will store the shared library later
+    0,  // will store the shared library later
+  }
+};
+
+static const type_support_map_t _PathCheck_SendGoal_Response_message_typesupport_map = {
+  2,
+  "capella_ros_msg",
+  &_PathCheck_SendGoal_Response_message_typesupport_ids.typesupport_identifier[0],
+  &_PathCheck_SendGoal_Response_message_typesupport_symbol_names.symbol_name[0],
+  &_PathCheck_SendGoal_Response_message_typesupport_data.data[0],
+};
+
+static const rosidl_message_type_support_t PathCheck_SendGoal_Response_message_type_support_handle = {
+  rosidl_typesupport_c__typesupport_identifier,
+  reinterpret_cast<const type_support_map_t *>(&_PathCheck_SendGoal_Response_message_typesupport_map),
+  rosidl_typesupport_c__get_message_typesupport_handle_function,
+};
+
+}  // namespace rosidl_typesupport_c
+
+}  // namespace action
+
+}  // namespace capella_ros_msg
+
+#ifdef __cplusplus
+extern "C"
+{
+#endif
+
+const rosidl_message_type_support_t *
+ROSIDL_TYPESUPPORT_INTERFACE__MESSAGE_SYMBOL_NAME(rosidl_typesupport_c, capella_ros_msg, action, PathCheck_SendGoal_Response)() {
+  return &::capella_ros_msg::action::rosidl_typesupport_c::PathCheck_SendGoal_Response_message_type_support_handle;
+}
+
+#ifdef __cplusplus
+}
+#endif
+
+// already included above
+// #include "cstddef"
+#include "rosidl_runtime_c/service_type_support_struct.h"
+// already included above
+// #include "capella_ros_msg/action/detail/path_check__type_support.h"
+// already included above
+// #include "rosidl_typesupport_c/identifier.h"
+#include "rosidl_typesupport_c/service_type_support_dispatch.h"
+// already included above
+// #include "rosidl_typesupport_c/type_support_map.h"
+// already included above
+// #include "rosidl_typesupport_interface/macros.h"
+
+namespace capella_ros_msg
+{
+
+namespace action
+{
+
+namespace rosidl_typesupport_c
+{
+
+typedef struct _PathCheck_SendGoal_type_support_ids_t
+{
+  const char * typesupport_identifier[2];
+} _PathCheck_SendGoal_type_support_ids_t;
+
+static const _PathCheck_SendGoal_type_support_ids_t _PathCheck_SendGoal_service_typesupport_ids = {
+  {
+    "rosidl_typesupport_fastrtps_c",  // ::rosidl_typesupport_fastrtps_c::typesupport_identifier,
+    "rosidl_typesupport_introspection_c",  // ::rosidl_typesupport_introspection_c::typesupport_identifier,
+  }
+};
+
+typedef struct _PathCheck_SendGoal_type_support_symbol_names_t
+{
+  const char * symbol_name[2];
+} _PathCheck_SendGoal_type_support_symbol_names_t;
+
+#define STRINGIFY_(s) #s
+#define STRINGIFY(s) STRINGIFY_(s)
+
+static const _PathCheck_SendGoal_type_support_symbol_names_t _PathCheck_SendGoal_service_typesupport_symbol_names = {
+  {
+    STRINGIFY(ROSIDL_TYPESUPPORT_INTERFACE__SERVICE_SYMBOL_NAME(rosidl_typesupport_fastrtps_c, capella_ros_msg, action, PathCheck_SendGoal)),
+    STRINGIFY(ROSIDL_TYPESUPPORT_INTERFACE__SERVICE_SYMBOL_NAME(rosidl_typesupport_introspection_c, capella_ros_msg, action, PathCheck_SendGoal)),
+  }
+};
+
+typedef struct _PathCheck_SendGoal_type_support_data_t
+{
+  void * data[2];
+} _PathCheck_SendGoal_type_support_data_t;
+
+static _PathCheck_SendGoal_type_support_data_t _PathCheck_SendGoal_service_typesupport_data = {
+  {
+    0,  // will store the shared library later
+    0,  // will store the shared library later
+  }
+};
+
+static const type_support_map_t _PathCheck_SendGoal_service_typesupport_map = {
+  2,
+  "capella_ros_msg",
+  &_PathCheck_SendGoal_service_typesupport_ids.typesupport_identifier[0],
+  &_PathCheck_SendGoal_service_typesupport_symbol_names.symbol_name[0],
+  &_PathCheck_SendGoal_service_typesupport_data.data[0],
+};
+
+static const rosidl_service_type_support_t PathCheck_SendGoal_service_type_support_handle = {
+  rosidl_typesupport_c__typesupport_identifier,
+  reinterpret_cast<const type_support_map_t *>(&_PathCheck_SendGoal_service_typesupport_map),
+  rosidl_typesupport_c__get_service_typesupport_handle_function,
+};
+
+}  // namespace rosidl_typesupport_c
+
+}  // namespace action
+
+}  // namespace capella_ros_msg
+
+#ifdef __cplusplus
+extern "C"
+{
+#endif
+
+const rosidl_service_type_support_t *
+ROSIDL_TYPESUPPORT_INTERFACE__SERVICE_SYMBOL_NAME(rosidl_typesupport_c, capella_ros_msg, action, PathCheck_SendGoal)() {
+  return &::capella_ros_msg::action::rosidl_typesupport_c::PathCheck_SendGoal_service_type_support_handle;
+}
+
+#ifdef __cplusplus
+}
+#endif
+
+// already included above
+// #include "cstddef"
+// already included above
+// #include "rosidl_runtime_c/message_type_support_struct.h"
+// already included above
+// #include "capella_ros_msg/action/detail/path_check__struct.h"
+// already included above
+// #include "capella_ros_msg/action/detail/path_check__type_support.h"
+// already included above
+// #include "rosidl_typesupport_c/identifier.h"
+// already included above
+// #include "rosidl_typesupport_c/message_type_support_dispatch.h"
+// already included above
+// #include "rosidl_typesupport_c/type_support_map.h"
+// already included above
+// #include "rosidl_typesupport_c/visibility_control.h"
+// already included above
+// #include "rosidl_typesupport_interface/macros.h"
+
+namespace capella_ros_msg
+{
+
+namespace action
+{
+
+namespace rosidl_typesupport_c
+{
+
+typedef struct _PathCheck_GetResult_Request_type_support_ids_t
+{
+  const char * typesupport_identifier[2];
+} _PathCheck_GetResult_Request_type_support_ids_t;
+
+static const _PathCheck_GetResult_Request_type_support_ids_t _PathCheck_GetResult_Request_message_typesupport_ids = {
+  {
+    "rosidl_typesupport_fastrtps_c",  // ::rosidl_typesupport_fastrtps_c::typesupport_identifier,
+    "rosidl_typesupport_introspection_c",  // ::rosidl_typesupport_introspection_c::typesupport_identifier,
+  }
+};
+
+typedef struct _PathCheck_GetResult_Request_type_support_symbol_names_t
+{
+  const char * symbol_name[2];
+} _PathCheck_GetResult_Request_type_support_symbol_names_t;
+
+#define STRINGIFY_(s) #s
+#define STRINGIFY(s) STRINGIFY_(s)
+
+static const _PathCheck_GetResult_Request_type_support_symbol_names_t _PathCheck_GetResult_Request_message_typesupport_symbol_names = {
+  {
+    STRINGIFY(ROSIDL_TYPESUPPORT_INTERFACE__MESSAGE_SYMBOL_NAME(rosidl_typesupport_fastrtps_c, capella_ros_msg, action, PathCheck_GetResult_Request)),
+    STRINGIFY(ROSIDL_TYPESUPPORT_INTERFACE__MESSAGE_SYMBOL_NAME(rosidl_typesupport_introspection_c, capella_ros_msg, action, PathCheck_GetResult_Request)),
+  }
+};
+
+typedef struct _PathCheck_GetResult_Request_type_support_data_t
+{
+  void * data[2];
+} _PathCheck_GetResult_Request_type_support_data_t;
+
+static _PathCheck_GetResult_Request_type_support_data_t _PathCheck_GetResult_Request_message_typesupport_data = {
+  {
+    0,  // will store the shared library later
+    0,  // will store the shared library later
+  }
+};
+
+static const type_support_map_t _PathCheck_GetResult_Request_message_typesupport_map = {
+  2,
+  "capella_ros_msg",
+  &_PathCheck_GetResult_Request_message_typesupport_ids.typesupport_identifier[0],
+  &_PathCheck_GetResult_Request_message_typesupport_symbol_names.symbol_name[0],
+  &_PathCheck_GetResult_Request_message_typesupport_data.data[0],
+};
+
+static const rosidl_message_type_support_t PathCheck_GetResult_Request_message_type_support_handle = {
+  rosidl_typesupport_c__typesupport_identifier,
+  reinterpret_cast<const type_support_map_t *>(&_PathCheck_GetResult_Request_message_typesupport_map),
+  rosidl_typesupport_c__get_message_typesupport_handle_function,
+};
+
+}  // namespace rosidl_typesupport_c
+
+}  // namespace action
+
+}  // namespace capella_ros_msg
+
+#ifdef __cplusplus
+extern "C"
+{
+#endif
+
+const rosidl_message_type_support_t *
+ROSIDL_TYPESUPPORT_INTERFACE__MESSAGE_SYMBOL_NAME(rosidl_typesupport_c, capella_ros_msg, action, PathCheck_GetResult_Request)() {
+  return &::capella_ros_msg::action::rosidl_typesupport_c::PathCheck_GetResult_Request_message_type_support_handle;
+}
+
+#ifdef __cplusplus
+}
+#endif
+
+// already included above
+// #include "cstddef"
+// already included above
+// #include "rosidl_runtime_c/message_type_support_struct.h"
+// already included above
+// #include "capella_ros_msg/action/detail/path_check__struct.h"
+// already included above
+// #include "capella_ros_msg/action/detail/path_check__type_support.h"
+// already included above
+// #include "rosidl_typesupport_c/identifier.h"
+// already included above
+// #include "rosidl_typesupport_c/message_type_support_dispatch.h"
+// already included above
+// #include "rosidl_typesupport_c/type_support_map.h"
+// already included above
+// #include "rosidl_typesupport_c/visibility_control.h"
+// already included above
+// #include "rosidl_typesupport_interface/macros.h"
+
+namespace capella_ros_msg
+{
+
+namespace action
+{
+
+namespace rosidl_typesupport_c
+{
+
+typedef struct _PathCheck_GetResult_Response_type_support_ids_t
+{
+  const char * typesupport_identifier[2];
+} _PathCheck_GetResult_Response_type_support_ids_t;
+
+static const _PathCheck_GetResult_Response_type_support_ids_t _PathCheck_GetResult_Response_message_typesupport_ids = {
+  {
+    "rosidl_typesupport_fastrtps_c",  // ::rosidl_typesupport_fastrtps_c::typesupport_identifier,
+    "rosidl_typesupport_introspection_c",  // ::rosidl_typesupport_introspection_c::typesupport_identifier,
+  }
+};
+
+typedef struct _PathCheck_GetResult_Response_type_support_symbol_names_t
+{
+  const char * symbol_name[2];
+} _PathCheck_GetResult_Response_type_support_symbol_names_t;
+
+#define STRINGIFY_(s) #s
+#define STRINGIFY(s) STRINGIFY_(s)
+
+static const _PathCheck_GetResult_Response_type_support_symbol_names_t _PathCheck_GetResult_Response_message_typesupport_symbol_names = {
+  {
+    STRINGIFY(ROSIDL_TYPESUPPORT_INTERFACE__MESSAGE_SYMBOL_NAME(rosidl_typesupport_fastrtps_c, capella_ros_msg, action, PathCheck_GetResult_Response)),
+    STRINGIFY(ROSIDL_TYPESUPPORT_INTERFACE__MESSAGE_SYMBOL_NAME(rosidl_typesupport_introspection_c, capella_ros_msg, action, PathCheck_GetResult_Response)),
+  }
+};
+
+typedef struct _PathCheck_GetResult_Response_type_support_data_t
+{
+  void * data[2];
+} _PathCheck_GetResult_Response_type_support_data_t;
+
+static _PathCheck_GetResult_Response_type_support_data_t _PathCheck_GetResult_Response_message_typesupport_data = {
+  {
+    0,  // will store the shared library later
+    0,  // will store the shared library later
+  }
+};
+
+static const type_support_map_t _PathCheck_GetResult_Response_message_typesupport_map = {
+  2,
+  "capella_ros_msg",
+  &_PathCheck_GetResult_Response_message_typesupport_ids.typesupport_identifier[0],
+  &_PathCheck_GetResult_Response_message_typesupport_symbol_names.symbol_name[0],
+  &_PathCheck_GetResult_Response_message_typesupport_data.data[0],
+};
+
+static const rosidl_message_type_support_t PathCheck_GetResult_Response_message_type_support_handle = {
+  rosidl_typesupport_c__typesupport_identifier,
+  reinterpret_cast<const type_support_map_t *>(&_PathCheck_GetResult_Response_message_typesupport_map),
+  rosidl_typesupport_c__get_message_typesupport_handle_function,
+};
+
+}  // namespace rosidl_typesupport_c
+
+}  // namespace action
+
+}  // namespace capella_ros_msg
+
+#ifdef __cplusplus
+extern "C"
+{
+#endif
+
+const rosidl_message_type_support_t *
+ROSIDL_TYPESUPPORT_INTERFACE__MESSAGE_SYMBOL_NAME(rosidl_typesupport_c, capella_ros_msg, action, PathCheck_GetResult_Response)() {
+  return &::capella_ros_msg::action::rosidl_typesupport_c::PathCheck_GetResult_Response_message_type_support_handle;
+}
+
+#ifdef __cplusplus
+}
+#endif
+
+// already included above
+// #include "cstddef"
+// already included above
+// #include "rosidl_runtime_c/service_type_support_struct.h"
+// already included above
+// #include "capella_ros_msg/action/detail/path_check__type_support.h"
+// already included above
+// #include "rosidl_typesupport_c/identifier.h"
+// already included above
+// #include "rosidl_typesupport_c/service_type_support_dispatch.h"
+// already included above
+// #include "rosidl_typesupport_c/type_support_map.h"
+// already included above
+// #include "rosidl_typesupport_interface/macros.h"
+
+namespace capella_ros_msg
+{
+
+namespace action
+{
+
+namespace rosidl_typesupport_c
+{
+
+typedef struct _PathCheck_GetResult_type_support_ids_t
+{
+  const char * typesupport_identifier[2];
+} _PathCheck_GetResult_type_support_ids_t;
+
+static const _PathCheck_GetResult_type_support_ids_t _PathCheck_GetResult_service_typesupport_ids = {
+  {
+    "rosidl_typesupport_fastrtps_c",  // ::rosidl_typesupport_fastrtps_c::typesupport_identifier,
+    "rosidl_typesupport_introspection_c",  // ::rosidl_typesupport_introspection_c::typesupport_identifier,
+  }
+};
+
+typedef struct _PathCheck_GetResult_type_support_symbol_names_t
+{
+  const char * symbol_name[2];
+} _PathCheck_GetResult_type_support_symbol_names_t;
+
+#define STRINGIFY_(s) #s
+#define STRINGIFY(s) STRINGIFY_(s)
+
+static const _PathCheck_GetResult_type_support_symbol_names_t _PathCheck_GetResult_service_typesupport_symbol_names = {
+  {
+    STRINGIFY(ROSIDL_TYPESUPPORT_INTERFACE__SERVICE_SYMBOL_NAME(rosidl_typesupport_fastrtps_c, capella_ros_msg, action, PathCheck_GetResult)),
+    STRINGIFY(ROSIDL_TYPESUPPORT_INTERFACE__SERVICE_SYMBOL_NAME(rosidl_typesupport_introspection_c, capella_ros_msg, action, PathCheck_GetResult)),
+  }
+};
+
+typedef struct _PathCheck_GetResult_type_support_data_t
+{
+  void * data[2];
+} _PathCheck_GetResult_type_support_data_t;
+
+static _PathCheck_GetResult_type_support_data_t _PathCheck_GetResult_service_typesupport_data = {
+  {
+    0,  // will store the shared library later
+    0,  // will store the shared library later
+  }
+};
+
+static const type_support_map_t _PathCheck_GetResult_service_typesupport_map = {
+  2,
+  "capella_ros_msg",
+  &_PathCheck_GetResult_service_typesupport_ids.typesupport_identifier[0],
+  &_PathCheck_GetResult_service_typesupport_symbol_names.symbol_name[0],
+  &_PathCheck_GetResult_service_typesupport_data.data[0],
+};
+
+static const rosidl_service_type_support_t PathCheck_GetResult_service_type_support_handle = {
+  rosidl_typesupport_c__typesupport_identifier,
+  reinterpret_cast<const type_support_map_t *>(&_PathCheck_GetResult_service_typesupport_map),
+  rosidl_typesupport_c__get_service_typesupport_handle_function,
+};
+
+}  // namespace rosidl_typesupport_c
+
+}  // namespace action
+
+}  // namespace capella_ros_msg
+
+#ifdef __cplusplus
+extern "C"
+{
+#endif
+
+const rosidl_service_type_support_t *
+ROSIDL_TYPESUPPORT_INTERFACE__SERVICE_SYMBOL_NAME(rosidl_typesupport_c, capella_ros_msg, action, PathCheck_GetResult)() {
+  return &::capella_ros_msg::action::rosidl_typesupport_c::PathCheck_GetResult_service_type_support_handle;
+}
+
+#ifdef __cplusplus
+}
+#endif
+
+// already included above
+// #include "cstddef"
+// already included above
+// #include "rosidl_runtime_c/message_type_support_struct.h"
+// already included above
+// #include "capella_ros_msg/action/detail/path_check__struct.h"
+// already included above
+// #include "capella_ros_msg/action/detail/path_check__type_support.h"
+// already included above
+// #include "rosidl_typesupport_c/identifier.h"
+// already included above
+// #include "rosidl_typesupport_c/message_type_support_dispatch.h"
+// already included above
+// #include "rosidl_typesupport_c/type_support_map.h"
+// already included above
+// #include "rosidl_typesupport_c/visibility_control.h"
+// already included above
+// #include "rosidl_typesupport_interface/macros.h"
+
+namespace capella_ros_msg
+{
+
+namespace action
+{
+
+namespace rosidl_typesupport_c
+{
+
+typedef struct _PathCheck_FeedbackMessage_type_support_ids_t
+{
+  const char * typesupport_identifier[2];
+} _PathCheck_FeedbackMessage_type_support_ids_t;
+
+static const _PathCheck_FeedbackMessage_type_support_ids_t _PathCheck_FeedbackMessage_message_typesupport_ids = {
+  {
+    "rosidl_typesupport_fastrtps_c",  // ::rosidl_typesupport_fastrtps_c::typesupport_identifier,
+    "rosidl_typesupport_introspection_c",  // ::rosidl_typesupport_introspection_c::typesupport_identifier,
+  }
+};
+
+typedef struct _PathCheck_FeedbackMessage_type_support_symbol_names_t
+{
+  const char * symbol_name[2];
+} _PathCheck_FeedbackMessage_type_support_symbol_names_t;
+
+#define STRINGIFY_(s) #s
+#define STRINGIFY(s) STRINGIFY_(s)
+
+static const _PathCheck_FeedbackMessage_type_support_symbol_names_t _PathCheck_FeedbackMessage_message_typesupport_symbol_names = {
+  {
+    STRINGIFY(ROSIDL_TYPESUPPORT_INTERFACE__MESSAGE_SYMBOL_NAME(rosidl_typesupport_fastrtps_c, capella_ros_msg, action, PathCheck_FeedbackMessage)),
+    STRINGIFY(ROSIDL_TYPESUPPORT_INTERFACE__MESSAGE_SYMBOL_NAME(rosidl_typesupport_introspection_c, capella_ros_msg, action, PathCheck_FeedbackMessage)),
+  }
+};
+
+typedef struct _PathCheck_FeedbackMessage_type_support_data_t
+{
+  void * data[2];
+} _PathCheck_FeedbackMessage_type_support_data_t;
+
+static _PathCheck_FeedbackMessage_type_support_data_t _PathCheck_FeedbackMessage_message_typesupport_data = {
+  {
+    0,  // will store the shared library later
+    0,  // will store the shared library later
+  }
+};
+
+static const type_support_map_t _PathCheck_FeedbackMessage_message_typesupport_map = {
+  2,
+  "capella_ros_msg",
+  &_PathCheck_FeedbackMessage_message_typesupport_ids.typesupport_identifier[0],
+  &_PathCheck_FeedbackMessage_message_typesupport_symbol_names.symbol_name[0],
+  &_PathCheck_FeedbackMessage_message_typesupport_data.data[0],
+};
+
+static const rosidl_message_type_support_t PathCheck_FeedbackMessage_message_type_support_handle = {
+  rosidl_typesupport_c__typesupport_identifier,
+  reinterpret_cast<const type_support_map_t *>(&_PathCheck_FeedbackMessage_message_typesupport_map),
+  rosidl_typesupport_c__get_message_typesupport_handle_function,
+};
+
+}  // namespace rosidl_typesupport_c
+
+}  // namespace action
+
+}  // namespace capella_ros_msg
+
+#ifdef __cplusplus
+extern "C"
+{
+#endif
+
+const rosidl_message_type_support_t *
+ROSIDL_TYPESUPPORT_INTERFACE__MESSAGE_SYMBOL_NAME(rosidl_typesupport_c, capella_ros_msg, action, PathCheck_FeedbackMessage)() {
+  return &::capella_ros_msg::action::rosidl_typesupport_c::PathCheck_FeedbackMessage_message_type_support_handle;
+}
+
+#ifdef __cplusplus
+}
+#endif
+
+#include "action_msgs/msg/goal_status_array.h"
+#include "action_msgs/srv/cancel_goal.h"
+#include "capella_ros_msg/action/path_check.h"
+// already included above
+// #include "capella_ros_msg/action/detail/path_check__type_support.h"
+
+static rosidl_action_type_support_t _capella_ros_msg__action__PathCheck__typesupport_c;
+
+#ifdef __cplusplus
+extern "C"
+{
+#endif
+
+const rosidl_action_type_support_t *
+ROSIDL_TYPESUPPORT_INTERFACE__ACTION_SYMBOL_NAME(
+  rosidl_typesupport_c, capella_ros_msg, action, PathCheck)()
+{
+  // Thread-safe by always writing the same values to the static struct
+  _capella_ros_msg__action__PathCheck__typesupport_c.goal_service_type_support =
+    ROSIDL_TYPESUPPORT_INTERFACE__SERVICE_SYMBOL_NAME(
+    rosidl_typesupport_c, capella_ros_msg, action, PathCheck_SendGoal)();
+  _capella_ros_msg__action__PathCheck__typesupport_c.result_service_type_support =
+    ROSIDL_TYPESUPPORT_INTERFACE__SERVICE_SYMBOL_NAME(
+    rosidl_typesupport_c, capella_ros_msg, action, PathCheck_GetResult)();
+  _capella_ros_msg__action__PathCheck__typesupport_c.cancel_service_type_support =
+    ROSIDL_TYPESUPPORT_INTERFACE__SERVICE_SYMBOL_NAME(
+    rosidl_typesupport_c, action_msgs, srv, CancelGoal)();
+  _capella_ros_msg__action__PathCheck__typesupport_c.feedback_message_type_support =
+    ROSIDL_TYPESUPPORT_INTERFACE__MESSAGE_SYMBOL_NAME(
+    rosidl_typesupport_c, capella_ros_msg, action, PathCheck_FeedbackMessage)();
+  _capella_ros_msg__action__PathCheck__typesupport_c.status_message_type_support =
+    ROSIDL_TYPESUPPORT_INTERFACE__MESSAGE_SYMBOL_NAME(
+    rosidl_typesupport_c, action_msgs, msg, GoalStatusArray)();
+
+  return &_capella_ros_msg__action__PathCheck__typesupport_c;
+}
+
+#ifdef __cplusplus
+}
+#endif
