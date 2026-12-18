@@ -22,7 +22,7 @@ touch .building
 # src 仅为本工具生成的源码快照。
 rm -rf src
 mkdir src
-tar xf source.tar -C src
+tar xmf source.tar -C src
 export CMAKE_BUILD_PARALLEL_LEVEL=2 MAKEFLAGS=-j2
 colcon build --base-paths src --parallel-workers 2 --cmake-args -DBUILD_TESTING=OFF -DCMAKE_BUILD_TYPE=Release
 rm .building
