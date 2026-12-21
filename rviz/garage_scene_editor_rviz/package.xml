@@ -1,0 +1,34 @@
+<?xml version="1.0"?>
+<package format="3">
+  <name>garage_scene_editor_rviz</name>
+  <version>0.1.0</version>
+  <description>RViz2 地图障碍、通道与中心线编辑。</description>
+  <maintainer email="dev@todo.todo">dev</maintainer>
+  <license>Apache-2.0</license>
+  <buildtool_depend>ament_cmake</buildtool_depend>
+  <build_depend>qtbase5-dev</build_depend>
+  <build_depend>python3-yaml</build_depend>
+  <depend>capella_ros_msg</depend>
+  <depend>libopencv-dev</depend>
+  <depend>yaml-cpp</depend>
+  <depend>nav_msgs</depend>
+  <depend>nav2_msgs</depend>
+  <depend>garage_utils_msgs</depend>
+  <depend>geometry_msgs</depend>
+  <depend>pluginlib</depend>
+  <depend>rclcpp</depend>
+  <depend>rviz_common</depend>
+  <depend>rviz_rendering</depend>
+  <depend>rviz_ogre_vendor</depend>
+  <depend>std_msgs</depend>
+  <depend>tf2</depend>
+  <depend>visualization_msgs</depend>
+  <exec_depend>rviz_default_plugins</exec_depend>
+  <exec_depend>rviz2</exec_depend>
+  <test_depend>ament_cmake_gtest</test_depend>
+  <test_depend>python3-scipy</test_depend>
+  <test_depend>python3-opencv</test_depend>
+  <export>
+    <build_type>ament_cmake</build_type>
+  </export>
+</package>

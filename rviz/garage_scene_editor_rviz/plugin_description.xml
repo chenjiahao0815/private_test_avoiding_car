@@ -1,0 +1,11 @@
+<library path="garage_scene_editor_rviz">
+  <class name="garage_scene_editor_rviz/SceneEditorPanel" type="garage_scene_editor_rviz::SceneEditorPanel" base_class_type="rviz_common::Panel">
+    <description>场景编辑器，编辑静态地图障碍、通道和中心线。</description>
+  </class>
+  <class name="garage_scene_editor_rviz/ObstacleTool" type="garage_scene_editor_rviz::ObstacleTool" base_class_type="rviz_common::Tool">
+    <description>拖动绘制障碍，Esc 取消，右键退出。</description>
+  </class>
+  <class name="garage_scene_editor_rviz/PolygonTool" type="garage_scene_editor_rviz::PolygonTool" base_class_type="rviz_common::Tool">
+    <description>左键添加通道顶点，右键闭合，Backspace 回退，Esc 取消。</description>
+  </class>
+</library>

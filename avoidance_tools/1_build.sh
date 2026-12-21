@@ -4,7 +4,7 @@
 set -euo pipefail
 
 here=$(cd "$(dirname "$0")" && pwd)
-packages=${1:-$(cd "$here/../../../pkgs/avoiding_car" && pwd)}
+packages=${1:-$(cd "$here/../../../pkgs" && pwd)}
 workspace=${2:-/opt/avoidance_tools}
 container=${3:-${AVOID_TEST_CONTAINER:-capella-ros-core-1}}
 
@@ -19,7 +19,7 @@ stamp=$(date +%Y%m%d_%H%M%S)
 out="$here/results/build_$stamp"
 mkdir -p "$out"
 
-rviz_dir=$(cd "$here/../../../deploy/rviz" && pwd)
+rviz_dir=$(cd "$here/../rviz/garage_vehicle_rviz" && pwd)
 python3 "$here/internal/snapshot.py" "$packages" "$rviz_dir" "$out/source.tar"
 docker exec "$container" mkdir -p "$workspace/tool"
 docker cp "$out/source.tar" "$container:$workspace/source.tar"
